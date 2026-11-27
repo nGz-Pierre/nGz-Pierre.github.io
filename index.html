@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Pierre Esnée — Développeur Logiciel &amp; Applications</title>
+  <meta name="description" content="Portfolio de Pierre Esnée : développement logiciel et applicatif polyvalent (Desktop, Mobile & Web), performance, sécurité et tests automatisés." />
+
+  <!-- OpenGraph & partage LinkedIn / Teams / Slack -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Pierre Esnée — Développeur Logiciel &amp; Applications" />
+  <meta property="og:description" content="Applications desktop, mobiles et web conçues de bout en bout : performance, sécurité logicielle, UX soignée et tests automatisés." />
+  <meta property="og:image" content="https://ngz-pierre.github.io/assets/opticlean/01-tableau-de-bord.jpg" />
+  <meta name="twitter:card" content="summary_large_image" />
+
+  <!-- Anti-FOUC : applique immédiatement le thème mémorisé avant le premier rendu -->
+  <script>
+    (function () {
+      try {
+        var saved = localStorage.getItem('portfolio_theme');
+        if (saved === 'light' || saved === 'dark') {
+          document.documentElement.setAttribute('data-theme', saved);
+        }
+      } catch (e) {}
+    })();
+  </script>
+
+  <!-- Favicon SVG intégré (zéro 404 console) -->
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090a0d'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23f59e0b' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%23f59e0b'%3EPE%3C/text%3E%3C/svg%3E" />
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body id="top">
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
+  <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Pierre Esnée">
+        <span class="brand-mark" id="brand-initials">PE</span>
+        <span class="brand-name" id="brand-name">Pierre Esnée</span>
+      </a>
+
+      <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
+        <a href="#top" class="js-scroll-top" data-i18n="nav.home">Accueil</a>
+        <a href="#projects" data-i18n="nav.projects">Projets</a>
+        <a href="#approach" data-i18n="nav.approach">Démarche</a>
+        <a href="#skills" data-i18n="nav.skills">Stack</a>
+        <a href="#about" data-i18n="nav.about">Parcours</a>
+        <a href="#contact" data-i18n="nav.contact">Contact</a>
+      </nav>
+
+      <div class="header-controls">
+        <button class="pill-btn lang-toggle" id="lang-toggle" type="button" aria-label="Language / Langue">
+          <span class="lang-opt" data-lang="fr">FR</span>
+          <span class="lang-sep">/</span>
+          <span class="lang-opt" data-lang="en">EN</span>
+        </button>
+
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Theme">
+          <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
+          </svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
+          </svg>
+        </button>
+
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <path d="M4 7h16M4 12h16M4 17h16"></path>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <nav class="mobile-menu" id="mobile-menu" aria-label="Navigation mobile" hidden>
+      <a href="#top" class="js-scroll-top" data-i18n="nav.home">Accueil</a>
+      <a href="#projects" data-i18n="nav.projects">Projets</a>
+      <a href="#approach" data-i18n="nav.approach">Démarche</a>
+      <a href="#skills" data-i18n="nav.skills">Stack</a>
+      <a href="#about" data-i18n="nav.about">Parcours</a>
+      <a href="#contact" data-i18n="nav.contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-stage">
+        <div class="hero-intro-row">
+          <div class="hero-emblem-wrap" aria-hidden="true">
+            <div class="emblem-halo"></div>
+            <div class="emblem-ring emblem-ring-outer"></div>
+            <div class="emblem-ring emblem-ring-inner"></div>
+            <div class="emblem-core">
+              <span class="emblem-code" id="emblem-code">&lt;PE/&gt;</span>
+              <span class="emblem-sub">APPS · SYS · WEB</span>
+            </div>
+          </div>
+
+          <div class="hero-copy">
+            <div class="hero-greeting">
+              <svg class="greeting-arrow" viewBox="0 0 72 34" fill="none" aria-hidden="true">
+                <path d="M4 28C14 8 38 4 64 14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-dasharray="3 3"/>
+                <path d="M57 8L66 14.5L56 19" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+              <span id="hero-hello">Bonjour, je suis <strong>Pierre Esnée</strong></span>
+            </div>
+
+            <p class="hero-kicker" id="hero-availability"></p>
+
+            <h1 class="hero-title" id="hero-title">Développement <span class="gradient-text">logiciel &amp; applicatif</span>, du système au mobile.</h1>
+
+            <div class="typing-line">
+              <span class="typing-prefix" data-i18n="hero.rolePrefix">Domaines :</span>
+              <span class="typing-text" id="typing-role"></span>
+              <span class="typing-cursor" aria-hidden="true">|</span>
+            </div>
+
+            <p class="hero-subtitle" id="hero-subtitle"></p>
+
+            <div class="hero-actions">
+              <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">Voir mes projets</a>
+              <span id="hero-cv-slot"></span>
+              <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Me contacter</a>
+              <a href="#" class="btn btn-ghost" id="hero-github" target="_blank" rel="noopener noreferrer">
+                <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.15v3.19c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
+                <span>GitHub</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured Projects (placed high for recruiters) -->
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="projects.eyebrow">RÉALISATIONS</span>
+          <h2 class="section-title" data-i18n="projects.title">Projets mis en avant</h2>
+          <p class="section-desc" data-i18n="projects.desc"></p>
+        </div>
+
+        <div class="projects-stack" id="projects-grid"></div>
+      </div>
+    </section>
+
+    <!-- Engineering Pillars -->
+    <section class="section" id="approach">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="approach.eyebrow">INGÉNIERIE & QUALITÉ</span>
+          <h2 class="section-title" data-i18n="approach.title">Ma démarche technique</h2>
+          <p class="section-desc" data-i18n="approach.desc"></p>
+        </div>
+
+        <div class="pillars-grid" id="pillars-grid"></div>
+      </div>
+    </section>
+
+    <!-- Orbital Tech Stack -->
+    <section class="section section-orbit" id="skills">
+      <div class="container">
+        <div class="orbit-header">
+          <span class="section-eyebrow" data-i18n="skills.eyebrow">ÉCOSYSTÈME TECHNIQUE</span>
+          <h2 class="section-title" data-i18n="skills.title">Technologies & savoir-faire</h2>
+          <p class="section-desc" data-i18n="skills.desc"></p>
+        </div>
+
+        <div class="orbit-badges" id="orbit-badges"></div>
+
+        <div class="orbit-stage" aria-hidden="true">
+          <svg class="orbit-svg" viewBox="0 0 840 290" fill="none">
+            <defs>
+              <radialGradient id="amberGlow" cx="50%" cy="55%" r="50%">
+                <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.38" />
+                <stop offset="55%" stop-color="var(--accent)" stop-opacity="0.08" />
+                <stop offset="100%" stop-color="var(--accent)" stop-opacity="0" />
+              </radialGradient>
+              <linearGradient id="arcGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                <stop offset="0%" stop-color="var(--accent)" stop-opacity="0.10" />
+                <stop offset="100%" stop-color="var(--accent)" stop-opacity="0.58" />
+              </linearGradient>
+            </defs>
+
+            <ellipse cx="420" cy="172" rx="220" ry="102" fill="url(#amberGlow)" />
+
+            <!-- 7 câbles alignés exactement sur les centres des 7 badges (grille 840px) -->
+            <g class="orbit-cables">
+              <path d="M56 6 C140 94 290 134 420 168" stroke="url(#arcGrad)" stroke-width="1.3" />
+              <path d="M177 6 C230 92 328 134 420 168" stroke="url(#arcGrad)" stroke-width="1.3" />
+              <path d="M299 6 C334 90 378 134 420 168" stroke="url(#arcGrad)" stroke-width="1.3" />
+              <path d="M420 6 L420 168" stroke="url(#arcGrad)" stroke-width="1.5" />
+              <path d="M541 6 C506 90 462 134 420 168" stroke="url(#arcGrad)" stroke-width="1.3" />
+              <path d="M663 6 C610 92 512 134 420 168" stroke="url(#arcGrad)" stroke-width="1.3" />
+              <path d="M784 6 C700 94 550 134 420 168" stroke="url(#arcGrad)" stroke-width="1.3" />
+            </g>
+
+            <ellipse cx="420" cy="186" rx="330" ry="82" stroke="var(--orbit-line)" stroke-width="1.2" />
+            <ellipse cx="420" cy="186" rx="246" ry="60" stroke="var(--orbit-line-strong)" stroke-width="1.2" stroke-dasharray="5 6" />
+            <ellipse cx="420" cy="186" rx="162" ry="39" stroke="var(--orbit-line)" stroke-width="1.2" />
+
+            <circle cx="122" cy="156" r="4.5" fill="var(--accent)" />
+            <circle cx="712" cy="212" r="4" fill="var(--accent-2)" />
+            <circle cx="248" cy="230" r="3.5" fill="var(--accent)" />
+            <circle cx="598" cy="146" r="3.5" fill="var(--accent-2)" />
+          </svg>
+
+          <div class="orbit-core">
+            <span id="orbit-core-initials">PE</span>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skills-grid"></div>
+      </div>
+    </section>
+
+    <!-- About & Background / CV -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-eyebrow" data-i18n="about.eyebrow">PARCOURS & PROFIL</span>
+          <h2 class="section-title" data-i18n="about.title">À propos & parcours</h2>
+          <p class="section-desc" data-i18n="about.desc"></p>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-summary-card">
+            <h3 data-i18n="about.profileTitle">Profil</h3>
+            <p id="about-bio"></p>
+            <div class="about-meta" id="about-meta"></div>
+            <div class="about-cv-wrap" id="about-cv-slot"></div>
+          </div>
+
+          <div class="timeline-card">
+            <h3 data-i18n="about.timelineTitle">Repères & expériences</h3>
+            <ol class="timeline-list" id="timeline-list"></ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <span class="section-eyebrow" data-i18n="contact.eyebrow">CONTACT</span>
+            <h2 class="section-title" data-i18n="contact.title">Échangeons autour de vos projets</h2>
+            <p class="contact-desc" data-i18n="contact.desc"></p>
+          </div>
+
+          <div class="contact-actions">
+            <button class="btn btn-primary copy-btn" id="copy-email-btn" type="button">
+              <span id="copy-email-label">Copier l'email</span>
+              <span class="mono-email" id="contact-email-text"></span>
+            </button>
+            <div class="contact-links" id="contact-links"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p id="footer-copy"></p>
+      <a href="#top" class="back-top js-scroll-top" data-i18n="footer.backTop">Haut de page ↑</a>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="case-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="modal-panel">
+      <div class="modal-header">
+        <div>
+          <div class="modal-badges" id="modal-badges"></div>
+          <h3 class="modal-title" id="modal-title"></h3>
+          <p class="modal-tagline" id="modal-tagline"></p>
+        </div>
+        <button class="icon-btn modal-close" id="modal-close" type="button" aria-label="Close">✕</button>
+      </div>
+
+      <div class="modal-tabs" id="modal-tabs" role="tablist"></div>
+      <div class="modal-body" id="modal-body" role="tabpanel"></div>
+    </div>
+  </div>
+
+  <!-- Fullscreen Image Lightbox -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
+    <button class="icon-btn lightbox-close" id="lightbox-close" type="button" aria-label="Close">✕</button>
+    <button class="icon-btn lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous">‹</button>
+    <figure class="lightbox-figure">
+      <img id="lightbox-img" src="" alt="" />
+      <figcaption id="lightbox-caption"></figcaption>
+    </figure>
+    <button class="icon-btn lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Next">›</button>
+  </div>
+
+  <script src="data/portfolio-data.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
