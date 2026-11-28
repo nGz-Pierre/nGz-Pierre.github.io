@@ -2,77 +2,87 @@ window.PORTFOLIO_DATA = {
   profile: {
     initials: "PE",
     name: "Pierre Esnée",
+    // Pense à remplacer par une adresse pro (ex. pierre.esnee@...) avant diffusion publique :
     email: "ngz_44@hotmail.fr",
     githubUrl: "https://github.com/nGz-Pierre",
     linkedinUrl: "https://www.linkedin.com/in/pierre-esnee-90884497/",
-    // Dépose ton fichier CV dans assets/CV-Pierre-Esnee.pdf puis renseigne "assets/CV-Pierre-Esnee.pdf" ici :
+    // Dépose ton CV dans assets/CV-Pierre-Esnee.pdf puis renseigne "assets/CV-Pierre-Esnee.pdf" ici :
     cvUrl: "",
-    hello: {
-      fr: 'Bonjour, je suis <strong>Pierre Esnée</strong>',
-      en: 'Hello, I am <strong>Pierre Esnée</strong>'
+    helloPrefix: {
+      fr: "Bonjour, je suis",
+      en: "Hello, I am"
     },
     availability: {
-      fr: "● En reconversion Tech · Formation dès janvier — Desktop, Mobile & Web",
-      en: "● Career Changer in Tech · Training starting January — Desktop, Mobile & Web"
+      // Pense à préciser ta ville/mobilité et le contrat visé (alternance / stage / poste junior) :
+      fr: "Reconversion Tech · Entrée en formation janvier 2027 — Desktop & Web Full-Stack",
+      en: "Career Changer in Tech · Training starting January 2027 — Desktop & Full-Stack Web"
     },
     heroTitle: {
-      fr: 'Développement <span class="gradient-text">logiciel &amp; applicatif</span>, du système au mobile.',
-      en: 'Building <span class="gradient-text">software &amp; applications</span>, from desktop to mobile.'
+      fr: {
+        prefix: "Développement ",
+        accent: "logiciel & web full-stack",
+        suffix: ", du système au SaaS."
+      },
+      en: {
+        prefix: "Building ",
+        accent: "desktop & full-stack web",
+        suffix: " software, from system tools to SaaS."
+      }
     },
     roles: {
       fr: [
-        "Applications Desktop, Mobile & Web",
-        "Développement assisté par IA & Tests",
-        "Cap sur l'Automatisation & l'Agrégation"
+        "Applications Desktop C# / .NET 8",
+        "SaaS Web Full-Stack (Next.js / TypeScript)",
+        "Cap 2027 : Automatisation & Agrégation de données"
       ],
       en: [
-        "Desktop, Mobile & Web Applications",
-        "AI-Assisted Development & Testing",
-        "Expanding into Automation & Data Aggregation"
+        "C# / .NET 8 Desktop Applications",
+        "Full-Stack Web SaaS (Next.js / TypeScript)",
+        "2027 Focus: Automation & Data Aggregation"
       ]
     },
     heroSubtitle: {
-      fr: "En reconversion professionnelle (hors formation informatique initiale) avec une entrée en formation prévue dès janvier, je conçois des applications utiles de bout en bout en utilisant l'IA comme levier de réalisation — toujours encadrée par des tests, des audits sécurité et un vrai sens produit.",
-      en: "Transitioning into software development from a non-CS background with formal training starting in January, I build practical end-to-end apps using AI as a force multiplier — always backed by automated testing, security audits and product thinking."
+      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif au SaaS financier — en combinant développement assisté par IA, architecture modulaire, sécurité et 103 tests automatisés.",
+      en: "I build practical end-to-end applications — from native Windows tools to financial SaaS — combining AI-assisted engineering, modular architecture, security hardening and 103 automated tests."
     }
   },
 
   about: {
     bio: {
-      fr: "Issu d'un parcours hors informatique et en reconversion active, j'assume pleinement mon utilisation de l'IA comme outil d'accélération et d'apprentissage. Mon rôle : définir le besoin, structurer le produit, challenger chaque choix technique, auditer la sécurité et vérifier par les tests. À partir de janvier, j'entre en formation pour consolider mes fondamentaux techniques tout en développant des compétences en automatisation et agrégation de données au service de mes applications.",
-      en: "Coming from a non-IT background and actively transitioning into tech, I openly use AI as a build and learning accelerator. My focus is defining real user needs, structuring the product, challenging technical choices, auditing security and validating through tests. Starting in January, I begin structured training to solidify my CS fundamentals while expanding into workflow automation and data aggregation to power my apps."
+      fr: "Issu d'un parcours hors informatique initiale et en reconversion active, j'assume pleinement mon utilisation de l'IA comme levier de réalisation et d'apprentissage. Mon rôle : définir le besoin métier, structurer l'architecture, challenger chaque choix technique, traquer les failles sécurité et vérifier par les tests. Dès janvier 2027, j'entre en formation pour consolider mes fondamentaux informatiques et monter en puissance sur l'automatisation et l'agrégation de données.",
+      en: "Transitioning into software development from a non-CS background, I openly use AI as a build and learning accelerator. My focus is defining real user needs, structuring modular architectures, challenging every technical choice, auditing security and validating through automated tests. In January 2027, I begin formal tech training to solidify my CS fundamentals while expanding into workflow automation and data aggregation."
     },
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
-      { label: { fr: "Parcours", en: "Background" }, value: { fr: "Reconversion Tech · Entrée en formation dès janvier", en: "Career Changer · Training starting January" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "Développement assisté par IA · Audits & Tests", en: "AI-Assisted Development · Audits & Testing" } },
-      // Tu peux préciser ta ville / région ici quand tu le souhaites :
-      { label: { fr: "Cap à venir", en: "Next Focus" }, value: { fr: "Automatisation & Agrégation de données · France", en: "Automation & Data Aggregation · France" } }
+      { label: { fr: "Parcours", en: "Background" }, value: { fr: "Reconversion Tech · Formation janvier 2027", en: "Career Changer · Training starting Jan 2027" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Revues sécurité & 103 tests", en: "Guided AI · Security reviews & 103 tests" } },
+      // Tu peux préciser ta ville / région et le type de contrat recherché ici :
+      { label: { fr: "Cap 2027", en: "2027 Focus" }, value: { fr: "Automatisation & Agrégation de données · France", en: "Automation & Data Aggregation · France" } }
     ],
-    // Tu pourras compléter avec tes expériences antérieures dès que ton CV sera finalisé :
+    // Tu pourras ajouter 1 à 2 expériences antérieures (compétences transférables) dès que ton CV sera finalisé :
     timeline: [
       {
-        period: { fr: "À partir de janvier", en: "Starting January" },
-        title: { fr: "Entrée en formation + Montée en Automatisation & Agrégation", en: "Formal Tech Training + Automation & Data Aggregation" },
+        period: { fr: "Janvier 2027", en: "January 2027" },
+        title: { fr: "Entrée en formation + Cap Automatisation & Agrégation", en: "Formal Tech Training + Automation & Data Aggregation" },
         desc: {
-          fr: "Consolidation des fondamentaux en développement informatique et apprentissage de l'automatisation de flux et de l'agrégation de données pour enrichir mes applications (suivi multi-actifs, connecteurs, tâches planifiées).",
-          en: "Strengthening core software engineering fundamentals while building skills in workflow automation and data aggregation to connect and enrich my applications."
+          fr: "Consolidation des fondamentaux en ingénierie logicielle et montée en compétence sur l'automatisation de flux et l'agrégation de données (connecteurs, synchronisation, tâches planifiées).",
+          en: "Strengthening core software engineering fundamentals while building skills in workflow automation and data aggregation (connectors, synchronization, scheduled jobs)."
         }
       },
       {
-        period: { fr: "2026 — En cours", en: "2026 — Present" },
-        title: { fr: "Patristats — Application mobile de suivi d'investissements", en: "Patristats — Mobile investment & wealth tracker" },
+        period: { fr: "2026 — En développement", en: "2026 — In Development" },
+        title: { fr: "Patristats Fast (MVP v1.1) — SaaS de suivi & analyse patrimoniale", en: "Patristats Fast (MVP v1.1) — Personal Wealth & Investment SaaS" },
         desc: {
-          fr: "Conception d'une application orientée mobile pour piloter ses placements globaux (ETF, crypto, SCPI, assurance-vie…) avec un mode Débutant pédagogique et un mode Expert (TRI, DCA, synthèse, bilan) — futur terrain d'application pour l'agrégation automatisée.",
-          en: "Designing a mobile-first application to track global investments (ETFs, crypto, REITs/SCPI, life insurance…) with both a concise Beginner mode and an Expert mode (IRR, DCA, synthesis, balance sheet) — designed to pair with automated data aggregation."
+          fr: "Conception d'un MVP full-stack (Next.js 15, TypeScript strict, Prisma, Supabase PostgreSQL & Auth/RLS) : 8 enveloppes françaises, onglet Performance/Drawdown, sectoriel GICS, simulateur fiscal & retraite, espace RGPD et 68 tests Vitest.",
+          en: "Building a full-stack MVP (Next.js 15, strict TypeScript, Prisma, Supabase PostgreSQL & Auth/RLS): 8 French tax wrappers, Performance/Drawdown analytics, GICS sectors, tax & retirement simulators, GDPR controls and 68 Vitest tests."
         }
       },
       {
         period: { fr: "2026", en: "2026" },
         title: { fr: "Opti&Clean v2.0.2 — Utilitaire natif Windows 11 (.NET 8)", en: "Opti&Clean v2.0.2 — Native Windows 11 utility (.NET 8)" },
         desc: {
-          fr: "Premier projet logiciel livré de bout en bout avec l'appui de l'IA : télémétrie matérielle native (Win32, WMI, NVML), deux passes d'audit sécurité (CWE-427, NTFS) et 35 tests unitaires xUnit.",
-          en: "First end-to-end software release built with AI assistance: native hardware telemetry (Win32, WMI, NVML), two security audit passes (CWE-427, NTFS) and 35 xUnit automated tests."
+          fr: "Premier logiciel livré de bout en bout : télémétrie matérielle native (Win32, WMI, NVML), durcissement sécurité (CWE-427, NTFS ReparsePoint, zéro TOCTOU) et 35 tests unitaires xUnit.",
+          en: "First end-to-end shipped desktop app: native hardware telemetry (Win32, WMI, NVML), security hardening (CWE-427, NTFS ReparsePoint, zero TOCTOU) and 35 xUnit unit tests."
         }
       }
     ]
@@ -91,42 +101,53 @@ window.PORTFOLIO_DATA = {
       "hero.ctaContact": "Me contacter",
       "projects.eyebrow": "RÉALISATIONS",
       "projects.title": "Projets mis en avant",
-      "projects.desc": "Conception d'applications de bout en bout : desktop natif, mobile-first, architecture modulaire, sécurité et tests.",
+      "projects.desc": "Conception d'applications de bout en bout : desktop natif Windows, SaaS web full-stack responsive, sécurité et tests automatisés.",
       "approach.eyebrow": "INGÉNIERIE & QUALITÉ",
       "approach.title": "Ma démarche technique",
-      "approach.desc": "Quatre principes concrets appliqués au code, à la sécurité et à la fiabilité.",
+      "approach.desc": "Quatre principes concrets appliqués aussi bien côté système Windows que sur mes architectures web full-stack.",
       "skills.eyebrow": "ÉCOSYSTÈME TECHNIQUE",
       "skills.title": "Technologies & axes de progression",
-      "skills.desc": "Outils déjà pratiqués sur mes réalisations et compétences en cours de développement (automatisation & agrégation).",
+      "skills.desc": "Stack pratiquée sur mes deux projets (C# / .NET 8 et Next.js / TypeScript) et cap 2027 vers l'automatisation.",
       "about.eyebrow": "PARCOURS & PROFIL",
       "about.title": "À propos & parcours",
-      "about.desc": "Présentation synthétique, repères clés et accès direct au CV PDF.",
+      "about.desc": "Présentation synthétique, repères clés et accès au CV PDF.",
       "about.profileTitle": "Profil",
-      "about.timelineTitle": "Repères & expériences",
+      "about.timelineTitle": "Repères & réalisations",
       "contact.eyebrow": "CONTACT",
       "contact.title": "Échangeons autour de vos projets",
-      "contact.desc": "Recruteur, responsable technique ou client ? Contactez-moi directement par email ou via LinkedIn et GitHub.",
+      "contact.desc": "Recruteur, responsable technique ou équipe produit ? Contactez-moi directement par email ou via LinkedIn et GitHub.",
       "footer.backTop": "Haut de page ↑",
       "btn.caseStudy": "Étude de cas complète →",
       "btn.gallery": "Captures",
       "btn.source": "Code source",
+      "btn.demo": "Démo en ligne ↗",
       "btn.cvDownload": "Télécharger le CV (PDF)",
-      "btn.cvSoon": "CV PDF — bientôt disponible",
+      "btn.cvSoon": "CV PDF — sur demande / bientôt en ligne",
       "btn.copyEmail": "Copier l'email",
       "btn.copied": "Email copié ✓",
-      "btn.copyFail": "Copie bloquée — sélectionnez l'email",
+      "btn.copyFail": "Copie bloquée — utilisez le lien Email",
       "tab.overview": "Vue d'ensemble",
       "tab.architecture": "Architecture",
       "tab.security": "Sécurité & Qualité",
       "tab.gallery": "Captures",
       "project.featuredLabel": "PROJET LIVRÉ",
+      "project.upcomingEyebrow": "SAAS EN DÉVELOPPEMENT",
       "project.upcomingLabel": "EN DÉVELOPPEMENT",
-      "caption.zoomHint": "Cliquer pour agrandir",
+      "caption.zoomHint": "Agrandir",
+      "aria.skipMain": "Aller au contenu principal",
       "aria.close": "Fermer",
       "aria.prev": "Image précédente",
       "aria.next": "Image suivante",
-      "aria.theme": "Basculer le thème clair / sombre",
-      "aria.menu": "Ouvrir le menu de navigation"
+      "aria.themeLight": "Passer en thème clair",
+      "aria.themeDark": "Passer en thème sombre",
+      "aria.langToEn": "Passer le site en anglais",
+      "aria.langToFr": "Switch site to French",
+      "aria.menuOpen": "Ouvrir le menu de navigation",
+      "aria.menuClose": "Fermer le menu de navigation",
+      "aria.lightbox": "Visionneuse d'images plein écran",
+      "aria.modalTabs": "Sections de l'étude de cas",
+      "aria.zoomImage": "Agrandir la capture :",
+      "aria.selectThumb": "Afficher la capture"
     },
     en: {
       "nav.home": "Home",
@@ -135,125 +156,137 @@ window.PORTFOLIO_DATA = {
       "nav.skills": "Stack",
       "nav.about": "Background",
       "nav.contact": "Contact",
-      "hero.rolePrefix": "Domains:",
+      "hero.rolePrefix": "Focus:",
       "hero.ctaProjects": "View projects",
       "hero.ctaContact": "Get in touch",
       "projects.eyebrow": "SELECTED WORK",
       "projects.title": "Featured projects",
-      "projects.desc": "End-to-end application engineering: native desktop, mobile-first design, modular architecture, security and testing.",
+      "projects.desc": "End-to-end application engineering: native Windows desktop, responsive full-stack web SaaS, security hardening and automated tests.",
       "approach.eyebrow": "ENGINEERING & QUALITY",
       "approach.title": "How I build software",
-      "approach.desc": "Four concrete engineering standards applied to code quality, security and reliability.",
+      "approach.desc": "Four concrete engineering standards applied across both native Windows software and full-stack web applications.",
       "skills.eyebrow": "TECH ECOSYSTEM",
       "skills.title": "Technologies & growth roadmap",
-      "skills.desc": "Tools actively used in my builds alongside upcoming focus areas (automation & data aggregation).",
+      "skills.desc": "Core stack used across my two builds (C# / .NET 8 and Next.js / TypeScript) plus my 2027 automation roadmap.",
       "about.eyebrow": "PROFILE & BACKGROUND",
       "about.title": "About & background",
       "about.desc": "Quick overview, key milestones and PDF resume access.",
       "about.profileTitle": "Profile",
-      "about.timelineTitle": "Milestones & experience",
+      "about.timelineTitle": "Milestones & builds",
       "contact.eyebrow": "CONTACT",
       "contact.title": "Let's talk about your next project",
-      "contact.desc": "Recruiter, engineering manager or client? Reach out directly by email, LinkedIn or GitHub.",
+      "contact.desc": "Recruiter, engineering manager or product team? Reach out directly by email, LinkedIn or GitHub.",
       "footer.backTop": "Back to top ↑",
       "btn.caseStudy": "Read full case study →",
       "btn.gallery": "Screenshots",
       "btn.source": "Source code",
+      "btn.demo": "Live demo ↗",
       "btn.cvDownload": "Download Resume (PDF)",
-      "btn.cvSoon": "PDF Resume — coming soon",
+      "btn.cvSoon": "PDF Resume — on request / coming soon",
       "btn.copyEmail": "Copy email",
       "btn.copied": "Email copied ✓",
-      "btn.copyFail": "Clipboard blocked — copy manually",
+      "btn.copyFail": "Clipboard blocked — use Email link",
       "tab.overview": "Overview",
       "tab.architecture": "Architecture",
       "tab.security": "Security & Quality",
       "tab.gallery": "Screenshots",
       "project.featuredLabel": "SHIPPED PROJECT",
+      "project.upcomingEyebrow": "SAAS IN DEVELOPMENT",
       "project.upcomingLabel": "IN DEVELOPMENT",
-      "caption.zoomHint": "Click to zoom",
+      "caption.zoomHint": "Zoom",
+      "aria.skipMain": "Skip to main content",
       "aria.close": "Close",
       "aria.prev": "Previous image",
       "aria.next": "Next image",
-      "aria.theme": "Toggle light / dark theme",
-      "aria.menu": "Toggle navigation menu"
+      "aria.themeLight": "Switch to light theme",
+      "aria.themeDark": "Switch to dark theme",
+      "aria.langToEn": "Switch site to English",
+      "aria.langToFr": "Passer le site en français",
+      "aria.menuOpen": "Open navigation menu",
+      "aria.menuClose": "Close navigation menu",
+      "aria.lightbox": "Fullscreen image viewer",
+      "aria.modalTabs": "Case study sections",
+      "aria.zoomImage": "Zoom screenshot:",
+      "aria.selectThumb": "Show screenshot"
     }
   },
 
   pillars: [
     {
       num: "01",
-      icon: "🛡️",
-      title: { fr: "Sécurité by Design", en: "Security by Design" },
+      icon: "shield",
+      title: { fr: "Sécurité & Isolation by Design", en: "Security & Isolation by Design" },
       desc: {
-        fr: "Durcissement P/Invoke (CWE-427 System32), blocage NTFS ReparsePoint jusqu'à la racine, écritures atomiques et zéro fenêtre TOCTOU.",
-        en: "P/Invoke hardening (CWE-427 System32), root-to-leaf NTFS ReparsePoint protection, atomic file writes and TOCTOU-safe privileged I/O."
+        fr: "Côté système : durcissement P/Invoke (CWE-427), blocage NTFS ReparsePoint et zéro TOCTOU. Côté web : Auth serveur, CSP nonce, validation Zod, RLS PostgreSQL et RGPD.",
+        en: "Systems side: P/Invoke hardening (CWE-427), NTFS ReparsePoint blocking and zero TOCTOU. Web side: server Auth, CSP nonce, Zod validation, PostgreSQL RLS and GDPR."
       }
     },
     {
       num: "02",
-      icon: "⚡",
-      title: { fr: "APIs Natives & Sobriété", en: "Native APIs & Efficiency" },
+      icon: "cpu",
+      title: { fr: "Architecture Découplée & Sobriété", en: "Decoupled & Lean Architecture" },
       desc: {
-        fr: "Appels directs Win32, WMI et NVIDIA NVML en C# plutôt que des wrappers PowerShell lents, avec une empreinte mémoire et disque minimale.",
-        en: "Direct Win32, WMI and NVIDIA NVML integration in C# instead of slow PowerShell wrappers, keeping disk and memory footprint minimal."
+        fr: "Séparation stricte entre logique métier et UI/BDD : appels natifs Win32/WMI/NVML en C# (1,7 Mo) ou moteur financier pur TypeScript isolé du DOM et de Prisma.",
+        en: "Strict separation between domain logic and UI/DB: direct Win32/WMI/NVML calls in C# (1.7 MB) or a pure TypeScript financial engine decoupled from DOM and Prisma."
       }
     },
     {
       num: "03",
-      icon: "✅",
-      title: { fr: "Tests & Relectures Rigoureuses", en: "Testing & Code Reviews" },
+      icon: "check",
+      title: { fr: "103 Tests Automatisés & Revues", en: "103 Automated Tests & Reviews" },
       desc: {
-        fr: "Tests unitaires xUnit sur les chemins critiques (sécurité fichiers, hashing SHA-256, parsing, structures x64) et passes de revue dédiées.",
-        en: "Automated xUnit tests on critical paths (file safety, SHA-256 hashing, CLI parsing, x64 structs) backed by thorough review passes."
+        fr: "35 tests xUnit (sécurité fichiers, SHA-256, structures x64) et 68 tests Vitest (PRU, XIRR, TTWROR, Drawdown, fiscalité FR, parsing CSV) couplés à des revues critiques dédiées.",
+        en: "35 xUnit tests (file safety, SHA-256, x64 structs) and 68 Vitest tests (ACB, XIRR, TTWROR, Drawdown, French tax, CSV parsing) paired with structured review passes."
       }
     },
     {
       num: "04",
-      icon: "🧭",
-      title: { fr: "IA Maîtrisée & Montée en Compétences", en: "Guided AI & Continuous Growth" },
+      icon: "compass",
+      title: { fr: "IA Encadrée & Cap 2027", en: "Guided AI & 2027 Roadmap" },
       desc: {
-        fr: "Développement assisté par IA en toute transparence, toujours vérifié par des audits, un découpage modulaire, Git et des tests — complété dès janvier par une formation et un cap sur l'automatisation et l'agrégation.",
-        en: "Transparent AI-assisted engineering always validated via audits, modular design, Git and automated tests — paired with formal training from January and a roadmap into automation & data aggregation."
+        fr: "Développement assisté par IA en toute transparence, toujours vérifié par des audits, un découpage modulaire, Git et des tests — complété dès janvier 2027 par une formation dédiée.",
+        en: "Transparent AI-assisted engineering always validated via audits, modular design, Git and automated tests — paired with formal training starting January 2027."
       }
     }
   ],
 
   /* Exactement 7 badges alignés avec les 7 câbles SVG du diagramme orbital */
   orbitBadges: [
-    "C# / .NET",
-    "Mobile",
-    "Web UI",
-    { fr: "IA Assistée", en: "AI-Assisted" },
-    { fr: "Data & Flux", en: "Data & Flows" },
-    "xUnit",
-    "Git"
+    "C# / .NET 8",
+    "TypeScript",
+    "Next.js",
+    "PostgreSQL",
+    "Win32 / WMI",
+    "xUnit/Vitest",
+    "Git & Sec"
   ],
 
   skills: [
     {
-      category: { fr: "Desktop & Système", en: "Desktop & Systems" },
-      items: ["C#", ".NET 8", "Windows Forms", "Win32 P/Invoke", "WMI / CIM", "NVIDIA NVML", "PowerShell"]
+      category: { fr: "Desktop & Système (Opti&Clean)", en: "Desktop & Systems (Opti&Clean)" },
+      items: ["C#", ".NET 8", "Windows Forms", "Win32 P/Invoke", "WMI / CIM", "NVIDIA NVML", "SHA-256 & NTFS"]
     },
     {
-      category: { fr: "Mobile, Web & Cap Automatisation", en: "Mobile, Web & Automation Roadmap" },
+      category: { fr: "Web Full-Stack (Patristats)", en: "Full-Stack Web (Patristats)" },
       items: [
-        { fr: "Conception Mobile-first", en: "Mobile-first Design" },
-        "HTML5 / CSS3",
-        "JavaScript (ES6+)",
-        { fr: "Indicateurs financiers (TRI, DCA)", en: "Financial Analytics (IRR, DCA)" },
-        { fr: "Automatisation (en montée)", en: "Automation (upcoming focus)" },
-        { fr: "Agrégation de données (en montée)", en: "Data Aggregation (upcoming focus)" }
+        "TypeScript strict",
+        "Next.js 15 / React",
+        "Tailwind CSS",
+        "Prisma ORM / PostgreSQL",
+        "Supabase (Auth & RLS)",
+        "Zod / Recharts",
+        { fr: "UI Responsive (Mobile-first)", en: "Responsive UI (Mobile-first)" }
       ]
     },
     {
-      category: { fr: "Méthode, Qualité & Sécurité", en: "Workflow, Quality & Security" },
+      category: { fr: "Qualité, Sécurité & Cap 2027", en: "Quality, Security & 2027 Focus" },
       items: [
-        { fr: "Développement assisté par IA", en: "AI-Assisted Development" },
-        "xUnit",
-        { fr: "Audits & Durcissement CWE-427", en: "Audits & CWE-427 Hardening" },
-        "Thread-Safety",
-        "SHA-256",
-        "Git & Versioning"
+        "xUnit & Vitest (103 tests)",
+        { fr: "Sécurité (CWE-427, OWASP, CSP, RGPD)", en: "Security (CWE-427, OWASP, CSP, GDPR)" },
+        { fr: "IA Assistée & Revue critique", en: "Guided AI & Critical Review" },
+        "Thread-Safety & Verrous SQL",
+        "Git & Versioning",
+        { fr: "Automatisation & Agrégation (Cap 2027)", en: "Automation & Aggregation (2027 Focus)" }
       ]
     }
   ],
@@ -266,6 +299,7 @@ window.PORTFOLIO_DATA = {
       version: "v2.0.2",
       year: "2026",
       repoUrl: "", // Ajoute le lien vers le dépôt GitHub dès que tu le publies
+      demoUrl: "",
       name: { fr: "Opti&Clean", en: "Opti&Clean" },
       tagline: {
         fr: "Surveillance temps réel & suite d'entretien prudente pour Windows 11",
@@ -352,15 +386,15 @@ window.PORTFOLIO_DATA = {
         security: {
           fr: [
             "Durcissement anti DLL Sideloading (`CWE-427`) : `[DefaultDllImportSearchPaths(DllImportSearchPath.System32)]` sur tous les P/Invoke (`nvml.dll`, `dwmapi.dll`, `shell32.dll`, `kernel32.dll`).",
-            "Alignement P/Invoke x64/x86 corrigé sur `SHQUERYRBINFO` (24 octets en x64, 20 en x86) et verrouillage thread-safe de `nvml.dll` et des compteurs système.",
+            "Exemple de bug détecté en revue : alignement P/Invoke x64 corrigé sur `SHQUERYRBINFO` (24 octets en x64 vs 20 en x86) et verrouillage thread-safe autour de `nvml.dll`.",
             "Protection NTFS : blocage des `ReparsePoint` (jonctions/symlinks) dès le dossier racine, double contrôle `CreationTime` + `LastWriteTime`, interdiction de `C:\\`, `Windows`, `Program Files` et `AppData`.",
-            "Export SMART élevé sans TOCTOU (`FileMode.CreateNew` strictement dans `%TEMP%`), liste blanche regex sur les IDs `winget`, chemins qualifiés sous `System32`, écritures atomiques `.tmp` et 35 tests unitaires xUnit (~176 ms)."
+            "Export SMART élevé sans TOCTOU (`FileMode.CreateNew` strictement dans `%TEMP%`), liste blanche regex sur les IDs `winget`, écritures atomiques `.tmp` et 35 tests unitaires xUnit (~176 ms)."
           ],
           en: [
             "Anti DLL Sideloading (`CWE-427`): `[DefaultDllImportSearchPaths(DllImportSearchPath.System32)]` enforced on all P/Invoke declarations (`nvml.dll`, `dwmapi.dll`, `shell32.dll`, `kernel32.dll`).",
-            "Fixed x64/x86 P/Invoke struct layout on `SHQUERYRBINFO` (24 bytes on x64, 20 on x86) and thread-safe locking around `nvml.dll` and system counters.",
+            "Example review catch: fixed x64/x86 P/Invoke struct layout on `SHQUERYRBINFO` (24 bytes on x64 vs 20 on x86) and added thread-safe locking around `nvml.dll`.",
             "NTFS traversal guards: `ReparsePoint` (junction/symlink) blocking including root folders, dual `CreationTime` + `LastWriteTime` age checks, and hard blocks on drive roots, `Windows`, `Program Files` and `AppData`.",
-            "Zero-TOCTOU elevated SMART export (`FileMode.CreateNew` restricted to `%TEMP%`), strict regex whitelist on `winget` IDs, System32-qualified binaries, atomic `.tmp` writes and 35 xUnit tests (~176 ms)."
+            "Zero-TOCTOU elevated SMART export (`FileMode.CreateNew` restricted to `%TEMP%`), strict regex whitelist on `winget` IDs, atomic `.tmp` writes and 35 xUnit tests (~176 ms)."
           ]
         }
       }
@@ -368,19 +402,124 @@ window.PORTFOLIO_DATA = {
     {
       id: "patristats",
       status: "upcoming",
-      version: "En cours",
+      version: "MVP v1.1",
       year: "2026",
+      repoUrl: "",
+      demoUrl: "",
       name: {
-        fr: "Patristats — Suivi d'investissements & patrimoine (Mobile)",
-        en: "Patristats — Global Investment & Wealth Tracker (Mobile)"
+        fr: "Patristats Fast",
+        en: "Patristats Fast"
+      },
+      tagline: {
+        fr: "SaaS web responsive de suivi & analyse patrimoniale multi-enveloppes (PEA, AV, PER, SCPI, CTO, Crypto)",
+        en: "Responsive web SaaS for multi-wrapper wealth tracking & analytics (PEA, Life Ins., PER, REITs, Crypto)"
       },
       summary: {
-        fr: "Application pensée avant tout pour le mobile afin de centraliser et piloter ses investissements globaux (ETF, crypto, SCPI, assurance-vie…). Double niveau de lecture intégré : un mode Débutant avec explications succinctes, et un mode Expert complet (TRI, DCA, synthèse globale, bilan détaillé), conçue pour s'enrichir ensuite d'automatisation et d'agrégation de données.",
-        en: "Mobile-first application built to centralize and track global investments (ETFs, crypto, REITs/SCPI, life insurance…). Features two tailored modes: a Beginner mode with concise explanations, and an Expert mode with advanced metrics (IRR, DCA, portfolio synthesis and detailed balance sheets), designed to integrate automated data aggregation."
+        fr: "Application web SaaS full-stack (en développement actif) pour centraliser un patrimoine diversifié sans connexion bancaire fragile. Réunit moteur financier pur (PRU, XIRR, TTWROR, Drawdown), simulateur fiscal français, cours gratuits et interface Débutant / Expert.",
+        en: "Full-stack web SaaS (actively in development) to track diversified wealth without flaky bank sync. Combines a pure financial engine (ACB, XIRR, TTWROR, Drawdown), French tax & retirement simulators, free market quotes and a Beginner / Expert UI."
       },
-      stack: {
-        fr: ["Mobile-first", "ETF · Crypto · SCPI · AV", "Mode Débutant", "Mode Expert (TRI, DCA, Bilan)"],
-        en: ["Mobile-first", "ETF · Crypto · REITs · Life Ins.", "Beginner Mode", "Expert Mode (IRR, DCA, Balance)"]
+      highlights: {
+        fr: [
+          "Onglet Performance complet : périodes 1S→Tout, Drawdown max, perf. mensuelle et sectoriel GICS en transparence",
+          "Diagnostic patrimonial automatisé + simulateurs fiscalité & retraite français sur 8 enveloppes (PEA, AV, PER, SCPI…)",
+          "Cours EUR auto (Yahoo Finance & CoinGecko), import CSV courtier, catalogues 1 clic et exécution DCA atomique",
+          "Socle SaaS : Auth durcie (12 car., CSP nonce), espace /profil RGPD (export JSON/CSV, suppression) et 3 designs UI"
+        ],
+        en: [
+          "Full Performance view: 1W→All windows, Max Drawdown, monthly returns and look-through GICS sector charts",
+          "Automated wealth diagnostics + French tax & retirement simulators across 8 wrappers (PEA, Life Ins., PER, REITs…)",
+          "Free live EUR quotes (Yahoo Finance & CoinGecko), broker CSV importer, 1-click catalogs and atomic 1-click DCA",
+          "SaaS foundation: hardened Auth (12-char, CSP nonce), GDPR /profil center (JSON/CSV export, erasure) and 3 UI themes"
+        ]
+      },
+      kpis: [
+        { value: "68/68", label: { fr: "Tests Vitest", en: "Vitest tests" } },
+        { value: "8", label: { fr: "Enveloppes FR", en: "Tax wrappers" } },
+        { value: "3", label: { fr: "Designs UI", en: "UI themes" } },
+        { value: "6", label: { fr: "Tables + RLS", en: "Tables + RLS" } }
+      ],
+      stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "Prisma ORM", "Supabase", "Zod", "Recharts", "Vitest"],
+      screenshots: [
+        {
+          src: "assets/patristats/01-situation-or-mauve.jpg",
+          caption: {
+            fr: "Tableau de bord Situation (thème Or · Mauve · Noir) — Hero KPI, répartition actifs/comptes et courbe d'évolution",
+            en: "Portfolio Overview (Gold · Purple · Black theme) — Hero KPIs, asset/account donuts and wealth evolution chart"
+          }
+        },
+        {
+          src: "assets/patristats/05-performance-drawdown.jpg",
+          caption: {
+            fr: "Onglet Performance — Périodes 1S→Tout, filtre multi-comptes, TTWROR, Versé vs Valeur, Drawdown max et perf. mensuelle",
+            en: "Performance Tab — 1W→All periods, multi-account filter, TTWROR, Invested vs Value, Max Drawdown & monthly returns"
+          }
+        },
+        {
+          src: "assets/patristats/06-diagnostic-patrimoine.jpg",
+          caption: {
+            fr: "Diagnostic patrimonial automatisé — Alertes d'allocation, épargne de précaution, endettement, ancienneté fiscale et frais TER + AV",
+            en: "Automated Portfolio Diagnostics — Allocation drift alerts, emergency fund, debt ratio, tax seniority & TER + AV fee impact"
+          }
+        },
+        {
+          src: "assets/patristats/02-fiscalite-retraite-emeraude.jpg",
+          caption: {
+            fr: "Fiscalité & Retraite (thème Ardoise · Émeraude) — Intérêts composés nets de frais/inflation et plan retraite",
+            en: "Tax & Retirement (Slate · Emerald theme) — Fee/inflation-adjusted compounding simulator and retirement planner"
+          }
+        },
+        {
+          src: "assets/patristats/03-transactions-couleurs.jpg",
+          caption: {
+            fr: "Historique des opérations — 8 types colorés, filtres rapides en 1 clic, virements liés et recherche",
+            en: "Transactions History — 8 color-coded operation types, 1-click quick filters, linked transfers and search"
+          }
+        },
+        {
+          src: "assets/patristats/04-titres-catalogue-scpi.jpg",
+          caption: {
+            fr: "Ajout de titres (Mode Débutant) — Recherche Yahoo Finance / CoinGecko + catalogues 1 clic ETF PEA, SCPI & Fonds en euros",
+            en: "Add Securities (Beginner Mode) — Yahoo Finance / CoinGecko lookup + 1-click PEA ETF, REIT/SCPI & Euro-fund catalogs"
+          }
+        }
+      ],
+      caseStudy: {
+        problem: {
+          fr: "Suivre un patrimoine diversifié en France (livrets, PEA, Assurance-Vie, PER, PEE, CTO, SCPI, crypto) impose souvent de jongler entre des fichiers Excel fragiles ou des agrégateurs payants aux connexions bancaires instables, rarement justes sur la fiscalité française et les frais cachés.",
+          en: "Tracking a diversified French portfolio (savings, PEA, life insurance, PER, PEE, brokerage, REITs, crypto) usually means fragile spreadsheets or paid aggregators with flaky bank sync and oversimplified tax/fee modeling."
+        },
+        solution: {
+          fr: "MVP v1.1 full-stack en développement actif (bêta privée prête, ouverture publique préparée via la feuille de route V1.2) : architecture Next.js 15 App Router + Prisma + Supabase PostgreSQL combinant mode Débutant pédagogique (tutoriel, guides, catalogues 1 clic) et mode Expert (Performance/Drawdown/GICS, diagnostic, import CSV, fiscalité/retraite, DCA 1 clic, rapport PDF et espace /profil RGPD).",
+          en: "Full-stack MVP v1.1 under active development (private beta ready, public launch tracked via the V1.2 roadmap): Next.js 15 App Router + Prisma + Supabase PostgreSQL combining a guided Beginner mode (tutorial, guides, 1-click catalogs) and an Expert mode (Performance/Drawdown/GICS, diagnostics, CSV import, tax/retirement, 1-click DCA, PDF report and GDPR /profil center)."
+        },
+        architecture: {
+          fr: [
+            "Séparation stricte entre le moteur financier pur (`src/lib/finance/`: `engine.ts`, `performance.ts`, `diagnostics.ts`, `analytics.ts`, `csv.ts`, sans dépendance DOM/BDD) et la couche Next.js Server Actions + Prisma ORM.",
+            "Module Performance dédié (`performance.ts`) : fenêtrage calendaire `1S`→`Tout`/Perso, filtrage multi-comptes, courbe de Drawdown, recherche binaire `priceHistory` et décomposition sectorielle GICS / géographique en look-through.",
+            "Schéma PostgreSQL Supabase en 6 tables (`accounts`, `securities`, `security_prices`, `transactions`, `other_assets`, `user_settings`) avec virements internes liés (`transfer_id`), DCA 1 clic atomique et cours gratuits normalisés (cache FX & batch CoinGecko).",
+            "3 designs persistés en BDD (`Or · Mauve · Noir`, `Ardoise · Émeraude`, `Classique`) avec script anti-FOUC protégé par nonce CSP, `next/dynamic` sur Recharts, toasts/spinners et vues cartes responsives mobile."
+          ],
+          en: [
+            "Strict separation between the pure financial engine (`src/lib/finance/`: `engine.ts`, `performance.ts`, `diagnostics.ts`, `analytics.ts`, `csv.ts`, zero DOM/DB coupling) and Next.js Server Actions + Prisma ORM.",
+            "Dedicated Performance module (`performance.ts`): `1W`–`All`/Custom date windows, multi-account filtering, Drawdown curve, binary-search `priceHistory` and look-through GICS sector & geographic breakdown.",
+            "6-table Supabase PostgreSQL schema with `transfer_id`-linked transfers, atomic 1-click DCA execution, and free normalized market quotes (FX cache & batched CoinGecko calls).",
+            "3 DB-persisted UI designs with CSP-nonced anti-FOUC bootstrap script, lazy-loaded Recharts (`next/dynamic`), global toasts/spinners and responsive mobile card views."
+          ]
+        },
+        security: {
+          fr: [
+            "Sécurité HTTP & Auth : CSP avec nonce cryptographique par requête, HSTS, `poweredByHeader: false`, mots de passe 12 caractères min. + consentement CGU validé Zod, parcours `/forgot-password` & `/update-password`, pages légales et disclaimers AMF/CIF.",
+            "Exemples de corrections issues des revues : normalisation `GBp`/`GBX ÷ 100` (titres cotés en pence à Londres), passage du calculateur DCA en `O(N)` anti-boucle CPU, verrous SQL `pg_advisory_xact_lock` et défense CSV Formula Injection (`escapeCsvCell`).",
+            "Conformité RGPD intégrée dans `/profil` : portabilité JSON/CSV (Art. 20), réinitialisation du portefeuille en 1 clic et droit à l'effacement (Art. 17) avec purge transactionnelle Prisma + suppression Auth.",
+            "68 tests unitaires Vitest verts et démarche d'auto-revues critiques multi-angles (justesse financière, UX mobile-first, AppSec/RGPD, résilience SaaS) pilotant les derniers correctifs V1.2 avant ouverture publique."
+          ],
+          en: [
+            "HTTP & Auth security: per-request cryptographic CSP nonce, HSTS, `poweredByHeader: false`, 12-char password policy + Zod-validated terms consent, `/forgot-password` & `/update-password` flows, legal pages and AMF/CIF non-advice disclaimers.",
+            "Key review fixes: London `GBp`/`GBX ÷ 100` pence normalization, `O(N)` DCA redistribution guard, `pg_advisory_xact_lock` transactional locks and CSV Formula Injection neutralization (`escapeCsvCell`).",
+            "Built-in GDPR `/profil` center: JSON/CSV portability (Art. 20), 1-click portfolio reset and right to erasure (Art. 17) with transactional Prisma purge + Auth deletion.",
+            "68 passing Vitest unit tests backed by structured multi-angle reviews (financial accuracy, mobile-first UX, AppSec/GDPR, SaaS resilience) driving final V1.2 hardening before public launch."
+          ]
+        }
       }
     }
   ]

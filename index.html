@@ -3,23 +3,62 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Pierre Esnée — Développeur Logiciel &amp; Applications</title>
-  <meta name="description" content="Portfolio de Pierre Esnée : développement logiciel et applicatif polyvalent (Desktop, Mobile & Web), performance, sécurité et tests automatisés." />
+  <title>Pierre Esnée — Développeur Logiciel &amp; Web Full-Stack</title>
+  <meta name="description" content="Portfolio de Pierre Esnée : développement logiciel desktop (C# / .NET 8) et web full-stack (Next.js / TypeScript / PostgreSQL), sécurité logicielle et 103 tests automatisés." />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <link rel="canonical" href="https://ngz-pierre.github.io/" />
 
   <!-- OpenGraph & partage LinkedIn / Teams / Slack -->
   <meta property="og:type" content="website" />
-  <meta property="og:title" content="Pierre Esnée — Développeur Logiciel &amp; Applications" />
-  <meta property="og:description" content="Applications desktop, mobiles et web conçues de bout en bout : performance, sécurité logicielle, UX soignée et tests automatisés." />
+  <meta property="og:site_name" content="Pierre Esnée — Portfolio" />
+  <meta property="og:locale" content="fr_FR" />
+  <meta property="og:url" content="https://ngz-pierre.github.io/" />
+  <meta property="og:title" content="Pierre Esnée — Développeur Logiciel &amp; Web Full-Stack" />
+  <meta property="og:description" content="Applications desktop Windows (.NET 8) et SaaS web full-stack (Next.js / TypeScript / PostgreSQL) : architecture découplée, sécurité et 103 tests automatisés." />
   <meta property="og:image" content="https://ngz-pierre.github.io/assets/opticlean/01-tableau-de-bord.jpg" />
+  <meta property="og:image:alt" content="Aperçu du tableau de bord temps réel Opti&Clean conçu par Pierre Esnée" />
   <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Pierre Esnée — Développeur Logiciel &amp; Web Full-Stack" />
+  <meta name="twitter:description" content="Applications desktop C# / .NET 8 et SaaS web full-stack Next.js / TypeScript : architecture, sécurité et tests automatisés." />
+  <meta name="twitter:image" content="https://ngz-pierre.github.io/assets/opticlean/01-tableau-de-bord.jpg" />
 
-  <!-- Anti-FOUC : applique immédiatement le thème mémorisé avant le premier rendu -->
+  <!-- Données structurées JSON-LD (SEO Person + WebSite) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "Person",
+          "name": "Pierre Esnée",
+          "url": "https://ngz-pierre.github.io/",
+          "jobTitle": "Développeur Logiciel & Web Full-Stack",
+          "sameAs": [
+            "https://github.com/nGz-Pierre",
+            "https://www.linkedin.com/in/pierre-esnee-90884497/"
+          ],
+          "knowsAbout": ["C#", ".NET 8", "Next.js", "TypeScript", "PostgreSQL", "Prisma", "Supabase", "Application Security", "Automated Testing"]
+        },
+        {
+          "@type": "WebSite",
+          "name": "Portfolio de Pierre Esnée",
+          "url": "https://ngz-pierre.github.io/",
+          "inLanguage": ["fr", "en"]
+        }
+      ]
+    }
+  </script>
+
+  <!-- Anti-FOUC : applique immédiatement thème et langue mémorisés avant le premier rendu -->
   <script>
     (function () {
       try {
         var saved = localStorage.getItem('portfolio_theme');
         if (saved === 'light' || saved === 'dark') {
           document.documentElement.setAttribute('data-theme', saved);
+        }
+        var lang = localStorage.getItem('portfolio_lang');
+        if (lang === 'fr' || lang === 'en') {
+          document.documentElement.lang = lang;
         }
       } catch (e) {}
     })();
@@ -28,18 +67,26 @@
   <!-- Favicon SVG intégré (zéro 404 console) -->
   <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23090a0d'/%3E%3Crect x='2' y='2' width='60' height='60' rx='12' fill='none' stroke='%23f59e0b' stroke-width='3'/%3E%3Ctext x='32' y='41' text-anchor='middle' font-family='monospace' font-weight='700' font-size='26' fill='%23f59e0b'%3EPE%3C/text%3E%3C/svg%3E" />
 
+  <!-- Préchargement image LCP -->
+  <link rel="preload" as="image" href="assets/opticlean/01-tableau-de-bord.jpg" fetchpriority="high" />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/styles.css" />
 </head>
 <body id="top">
+  <a class="skip-link" id="skip-link" href="#main-content" data-i18n="aria.skipMain">Aller au contenu principal</a>
+
   <div class="bg-grid" aria-hidden="true"></div>
   <div class="bg-orb bg-orb-1" aria-hidden="true"></div>
   <div class="bg-orb bg-orb-2" aria-hidden="true"></div>
 
+  <!-- Annonces dynamiques lecteurs d'écran -->
+  <span class="sr-only" id="a11y-status" aria-live="polite" aria-atomic="true"></span>
+
   <!-- Header -->
-  <header class="site-header">
+  <header class="site-header" id="site-header">
     <div class="container header-inner">
       <a href="#top" class="brand" aria-label="Pierre Esnée">
         <span class="brand-mark" id="brand-initials">PE</span>
@@ -47,22 +94,22 @@
       </a>
 
       <nav class="nav-links" id="nav-links" aria-label="Navigation principale">
-        <a href="#top" class="js-scroll-top" data-i18n="nav.home">Accueil</a>
-        <a href="#projects" data-i18n="nav.projects">Projets</a>
-        <a href="#approach" data-i18n="nav.approach">Démarche</a>
-        <a href="#skills" data-i18n="nav.skills">Stack</a>
-        <a href="#about" data-i18n="nav.about">Parcours</a>
-        <a href="#contact" data-i18n="nav.contact">Contact</a>
+        <a href="#top" class="js-scroll-top active" data-section="top" data-i18n="nav.home">Accueil</a>
+        <a href="#projects" data-section="projects" data-i18n="nav.projects">Projets</a>
+        <a href="#approach" data-section="approach" data-i18n="nav.approach">Démarche</a>
+        <a href="#skills" data-section="skills" data-i18n="nav.skills">Stack</a>
+        <a href="#about" data-section="about" data-i18n="nav.about">Parcours</a>
+        <a href="#contact" data-section="contact" data-i18n="nav.contact">Contact</a>
       </nav>
 
       <div class="header-controls">
-        <button class="pill-btn lang-toggle" id="lang-toggle" type="button" aria-label="Language / Langue">
-          <span class="lang-opt" data-lang="fr">FR</span>
-          <span class="lang-sep">/</span>
+        <button class="pill-btn lang-toggle" id="lang-toggle" type="button" aria-label="Passer le site en anglais">
+          <span class="lang-opt active" data-lang="fr">FR</span>
+          <span class="lang-sep" aria-hidden="true">/</span>
           <span class="lang-opt" data-lang="en">EN</span>
         </button>
 
-        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Theme">
+        <button class="icon-btn theme-toggle" id="theme-toggle" type="button" aria-label="Passer en thème clair" aria-pressed="false">
           <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="12" r="4"></circle>
             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
@@ -72,7 +119,7 @@
           </svg>
         </button>
 
-        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="mobile-menu">
+        <button class="icon-btn menu-toggle" id="menu-toggle" type="button" aria-label="Ouvrir le menu de navigation" aria-expanded="false" aria-controls="mobile-menu">
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
             <path d="M4 7h16M4 12h16M4 17h16"></path>
           </svg>
@@ -91,7 +138,13 @@
     </nav>
   </header>
 
-  <main>
+  <main id="main-content" tabindex="-1">
+    <noscript>
+      <div class="container noscript-banner">
+        JavaScript est désactivé : la version statique française reste lisible ci-dessous. Pour la galerie plein écran, le changement de thème ou la version anglaise, activez JavaScript.
+      </div>
+    </noscript>
+
     <!-- Hero -->
     <section class="hero">
       <div class="container hero-stage">
@@ -102,7 +155,7 @@
             <div class="emblem-ring emblem-ring-inner"></div>
             <div class="emblem-core">
               <span class="emblem-code" id="emblem-code">&lt;PE/&gt;</span>
-              <span class="emblem-sub">APPS · SYS · WEB</span>
+              <span class="emblem-sub">SYS · WEB · DATA</span>
             </div>
           </div>
 
@@ -115,23 +168,24 @@
               <span id="hero-hello">Bonjour, je suis <strong>Pierre Esnée</strong></span>
             </div>
 
-            <p class="hero-kicker" id="hero-availability"></p>
+            <p class="hero-kicker" id="hero-availability">Reconversion Tech · Entrée en formation janvier 2027 — Desktop &amp; Web Full-Stack</p>
 
-            <h1 class="hero-title" id="hero-title">Développement <span class="gradient-text">logiciel &amp; applicatif</span>, du système au mobile.</h1>
+            <h1 class="hero-title" id="hero-title">Développement <span class="gradient-text">logiciel &amp; web full-stack</span>, du système au SaaS.</h1>
 
             <div class="typing-line">
               <span class="typing-prefix" data-i18n="hero.rolePrefix">Domaines :</span>
-              <span class="typing-text" id="typing-role"></span>
+              <span class="sr-only" id="typing-sr-roles">Applications Desktop C# / .NET 8, SaaS Web Full-Stack (Next.js / TypeScript), Cap 2027 : Automatisation &amp; Agrégation de données</span>
+              <span class="typing-text" id="typing-role" aria-hidden="true">Applications Desktop C# / .NET 8</span>
               <span class="typing-cursor" aria-hidden="true">|</span>
             </div>
 
-            <p class="hero-subtitle" id="hero-subtitle"></p>
+            <p class="hero-subtitle" id="hero-subtitle">Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif au SaaS financier — en combinant développement assisté par IA, architecture modulaire, sécurité et 103 tests automatisés.</p>
 
             <div class="hero-actions">
               <a href="#projects" class="btn btn-primary" data-i18n="hero.ctaProjects">Voir mes projets</a>
-              <span id="hero-cv-slot"></span>
+              <span id="hero-cv-slot" hidden></span>
               <a href="#contact" class="btn btn-secondary" data-i18n="hero.ctaContact">Me contacter</a>
-              <a href="#" class="btn btn-ghost" id="hero-github" target="_blank" rel="noopener noreferrer">
+              <a href="https://github.com/nGz-Pierre" class="btn btn-ghost" id="hero-github" target="_blank" rel="noopener noreferrer">
                 <svg viewBox="0 0 24 24" fill="currentColor" class="btn-icon" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55v-1.94c-3.2.7-3.87-1.54-3.87-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.71 1.26 3.37.96.1-.75.4-1.26.73-1.55-2.55-.29-5.23-1.28-5.23-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.04 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.62 1.58.23 2.75.11 3.04.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.25 5.67.41.36.78 1.07.78 2.15v3.19c0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5z"/></svg>
                 <span>GitHub</span>
               </a>
@@ -141,16 +195,54 @@
       </div>
     </section>
 
-    <!-- Featured Projects (placed high for recruiters) -->
+    <!-- Featured Projects (placed high for recruiters; static FR fallback for SEO/no-JS) -->
     <section class="section" id="projects">
       <div class="container">
         <div class="section-head">
           <span class="section-eyebrow" data-i18n="projects.eyebrow">RÉALISATIONS</span>
           <h2 class="section-title" data-i18n="projects.title">Projets mis en avant</h2>
-          <p class="section-desc" data-i18n="projects.desc"></p>
+          <p class="section-desc" data-i18n="projects.desc">Conception d'applications de bout en bout : desktop natif Windows, SaaS web full-stack responsive, sécurité et tests automatisés.</p>
         </div>
 
-        <div class="projects-stack" id="projects-grid"></div>
+        <div class="projects-stack" id="projects-grid">
+          <article class="feature-project">
+            <div class="feature-content">
+              <span class="feature-eyebrow">PROJET LIVRÉ</span>
+              <div class="badge-row">
+                <span class="badge badge-green">v2.0.2</span>
+                <span class="badge badge-muted">2026</span>
+              </div>
+              <h3 class="feature-title">Opti&amp;Clean</h3>
+              <div class="feature-glass-box">
+                <p>Utilitaire Windows 11 conçu en C# / .NET 8 (exécutable unique de 1,7 Mo) combinant télémétrie matérielle native (Win32, WMI, NVIDIA NVML), entretien prudent et 35 tests unitaires xUnit.</p>
+              </div>
+            </div>
+            <div class="feature-visual">
+              <div class="visual-frame">
+                <img class="project-main-img" src="assets/opticlean/01-tableau-de-bord.jpg" alt="Tableau de bord temps réel Opti&Clean" fetchpriority="high" />
+              </div>
+            </div>
+          </article>
+
+          <article class="feature-project reversed">
+            <div class="feature-content">
+              <span class="feature-eyebrow">SAAS EN DÉVELOPPEMENT</span>
+              <div class="badge-row">
+                <span class="badge badge-dev">MVP v1.1</span>
+                <span class="badge badge-muted">2026</span>
+              </div>
+              <h3 class="feature-title">Patristats Fast</h3>
+              <div class="feature-glass-box">
+                <p>Application web SaaS full-stack (Next.js 15, TypeScript, Prisma, Supabase PostgreSQL &amp; RLS) pour suivre un patrimoine sur 8 enveloppes françaises : Performance/Drawdown, sectoriel GICS, fiscalité/retraite et 68 tests Vitest.</p>
+              </div>
+            </div>
+            <div class="feature-visual">
+              <div class="visual-frame">
+                <img class="project-main-img" src="assets/patristats/01-situation-or-mauve.jpg" alt="Tableau de bord Situation Patristats Fast" loading="lazy" />
+              </div>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -158,9 +250,9 @@
     <section class="section" id="approach">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow" data-i18n="approach.eyebrow">INGÉNIERIE & QUALITÉ</span>
+          <span class="section-eyebrow" data-i18n="approach.eyebrow">INGÉNIERIE &amp; QUALITÉ</span>
           <h2 class="section-title" data-i18n="approach.title">Ma démarche technique</h2>
-          <p class="section-desc" data-i18n="approach.desc"></p>
+          <p class="section-desc" data-i18n="approach.desc">Quatre principes concrets appliqués aussi bien côté système Windows que sur mes architectures web full-stack.</p>
         </div>
 
         <div class="pillars-grid" id="pillars-grid"></div>
@@ -172,8 +264,8 @@
       <div class="container">
         <div class="orbit-header">
           <span class="section-eyebrow" data-i18n="skills.eyebrow">ÉCOSYSTÈME TECHNIQUE</span>
-          <h2 class="section-title" data-i18n="skills.title">Technologies & savoir-faire</h2>
-          <p class="section-desc" data-i18n="skills.desc"></p>
+          <h2 class="section-title" data-i18n="skills.title">Technologies &amp; axes de progression</h2>
+          <p class="section-desc" data-i18n="skills.desc">Stack pratiquée sur mes deux projets (C# / .NET 8 et Next.js / TypeScript) et cap 2027 vers l'automatisation.</p>
         </div>
 
         <div class="orbit-badges" id="orbit-badges"></div>
@@ -228,21 +320,21 @@
     <section class="section" id="about">
       <div class="container">
         <div class="section-head">
-          <span class="section-eyebrow" data-i18n="about.eyebrow">PARCOURS & PROFIL</span>
-          <h2 class="section-title" data-i18n="about.title">À propos & parcours</h2>
-          <p class="section-desc" data-i18n="about.desc"></p>
+          <span class="section-eyebrow" data-i18n="about.eyebrow">PARCOURS &amp; PROFIL</span>
+          <h2 class="section-title" data-i18n="about.title">À propos &amp; parcours</h2>
+          <p class="section-desc" data-i18n="about.desc">Présentation synthétique, repères clés et accès au CV PDF.</p>
         </div>
 
         <div class="about-grid">
           <div class="about-summary-card">
             <h3 data-i18n="about.profileTitle">Profil</h3>
-            <p id="about-bio"></p>
+            <p id="about-bio">Issu d'un parcours hors informatique initiale et en reconversion active, j'assume pleinement mon utilisation de l'IA comme levier de réalisation et d'apprentissage. Dès janvier 2027, j'entre en formation pour consolider mes fondamentaux informatiques et monter en puissance sur l'automatisation et l'agrégation de données.</p>
             <div class="about-meta" id="about-meta"></div>
             <div class="about-cv-wrap" id="about-cv-slot"></div>
           </div>
 
           <div class="timeline-card">
-            <h3 data-i18n="about.timelineTitle">Repères & expériences</h3>
+            <h3 data-i18n="about.timelineTitle">Repères &amp; réalisations</h3>
             <ol class="timeline-list" id="timeline-list"></ol>
           </div>
         </div>
@@ -256,24 +348,29 @@
           <div class="contact-copy">
             <span class="section-eyebrow" data-i18n="contact.eyebrow">CONTACT</span>
             <h2 class="section-title" data-i18n="contact.title">Échangeons autour de vos projets</h2>
-            <p class="contact-desc" data-i18n="contact.desc"></p>
+            <p class="contact-desc" data-i18n="contact.desc">Recruteur, responsable technique ou équipe produit ? Contactez-moi directement par email ou via LinkedIn et GitHub.</p>
           </div>
 
           <div class="contact-actions">
-            <button class="btn btn-primary copy-btn" id="copy-email-btn" type="button">
-              <span id="copy-email-label">Copier l'email</span>
-              <span class="mono-email" id="contact-email-text"></span>
-            </button>
-            <div class="contact-links" id="contact-links"></div>
+            <div class="contact-email-row">
+              <button class="btn btn-primary copy-btn" id="copy-email-btn" type="button">
+                <span id="copy-email-label">Copier l'email</span>
+              </button>
+              <a class="mono-email-link" id="contact-email-text" href="mailto:ngz_44@hotmail.fr">ngz_44@hotmail.fr</a>
+            </div>
+            <div class="contact-links" id="contact-links">
+              <a class="btn btn-secondary" href="https://github.com/nGz-Pierre" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+              <a class="btn btn-secondary" href="https://www.linkedin.com/in/pierre-esnee-90884497/" target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+            </div>
           </div>
         </div>
       </div>
     </section>
   </main>
 
-  <footer class="site-footer">
+  <footer class="site-footer" id="site-footer">
     <div class="container footer-inner">
-      <p id="footer-copy"></p>
+      <p id="footer-copy">© 2026 Pierre Esnée — Portfolio.</p>
       <a href="#top" class="back-top js-scroll-top" data-i18n="footer.backTop">Haut de page ↑</a>
     </div>
   </footer>
@@ -287,23 +384,23 @@
           <h3 class="modal-title" id="modal-title"></h3>
           <p class="modal-tagline" id="modal-tagline"></p>
         </div>
-        <button class="icon-btn modal-close" id="modal-close" type="button" aria-label="Close">✕</button>
+        <button class="icon-btn modal-close" id="modal-close" type="button" aria-label="Fermer">✕</button>
       </div>
 
-      <div class="modal-tabs" id="modal-tabs" role="tablist"></div>
-      <div class="modal-body" id="modal-body" role="tabpanel"></div>
+      <div class="modal-tabs" id="modal-tabs" role="tablist" aria-label="Sections de l'étude de cas"></div>
+      <div class="modal-body" id="modal-body" role="tabpanel" tabindex="0"></div>
     </div>
   </div>
 
   <!-- Fullscreen Image Lightbox -->
-  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image preview" hidden>
-    <button class="icon-btn lightbox-close" id="lightbox-close" type="button" aria-label="Close">✕</button>
-    <button class="icon-btn lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Previous">‹</button>
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Visionneuse d'images plein écran" hidden>
+    <button class="icon-btn lightbox-close" id="lightbox-close" type="button" aria-label="Fermer">✕</button>
+    <button class="icon-btn lightbox-nav lightbox-prev" id="lightbox-prev" type="button" aria-label="Image précédente">‹</button>
     <figure class="lightbox-figure">
-      <img id="lightbox-img" src="" alt="" />
+      <img id="lightbox-img" alt="" decoding="async" />
       <figcaption id="lightbox-caption"></figcaption>
     </figure>
-    <button class="icon-btn lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Next">›</button>
+    <button class="icon-btn lightbox-nav lightbox-next" id="lightbox-next" type="button" aria-label="Image suivante">›</button>
   </div>
 
   <script src="data/portfolio-data.js"></script>

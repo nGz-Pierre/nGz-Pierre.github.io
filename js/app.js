@@ -5,6 +5,17 @@
   const STORAGE_LANG = "portfolio_lang";
   const STORAGE_THEME = "portfolio_theme";
 
+  const PILLAR_ICONS = {
+    shield:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>',
+    cpu:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v3M15 1v3M9 20v3M15 20v3M20 9h3M20 14h3M1 9h3M1 14h3"/></svg>',
+    check:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>',
+    compass:
+      '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/></svg>'
+  };
+
   function safeGetStorage(key) {
     try {
       return localStorage.getItem(key);
@@ -31,6 +42,9 @@
   let lightboxTriggerEl = null;
   let lightboxImages = [];
   let lightboxIndex = 0;
+  let touchStartX = null;
+
+  const selectedShotByProject = Object.create(null);
 
   let typingTimer = null;
   let copyEmailTimer = null;
@@ -49,16 +63,54 @@
 
   const ui = (key) => data.ui[currentLang]?.[key] ?? data.ui.fr?.[key] ?? key;
 
+  function announce(message) {
+    const statusEl = document.getElementById("a11y-status");
+    if (!statusEl) return;
+    statusEl.textContent = "";
+    window.requestAnimationFrame(() => {
+      statusEl.textContent = message;
+    });
+  }
+
+  function updateThemeButtonAria() {
+    const btn = document.getElementById("theme-toggle");
+    if (!btn) return;
+    const label = ui(currentTheme === "dark" ? "aria.themeLight" : "aria.themeDark");
+    btn.setAttribute("aria-label", label);
+    btn.setAttribute("title", label);
+    btn.setAttribute("aria-pressed", String(currentTheme === "light"));
+  }
+
+  function updateLangButtonAria() {
+    const btn = document.getElementById("lang-toggle");
+    if (!btn) return;
+    const label = ui(currentLang === "fr" ? "aria.langToEn" : "aria.langToFr");
+    btn.setAttribute("aria-label", label);
+    btn.setAttribute("title", label);
+  }
+
+  function updateMenuButtonAria() {
+    const mobileMenu = document.getElementById("mobile-menu");
+    const menuToggle = document.getElementById("menu-toggle");
+    if (!mobileMenu || !menuToggle) return;
+    const isOpen = !mobileMenu.hidden;
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+    menuToggle.setAttribute("aria-label", ui(isOpen ? "aria.menuClose" : "aria.menuOpen"));
+  }
+
   function applyTheme(theme) {
     currentTheme = theme;
     document.documentElement.setAttribute("data-theme", theme);
     safeSetStorage(STORAGE_THEME, theme);
+    updateThemeButtonAria();
   }
 
   function startTypingLoop() {
     if (typingTimer) clearTimeout(typingTimer);
     const el = document.getElementById("typing-role");
+    const srEl = document.getElementById("typing-sr-roles");
     const roles = data.profile.roles?.[currentLang] || [];
+    if (srEl) srEl.textContent = roles.join(", ");
     if (!el || !roles.length) return;
 
     if (prefersReducedMotion()) {
@@ -73,6 +125,10 @@
   }
 
   function tickTyping() {
+    if (document.hidden) {
+      typingTimer = setTimeout(tickTyping, 1200);
+      return;
+    }
     const el = document.getElementById("typing-role");
     const roles = data.profile.roles?.[currentLang] || [];
     if (!el || !roles.length) return;
@@ -83,7 +139,7 @@
       el.textContent = target.slice(0, charIndex);
       if (charIndex >= target.length) {
         isDeleting = true;
-        typingTimer = setTimeout(tickTyping, 2200);
+        typingTimer = setTimeout(tickTyping, 2400);
         return;
       }
       typingTimer = setTimeout(tickTyping, 46);
@@ -114,10 +170,12 @@
     });
 
     // Traduction des attributs ARIA / labels dynamiques
-    document.getElementById("theme-toggle").setAttribute("aria-label", ui("aria.theme"));
-    document.getElementById("theme-toggle").setAttribute("title", ui("aria.theme"));
-    document.getElementById("menu-toggle").setAttribute("aria-label", ui("aria.menu"));
+    updateThemeButtonAria();
+    updateLangButtonAria();
+    updateMenuButtonAria();
     document.getElementById("modal-close").setAttribute("aria-label", ui("aria.close"));
+    document.getElementById("modal-tabs").setAttribute("aria-label", ui("aria.modalTabs"));
+    document.getElementById("lightbox").setAttribute("aria-label", ui("aria.lightbox"));
     document.getElementById("lightbox-close").setAttribute("aria-label", ui("aria.close"));
     document.getElementById("lightbox-prev").setAttribute("aria-label", ui("aria.prev"));
     document.getElementById("lightbox-next").setAttribute("aria-label", ui("aria.next"));
@@ -131,11 +189,14 @@
     startTypingLoop();
 
     if (activeModalProject && !document.getElementById("case-modal").hidden) {
-      renderModal(activeModalProject, activeModalTab);
+      renderModal(activeModalProject, activeModalTab, false, true);
+    }
+    if (!document.getElementById("lightbox").hidden) {
+      updateLightbox(false);
     }
   }
 
-  function renderCvButtonHtml(activeClass = "btn-secondary") {
+  function renderCvButtonHtml(activeClass = "btn-secondary", showPendingFallback = true) {
     const cvUrl = data.profile.cvUrl;
     if (cvUrl) {
       return `<a href="${escapeAttr(cvUrl)}" class="btn ${activeClass}" download target="_blank" rel="noopener noreferrer">
@@ -143,6 +204,7 @@
         <span>${escapeHtml(ui("btn.cvDownload"))}</span>
       </a>`;
     }
+    if (!showPendingFallback) return "";
     return `<button type="button" class="btn btn-ghost is-pending" disabled title="${escapeAttr(ui("btn.cvSoon"))}">
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" class="btn-icon" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
       <span>${escapeHtml(ui("btn.cvSoon"))}</span>
@@ -156,14 +218,36 @@
     document.getElementById("emblem-code").textContent = `<${p.initials}/>`;
     document.getElementById("orbit-core-initials").textContent = p.initials;
     document.title = currentLang === "fr"
-      ? `${p.name} — Développeur Logiciel & Applications`
-      : `${p.name} — Software & Application Developer`;
+      ? `${p.name} — Développeur Logiciel & Web Full-Stack`
+      : `${p.name} — Desktop & Full-Stack Web Developer`;
 
-    document.getElementById("hero-hello").innerHTML = t(p.hello);
+    // Construction DOM sûre sans innerHTML brut
+    const helloEl = document.getElementById("hero-hello");
+    helloEl.textContent = `${t(p.helloPrefix)} `;
+    const strongName = document.createElement("strong");
+    strongName.textContent = p.name;
+    helloEl.appendChild(strongName);
+
     document.getElementById("hero-availability").textContent = t(p.availability);
-    document.getElementById("hero-title").innerHTML = t(p.heroTitle);
+
+    const titleEl = document.getElementById("hero-title");
+    const titleParts = p.heroTitle?.[currentLang] || p.heroTitle?.fr;
+    if (titleParts && typeof titleParts === "object") {
+      titleEl.textContent = "";
+      titleEl.appendChild(document.createTextNode(titleParts.prefix || ""));
+      const accentSpan = document.createElement("span");
+      accentSpan.className = "gradient-text";
+      accentSpan.textContent = titleParts.accent || "";
+      titleEl.appendChild(accentSpan);
+      titleEl.appendChild(document.createTextNode(titleParts.suffix || ""));
+    }
+
     document.getElementById("hero-subtitle").textContent = t(p.heroSubtitle);
-    document.getElementById("hero-cv-slot").innerHTML = renderCvButtonHtml("btn-secondary");
+
+    const heroCvSlot = document.getElementById("hero-cv-slot");
+    const heroCvHtml = renderCvButtonHtml("btn-secondary", false);
+    heroCvSlot.innerHTML = heroCvHtml;
+    heroCvSlot.hidden = !heroCvHtml;
 
     const ghBtn = document.getElementById("hero-github");
     if (p.githubUrl) {
@@ -180,12 +264,12 @@
   function renderProjects() {
     const stack = document.getElementById("projects-grid");
     stack.innerHTML = "";
-    let shippedIdx = 0;
+    let visualIdx = 0;
 
-    data.projects.forEach((proj) => {
+    data.projects.forEach((proj, projIndex) => {
       const projName = t(proj.name);
 
-      if (proj.status === "upcoming") {
+      if (proj.status === "upcoming" && !proj.caseStudy) {
         const upcomingStack = Array.isArray(proj.stack)
           ? proj.stack
           : (proj.stack?.[currentLang] || proj.stack?.fr || []);
@@ -194,7 +278,7 @@
         strip.innerHTML = `
           <div class="upcoming-strip-main">
             <div class="badge-row" style="margin-bottom:0.2rem">
-              <span class="badge">${escapeHtml(ui("project.upcomingLabel"))}</span>
+              <span class="badge badge-dev">${escapeHtml(ui("project.upcomingLabel"))}</span>
               <span class="badge badge-muted">${escapeHtml(proj.year || "")}</span>
             </div>
             <h3 class="upcoming-strip-title">${escapeHtml(projName)}</h3>
@@ -207,21 +291,34 @@
         return;
       }
 
-      const isReversed = shippedIdx % 2 === 1;
-      shippedIdx++;
-      const row = document.createElement("article");
-      row.className = `feature-project${isReversed ? " reversed" : ""}`;
-
+      const isUpcoming = proj.status === "upcoming";
       const shots = proj.screenshots || [];
-      const firstSrc = shots[0]?.src || "";
-      const firstCap = shots[0] ? t(shots[0].caption) : projName;
+      const hasVisual = shots.length > 0;
+      const isReversed = hasVisual && visualIdx % 2 === 1;
+      visualIdx++;
+
+      const activeIdx = Math.min(selectedShotByProject[proj.id] || 0, Math.max(0, shots.length - 1));
+      const row = document.createElement("article");
+      row.className = `feature-project${isReversed ? " reversed" : ""}${!hasVisual ? " no-visual" : ""}`;
+
+      const activeShot = shots[activeIdx];
+      const activeSrc = activeShot?.src || "";
+      const activeCap = activeShot ? t(activeShot.caption) : projName;
+      const stackItems = Array.isArray(proj.stack)
+        ? proj.stack
+        : (proj.stack?.[currentLang] || proj.stack?.fr || []);
+
+      const isLcpImg = projIndex === 0;
+      const mainImgAttrs = isLcpImg
+        ? 'fetchpriority="high" decoding="async"'
+        : 'loading="lazy" decoding="async"';
 
       row.innerHTML = `
         <div class="feature-content">
-          <span class="feature-eyebrow">${escapeHtml(ui("project.featuredLabel"))}</span>
+          <span class="feature-eyebrow">${escapeHtml(ui(isUpcoming ? "project.upcomingEyebrow" : "project.featuredLabel"))}</span>
           <div class="badge-row">
-            <span class="badge badge-green">${escapeHtml(proj.version)}</span>
-            <span class="badge">${escapeHtml(proj.year)}</span>
+            <span class="badge ${isUpcoming ? "badge-dev" : "badge-green"}">${escapeHtml(proj.version)}</span>
+            <span class="badge badge-muted">${escapeHtml(proj.year)}</span>
           </div>
           <h3 class="feature-title">${escapeHtml(projName)}</h3>
 
@@ -248,33 +345,35 @@
           </div>
 
           <div class="stack-tags">
-            ${(proj.stack || []).map((s) => `<span class="tag">${escapeHtml(s)}</span>`).join("")}
+            ${stackItems.map((s) => `<span class="tag">${escapeHtml(t(s))}</span>`).join("")}
           </div>
 
           <div class="project-actions">
             ${proj.caseStudy ? `<button type="button" class="btn btn-primary js-open-case">${escapeHtml(ui("btn.caseStudy"))}</button>` : ""}
             ${shots.length ? `<button type="button" class="btn btn-secondary js-open-gallery">${escapeHtml(ui("btn.gallery"))} (${shots.length})</button>` : ""}
+            ${proj.demoUrl ? `<a class="btn btn-secondary" href="${escapeAttr(proj.demoUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ui("btn.demo"))}</a>` : ""}
             ${proj.repoUrl ? `<a class="btn btn-ghost" href="${escapeAttr(proj.repoUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ui("btn.source"))}</a>` : ""}
           </div>
         </div>
-
-        <div class="feature-visual">
+        ${
+          hasVisual
+            ? `<div class="feature-visual">
           <div class="visual-frame">
-            <button type="button" class="visual-img-btn js-zoom-main" aria-label="${escapeAttr(firstCap)}">
-              <img class="project-main-img" src="${escapeAttr(firstSrc)}" alt="${escapeAttr(firstCap)}" data-index="0" />
+            <button type="button" class="visual-img-btn js-zoom-main" aria-label="${escapeAttr(`${ui("aria.zoomImage")} ${activeCap}`)}">
+              <img class="project-main-img" src="${escapeAttr(activeSrc)}" alt="" data-index="${activeIdx}" ${mainImgAttrs} />
             </button>
             <div class="visual-caption-bar">
-              <span class="js-caption-text" title="${escapeAttr(firstCap)}">${escapeHtml(firstCap)}</span>
-              <span class="caption-hint">${escapeHtml(ui("caption.zoomHint"))} ↗</span>
+              <span class="js-caption-text" title="${escapeAttr(activeCap)}">${escapeHtml(activeCap)}</span>
+              <span class="caption-hint"><span class="js-shot-counter">${activeIdx + 1}/${shots.length}</span> · ${escapeHtml(ui("caption.zoomHint"))} ↗</span>
             </div>
             ${
               shots.length > 1
-                ? `<div class="project-thumbs">
+                ? `<div class="project-thumbs" data-count="${shots.length}">
                     ${shots
                       .map(
                         (s, sIdx) => `
-                      <button type="button" class="project-thumb ${sIdx === 0 ? "active" : ""}" data-idx="${sIdx}" aria-label="${escapeAttr(t(s.caption))}">
-                        <img src="${escapeAttr(s.src)}" alt="${escapeAttr(t(s.caption))}" loading="lazy" />
+                      <button type="button" class="project-thumb ${sIdx === activeIdx ? "active" : ""}" data-idx="${sIdx}" aria-pressed="${sIdx === activeIdx}" aria-label="${escapeAttr(`${ui("aria.selectThumb")} ${sIdx + 1}/${shots.length} : ${t(s.caption)}`)}">
+                        <img src="${escapeAttr(s.src)}" alt="" loading="lazy" decoding="async" />
                       </button>`
                       )
                       .join("")}
@@ -282,26 +381,42 @@
                 : ""
             }
           </div>
-        </div>`;
+        </div>`
+            : ""
+        }`;
 
       const mainImg = row.querySelector(".project-main-img");
       const zoomBtn = row.querySelector(".js-zoom-main");
       const captionEl = row.querySelector(".js-caption-text");
+      const counterEl = row.querySelector(".js-shot-counter");
       const thumbBtns = row.querySelectorAll(".project-thumb");
+
+      if (mainImg) {
+        mainImg.addEventListener("error", () => {
+          mainImg.alt = activeCap;
+        });
+      }
 
       thumbBtns.forEach((btn) => {
         btn.addEventListener("click", () => {
           const sIdx = Number(btn.dataset.idx);
+          selectedShotByProject[proj.id] = sIdx;
           const cap = t(shots[sIdx].caption);
           mainImg.src = shots[sIdx].src;
-          mainImg.alt = cap;
           mainImg.dataset.index = String(sIdx);
-          zoomBtn.setAttribute("aria-label", cap);
+          zoomBtn.setAttribute("aria-label", `${ui("aria.zoomImage")} ${cap}`);
           if (captionEl) {
             captionEl.textContent = cap;
             captionEl.title = cap;
           }
-          thumbBtns.forEach((b) => b.classList.toggle("active", b === btn));
+          if (counterEl) {
+            counterEl.textContent = `${sIdx + 1}/${shots.length}`;
+          }
+          thumbBtns.forEach((b) => {
+            const isSel = b === btn;
+            b.classList.toggle("active", isSel);
+            b.setAttribute("aria-pressed", String(isSel));
+          });
         });
       });
 
@@ -321,17 +436,18 @@
   function renderPillars() {
     const el = document.getElementById("pillars-grid");
     el.innerHTML = data.pillars
-      .map(
-        (item) => `
+      .map((item) => {
+        const iconSvg = PILLAR_ICONS[item.icon] || escapeHtml(item.icon || "");
+        return `
       <article class="pillar-card">
-        <div class="pillar-icon" aria-hidden="true">${item.icon}</div>
+        <div class="pillar-icon" aria-hidden="true">${iconSvg}</div>
         <div>
           <span class="pillar-num">${escapeHtml(item.num || "")}</span>
           <h3>${escapeHtml(t(item.title))}</h3>
           <p>${escapeHtml(t(item.desc))}</p>
         </div>
-      </article>`
-      )
+      </article>`;
+      })
       .join("");
   }
 
@@ -368,7 +484,7 @@
       </div>`
       )
       .join("");
-    document.getElementById("about-cv-slot").innerHTML = renderCvButtonHtml("btn-primary");
+    document.getElementById("about-cv-slot").innerHTML = renderCvButtonHtml("btn-primary", true);
 
     document.getElementById("timeline-list").innerHTML = (ab.timeline || [])
       .map(
@@ -384,8 +500,13 @@
 
   function renderContact() {
     const p = data.profile;
+    const copyBtn = document.getElementById("copy-email-btn");
+    copyBtn.classList.remove("is-copied");
     document.getElementById("copy-email-label").textContent = ui("btn.copyEmail");
-    document.getElementById("contact-email-text").textContent = p.email;
+
+    const emailLink = document.getElementById("contact-email-text");
+    emailLink.textContent = p.email;
+    emailLink.href = `mailto:${p.email}`;
 
     const linksEl = document.getElementById("contact-links");
     const links = [];
@@ -398,11 +519,16 @@
       .join("");
   }
 
-  // Modal Case Study
-  function syncBodyScroll() {
+  // Modal Case Study & Background Inertness
+  function syncOverlayState() {
     const modalOpen = !document.getElementById("case-modal").hidden;
     const lbOpen = !document.getElementById("lightbox").hidden;
-    document.body.style.overflow = modalOpen || lbOpen ? "hidden" : "";
+    const anyOpen = modalOpen || lbOpen;
+    document.body.style.overflow = anyOpen ? "hidden" : "";
+    ["site-header", "main-content", "site-footer"].forEach((id) => {
+      const el = document.getElementById(id);
+      if (el) el.inert = anyOpen;
+    });
   }
 
   function trapFocus(container, event) {
@@ -426,19 +552,19 @@
     modalTriggerEl = document.activeElement;
     activeModalProject = project;
     activeModalTab = tab;
-    renderModal(project, tab);
+    renderModal(project, tab, false, true);
     document.getElementById("case-modal").hidden = false;
-    syncBodyScroll();
+    syncOverlayState();
     document.getElementById("modal-close").focus();
   }
 
   function closeModal() {
     document.getElementById("case-modal").hidden = true;
-    syncBodyScroll();
+    syncOverlayState();
     if (modalTriggerEl && typeof modalTriggerEl.focus === "function") modalTriggerEl.focus();
   }
 
-  function renderModal(project, tab, focusActiveTab = false) {
+  function renderModal(project, tab, focusActiveTab = false, rebuildTabs = false) {
     const cs = project.caseStudy || {};
     const shots = project.screenshots || [];
     const tabs = [];
@@ -451,30 +577,49 @@
     activeModalTab = tab;
 
     document.getElementById("modal-badges").innerHTML = `
-      <span class="badge badge-green">${escapeHtml(project.version)}</span>
-      <span class="badge">${escapeHtml(project.year)}</span>`;
+      <span class="badge ${project.status === "upcoming" ? "badge-dev" : "badge-green"}">${escapeHtml(project.version)}</span>
+      ${project.status === "upcoming" ? `<span class="badge badge-muted">${escapeHtml(ui("project.upcomingLabel"))}</span>` : ""}
+      <span class="badge badge-muted">${escapeHtml(project.year)}</span>`;
     document.getElementById("modal-title").textContent = t(project.name);
     document.getElementById("modal-tagline").textContent = t(project.tagline);
 
     const tabsEl = document.getElementById("modal-tabs");
-    tabsEl.innerHTML = tabs
-      .map(
-        (tb) =>
-          `<button type="button" id="tab-${tb.id}" class="tab-btn ${tb.id === tab ? "active" : ""}" data-tab="${tb.id}" role="tab" aria-selected="${tb.id === tab}" tabindex="${tb.id === tab ? "0" : "-1"}">${escapeHtml(tb.label)}</button>`
-      )
-      .join("");
+    const needsBuild = rebuildTabs || tabsEl.dataset.projectId !== project.id || !tabsEl.children.length;
 
-    const tabBtns = Array.from(tabsEl.querySelectorAll(".tab-btn"));
-    tabBtns.forEach((btn, idx) => {
-      btn.addEventListener("click", () => renderModal(project, btn.dataset.tab));
-      btn.addEventListener("keydown", (e) => {
-        if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
-          e.preventDefault();
-          const nextIdx = (idx + (e.key === "ArrowRight" ? 1 : -1) + tabBtns.length) % tabBtns.length;
-          renderModal(project, tabBtns[nextIdx].dataset.tab, true);
-        }
+    if (needsBuild) {
+      tabsEl.dataset.projectId = project.id;
+      tabsEl.innerHTML = tabs
+        .map(
+          (tb) =>
+            `<button type="button" id="tab-${tb.id}" class="tab-btn ${tb.id === tab ? "active" : ""}" data-tab="${tb.id}" role="tab" aria-controls="modal-body" aria-selected="${tb.id === tab}" tabindex="${tb.id === tab ? "0" : "-1"}">${escapeHtml(tb.label)}</button>`
+        )
+        .join("");
+
+      const tabBtns = Array.from(tabsEl.querySelectorAll(".tab-btn"));
+      tabBtns.forEach((btn, idx) => {
+        btn.addEventListener("click", () => renderModal(project, btn.dataset.tab, true, false));
+        btn.addEventListener("keydown", (e) => {
+          if (e.key === "ArrowRight" || e.key === "ArrowLeft") {
+            e.preventDefault();
+            const nextIdx = (idx + (e.key === "ArrowRight" ? 1 : -1) + tabBtns.length) % tabBtns.length;
+            renderModal(project, tabBtns[nextIdx].dataset.tab, true, false);
+          } else if (e.key === "Home") {
+            e.preventDefault();
+            renderModal(project, tabBtns[0].dataset.tab, true, false);
+          } else if (e.key === "End") {
+            e.preventDefault();
+            renderModal(project, tabBtns[tabBtns.length - 1].dataset.tab, true, false);
+          }
+        });
       });
-    });
+    } else {
+      tabsEl.querySelectorAll(".tab-btn").forEach((btn) => {
+        const isSel = btn.dataset.tab === tab;
+        btn.classList.toggle("active", isSel);
+        btn.setAttribute("aria-selected", String(isSel));
+        btn.setAttribute("tabindex", isSel ? "0" : "-1");
+      });
+    }
 
     if (focusActiveTab) {
       tabsEl.querySelector(`#tab-${tab}`)?.focus();
@@ -482,6 +627,7 @@
 
     const bodyEl = document.getElementById("modal-body");
     bodyEl.setAttribute("aria-labelledby", `tab-${tab}`);
+    bodyEl.scrollTop = 0;
 
     if (tab === "overview") {
       bodyEl.innerHTML = `
@@ -522,8 +668,8 @@
             .map(
               (s, idx) => `
             <figure class="gallery-item">
-              <button type="button" class="gallery-btn" data-idx="${idx}" aria-label="${escapeAttr(t(s.caption))}">
-                <img src="${escapeAttr(s.src)}" alt="${escapeAttr(t(s.caption))}" loading="lazy" />
+              <button type="button" class="gallery-btn" data-idx="${idx}" aria-label="${escapeAttr(`${ui("aria.zoomImage")} ${t(s.caption)}`)}">
+                <img src="${escapeAttr(s.src)}" alt="" loading="lazy" decoding="async" />
               </button>
               <figcaption>${escapeHtml(t(s.caption))}</figcaption>
             </figure>`
@@ -542,32 +688,36 @@
     lightboxTriggerEl = document.activeElement;
     lightboxImages = images;
     lightboxIndex = index;
-    updateLightbox();
+    updateLightbox(true);
     document.getElementById("lightbox").hidden = false;
-    syncBodyScroll();
+    syncOverlayState();
     document.getElementById("lightbox-close").focus();
   }
 
   function closeLightbox() {
     document.getElementById("lightbox").hidden = true;
-    syncBodyScroll();
+    syncOverlayState();
     if (lightboxTriggerEl && typeof lightboxTriggerEl.focus === "function") {
       lightboxTriggerEl.focus();
     }
   }
 
-  function updateLightbox() {
+  function updateLightbox(shouldAnnounce = true) {
     const item = lightboxImages[lightboxIndex];
     if (!item) return;
-    document.getElementById("lightbox-img").src = item.src;
-    document.getElementById("lightbox-img").alt = t(item.caption);
-    document.getElementById("lightbox-caption").textContent = `${lightboxIndex + 1} / ${lightboxImages.length} — ${t(item.caption)}`;
+    const cap = t(item.caption);
+    const label = `${lightboxIndex + 1} / ${lightboxImages.length} — ${cap}`;
+    const imgEl = document.getElementById("lightbox-img");
+    imgEl.src = item.src;
+    imgEl.alt = cap;
+    document.getElementById("lightbox-caption").textContent = label;
+    if (shouldAnnounce) announce(label);
   }
 
   function stepLightbox(delta) {
     if (!lightboxImages.length) return;
     lightboxIndex = (lightboxIndex + delta + lightboxImages.length) % lightboxImages.length;
-    updateLightbox();
+    updateLightbox(true);
   }
 
   function escapeHtml(str) {
@@ -586,22 +736,62 @@
     return escapeHtml(str).replace(/`([^`]+)`/g, '<code class="inline-code">$1</code>');
   }
 
+  // Scroll-Spy navigation active state
+  function initScrollSpy() {
+    const navLinks = Array.from(document.querySelectorAll("#nav-links a[data-section]"));
+    if (!navLinks.length || typeof IntersectionObserver === "undefined") return;
+
+    const setActive = (id) => {
+      navLinks.forEach((a) => {
+        const match = a.dataset.section === id;
+        a.classList.toggle("active", match);
+        if (match) a.setAttribute("aria-current", "page");
+        else a.removeAttribute("aria-current");
+      });
+    };
+
+    const sections = ["projects", "approach", "skills", "about", "contact"]
+      .map((id) => document.getElementById(id))
+      .filter(Boolean);
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        const visible = entries
+          .filter((e) => e.isIntersecting)
+          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+        if (visible.length) {
+          setActive(visible[0].target.id);
+        }
+      },
+      { rootMargin: "-25% 0px -55% 0px", threshold: [0.1, 0.35] }
+    );
+
+    sections.forEach((sec) => observer.observe(sec));
+
+    window.addEventListener(
+      "scroll",
+      () => {
+        if (window.scrollY < 180) setActive("top");
+      },
+      { passive: true }
+    );
+  }
+
   // Mobile Menu
-  const siteHeader = document.querySelector(".site-header");
+  const siteHeader = document.getElementById("site-header");
   const menuToggle = document.getElementById("menu-toggle");
   const mobileMenu = document.getElementById("mobile-menu");
 
   function closeMobileMenu() {
     if (!mobileMenu.hidden) {
       mobileMenu.hidden = true;
-      menuToggle.setAttribute("aria-expanded", "false");
+      updateMenuButtonAria();
     }
   }
 
   menuToggle.addEventListener("click", () => {
-    const opening = mobileMenu.hidden;
-    mobileMenu.hidden = !opening;
-    menuToggle.setAttribute("aria-expanded", String(opening));
+    mobileMenu.hidden = !mobileMenu.hidden;
+    updateMenuButtonAria();
   });
   mobileMenu.querySelectorAll("a").forEach((a) => {
     a.addEventListener("click", closeMobileMenu);
@@ -615,12 +805,13 @@
     if (window.innerWidth > 720) closeMobileMenu();
   });
 
-  // Smooth scroll to top
+  // Smooth scroll to top + focus management
   document.querySelectorAll(".js-scroll-top, .brand").forEach((link) => {
     link.addEventListener("click", (e) => {
       e.preventDefault();
       closeMobileMenu();
       window.scrollTo({ top: 0, behavior: prefersReducedMotion() ? "auto" : "smooth" });
+      document.getElementById("main-content")?.focus({ preventScroll: true });
     });
   });
 
@@ -635,16 +826,24 @@
 
   document.getElementById("copy-email-btn").addEventListener("click", async () => {
     const email = data.profile.email;
+    const btn = document.getElementById("copy-email-btn");
     const labelEl = document.getElementById("copy-email-label");
     if (copyEmailTimer) clearTimeout(copyEmailTimer);
     try {
       await navigator.clipboard.writeText(email);
-      labelEl.textContent = ui("btn.copied");
+      const okMsg = ui("btn.copied");
+      labelEl.textContent = okMsg;
+      btn.classList.add("is-copied");
+      announce(okMsg);
     } catch {
-      labelEl.textContent = ui("btn.copyFail");
+      const failMsg = ui("btn.copyFail");
+      labelEl.textContent = failMsg;
+      btn.classList.remove("is-copied");
+      announce(failMsg);
     }
     copyEmailTimer = setTimeout(() => {
       labelEl.textContent = ui("btn.copyEmail");
+      btn.classList.remove("is-copied");
       copyEmailTimer = null;
     }, 2200);
   });
@@ -654,21 +853,42 @@
     if (e.target.id === "case-modal") closeModal();
   });
 
+  const lightboxEl = document.getElementById("lightbox");
   document.getElementById("lightbox-close").addEventListener("click", closeLightbox);
   document.getElementById("lightbox-prev").addEventListener("click", () => stepLightbox(-1));
   document.getElementById("lightbox-next").addEventListener("click", () => stepLightbox(1));
-  document.getElementById("lightbox").addEventListener("click", (e) => {
+  lightboxEl.addEventListener("click", (e) => {
     if (e.target.id === "lightbox") closeLightbox();
   });
 
+  // Swipe tactile gauche/droite dans la Lightbox
+  lightboxEl.addEventListener(
+    "touchstart",
+    (e) => {
+      touchStartX = e.changedTouches?.[0]?.clientX ?? null;
+    },
+    { passive: true }
+  );
+  lightboxEl.addEventListener(
+    "touchend",
+    (e) => {
+      if (touchStartX === null) return;
+      const dx = (e.changedTouches?.[0]?.clientX ?? touchStartX) - touchStartX;
+      touchStartX = null;
+      if (Math.abs(dx) >= 48) {
+        stepLightbox(dx > 0 ? -1 : 1);
+      }
+    },
+    { passive: true }
+  );
+
   document.addEventListener("keydown", (e) => {
-    const lb = document.getElementById("lightbox");
     const modal = document.getElementById("case-modal");
-    if (!lb.hidden) {
+    if (!lightboxEl.hidden) {
       if (e.key === "Escape") closeLightbox();
       if (e.key === "ArrowLeft") stepLightbox(-1);
       if (e.key === "ArrowRight") stepLightbox(1);
-      if (e.key === "Tab") trapFocus(lb, e);
+      if (e.key === "Tab") trapFocus(lightboxEl, e);
     } else if (!modal.hidden) {
       if (e.key === "Escape") closeModal();
       if (e.key === "Tab") trapFocus(modal, e);
@@ -680,4 +900,5 @@
 
   applyTheme(currentTheme);
   applyLang(currentLang);
+  initScrollSpy();
 })();
