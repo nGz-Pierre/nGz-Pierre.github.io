@@ -42,8 +42,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif au SaaS financier — en combinant développement assisté par IA, architecture modulaire, sécurité et 103 tests automatisés.",
-      en: "I build practical end-to-end applications — from native Windows tools to financial SaaS — combining AI-assisted engineering, modular architecture, security hardening and 103 automated tests."
+      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif au SaaS financier — en combinant développement assisté par IA, architecture modulaire, sécurité et 124 tests automatisés.",
+      en: "I build practical end-to-end applications — from native Windows tools to financial SaaS — combining AI-assisted engineering, modular architecture, security hardening and 124 automated tests."
     }
   },
 
@@ -55,7 +55,7 @@ window.PORTFOLIO_DATA = {
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "Reconversion Tech · Formation janvier 2027", en: "Career Changer · Training starting Jan 2027" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Revues sécurité & 103 tests", en: "Guided AI · Security reviews & 103 tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Revues sécurité & 124 tests", en: "Guided AI · Security reviews & 124 tests" } },
       // Tu peux préciser ta ville / région et le type de contrat recherché ici :
       { label: { fr: "Cap 2027", en: "2027 Focus" }, value: { fr: "Automatisation & Agrégation de données · France", en: "Automation & Data Aggregation · France" } }
     ],
@@ -79,10 +79,10 @@ window.PORTFOLIO_DATA = {
       },
       {
         period: { fr: "2026", en: "2026" },
-        title: { fr: "Opti&Clean v2.0.2 — Utilitaire natif Windows 11 (.NET 8)", en: "Opti&Clean v2.0.2 — Native Windows 11 utility (.NET 8)" },
+        title: { fr: "Opti&Clean v2.0.3 — Utilitaire natif Windows 11 (.NET 8)", en: "Opti&Clean v2.0.3 — Native Windows 11 utility (.NET 8)" },
         desc: {
-          fr: "Premier logiciel livré de bout en bout : télémétrie matérielle native (Win32, WMI, NVML), durcissement sécurité (CWE-427, NTFS ReparsePoint, zéro TOCTOU) et 35 tests unitaires xUnit.",
-          en: "First end-to-end shipped desktop app: native hardware telemetry (Win32, WMI, NVML), security hardening (CWE-427, NTFS ReparsePoint, zero TOCTOU) and 35 xUnit unit tests."
+          fr: "Premier logiciel livré de bout en bout : télémétrie matérielle native (Win32, WMI, NVML), durcissement sécurité (CWE-427, NTFS ReparsePoint, zéro TOCTOU) et 56 tests unitaires xUnit.",
+          en: "First end-to-end shipped desktop app: native hardware telemetry (Win32, WMI, NVML), security hardening (CWE-427, NTFS ReparsePoint, zero TOCTOU) and 56 xUnit unit tests."
         }
       }
     ]
@@ -233,10 +233,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "103 Tests Automatisés & Revues", en: "103 Automated Tests & Reviews" },
+      title: { fr: "124 Tests Automatisés & Revues", en: "124 Automated Tests & Reviews" },
       desc: {
-        fr: "35 tests xUnit (sécurité fichiers, SHA-256, structures x64) et 68 tests Vitest (PRU, XIRR, TTWROR, Drawdown, fiscalité FR, parsing CSV) couplés à des revues critiques dédiées.",
-        en: "35 xUnit tests (file safety, SHA-256, x64 structs) and 68 Vitest tests (ACB, XIRR, TTWROR, Drawdown, French tax, CSV parsing) paired with structured review passes."
+        fr: "56 tests xUnit (sécurité fichiers, SHA-256, structures x64) et 68 tests Vitest (PRU, XIRR, TTWROR, Drawdown, fiscalité FR, parsing CSV) couplés à des revues critiques dédiées.",
+        en: "56 xUnit tests (file safety, SHA-256, x64 structs) and 68 Vitest tests (ACB, XIRR, TTWROR, Drawdown, French tax, CSV parsing) paired with structured review passes."
       }
     },
     {
@@ -281,7 +281,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Qualité, Sécurité & Cap 2027", en: "Quality, Security & 2027 Focus" },
       items: [
-        "xUnit & Vitest (103 tests)",
+        "xUnit & Vitest (124 tests)",
         { fr: "Sécurité (CWE-427, OWASP, CSP, RGPD)", en: "Security (CWE-427, OWASP, CSP, GDPR)" },
         { fr: "IA Assistée & Revue critique", en: "Guided AI & Critical Review" },
         "Thread-Safety & Verrous SQL",
@@ -296,7 +296,7 @@ window.PORTFOLIO_DATA = {
       id: "opticlean",
       status: "shipped",
       featured: true,
-      version: "v2.0.2",
+      version: "v2.0.3",
       year: "2026",
       repoUrl: "", // Ajoute le lien vers le dépôt GitHub dès que tu le publies
       demoUrl: "",
@@ -311,13 +311,13 @@ window.PORTFOLIO_DATA = {
       },
       highlights: {
         fr: [
-          "Interface unifiée à pages intégrées (mode sombre/clair, vue compacte, zone de notification 127 car.)",
+          "Interface unifiée à pages intégrées (thèmes clair/sombre/Matrix, vue compacte, zone de notification 127 car.)",
           "Télémétrie native sans pilote noyau risqué : NVIDIA NVML, WMI MSFT_PhysicalDisk & SMART",
           "Nettoyage prudent par catégories + Maintenance 1 clic + réparateur de raccourcis cassés (.lnk)",
           "Analyseur d'espace disque (PriorityQueue Top 60) & détecteur de doublons SHA-256 en 3 étapes"
         ],
         en: [
-          "Unified single-window UI (dark/light mode, compact view, 127-char live system tray)",
+          "Unified single-window UI (light/dark/Matrix themes, compact view, 127-char live system tray)",
           "Native hardware telemetry without risky kernel drivers: NVIDIA NVML, WMI PhysicalDisk & SMART",
           "Safe categorized cleanup + 1-click maintenance + automatic/manual broken shortcut repair (.lnk)",
           "Disk space analyzer (PriorityQueue Top 60) & 3-stage SHA-256 duplicate file finder"
@@ -325,7 +325,7 @@ window.PORTFOLIO_DATA = {
       },
       kpis: [
         { value: { fr: "1,7 Mo", en: "1.7 MB" }, label: { fr: "Single-file .NET 8", en: "Single-file .NET 8" } },
-        { value: "35/35", label: { fr: "Tests xUnit", en: "xUnit tests" } },
+        { value: "56/56", label: { fr: "Tests xUnit", en: "xUnit tests" } },
         { value: "10", label: { fr: "Modules intégrés", en: "Built-in modules" } },
         { value: { fr: "100 %", en: "100%" }, label: { fr: "Natifs Win32/WMI", en: "Native Win32/WMI" } }
       ],
@@ -358,6 +358,13 @@ window.PORTFOLIO_DATA = {
             fr: "Centre de diagnostic matériel — accès centralisé aux outils spécialisés (OCCT, HWiNFO64, DDU…)",
             en: "Hardware diagnostics hub — centralized launcher for OCCT, HWiNFO64, CrystalDiskMark & DDU"
           }
+        },
+        {
+          src: "assets/opticlean/05-theme-matrix.jpg",
+          caption: {
+            fr: "Thème Matrix (v2.0.3) — palette phosphore centralisée, alertes rouges conservées pour la lisibilité",
+            en: "Matrix theme (v2.0.3) — centralized phosphor palette, red alerts kept distinct for readability"
+          }
         }
       ],
       caseStudy: {
@@ -374,27 +381,27 @@ window.PORTFOLIO_DATA = {
             "Architecture modulaire séparant UI, Services et Models (`CleanupService`, `CacheDiscoveryService`, `ShortcutRepairService`, `ShellFileOperations`, `MainForm` découpé en classes partielles).",
             "Télémétrie native directe sans PowerShell dans les boucles chaudes : `nvml.dll` (GPU NVIDIA sans admin), WMI `MSFT_PhysicalDisk` & `MSFT_StorageReliabilityCounter`, `GlobalMemoryStatusEx`, `GetProcessIoCounters`, filtrage des cartes VPN/Hyper-V/WSL.",
             "Détection de doublons en 3 passes : regroupement par taille → pré-hash partiel début/fin 64 Ko → SHA-256 intégral.",
-            "Gestion du démarrage réversible synchronisée avec les octets binaires `StartupApproved` du Gestionnaire des tâches Windows 11."
+            "Gestion du démarrage réversible synchronisée avec les octets binaires `StartupApproved` du Gestionnaire des tâches Windows 11, avec auto-réparation de l'entrée de démarrage si l'application est déplacée."
           ],
           en: [
             "Modular separation across UI, Services and Models (`CleanupService`, `CacheDiscoveryService`, `ShortcutRepairService`, `ShellFileOperations`, partial `MainForm`).",
             "Direct native telemetry avoiding PowerShell overhead: `nvml.dll` (NVIDIA GPU without admin), WMI `MSFT_PhysicalDisk` & `MSFT_StorageReliabilityCounter`, `GlobalMemoryStatusEx`, `GetProcessIoCounters`, and virtual/VPN NIC filtering.",
             "3-stage duplicate detection pipeline: file size grouping → 64 KB head/tail partial hash → full SHA-256 verification.",
-            "Reversible startup management synced natively with Windows 11 Task Manager `StartupApproved` binary keys."
+            "Reversible startup management synced natively with Windows 11 Task Manager `StartupApproved` binary keys, with self-repair of the startup entry when the app folder is moved."
           ]
         },
         security: {
           fr: [
-            "Durcissement anti DLL Sideloading (`CWE-427`) : `[DefaultDllImportSearchPaths(DllImportSearchPath.System32)]` sur tous les P/Invoke (`nvml.dll`, `dwmapi.dll`, `shell32.dll`, `kernel32.dll`).",
+            "Durcissement anti DLL Sideloading (`CWE-427`) : `[DefaultDllImportSearchPaths(DllImportSearchPath.System32)]` sur tous les P/Invoke (`nvml.dll`, `dwmapi.dll`, `shell32.dll`, `kernel32.dll`) et chemins absolus pour chaque processus lancé (`powershell`, `ipconfig`, `explorer`, `winget`).",
             "Exemple de bug détecté en revue : alignement P/Invoke x64 corrigé sur `SHQUERYRBINFO` (24 octets en x64 vs 20 en x86) et verrouillage thread-safe autour de `nvml.dll`.",
             "Protection NTFS : blocage des `ReparsePoint` (jonctions/symlinks) dès le dossier racine, double contrôle `CreationTime` + `LastWriteTime`, interdiction de `C:\\`, `Windows`, `Program Files` et `AppData`.",
-            "Export SMART élevé sans TOCTOU (`FileMode.CreateNew` strictement dans `%TEMP%`), liste blanche regex sur les IDs `winget`, écritures atomiques `.tmp` et 35 tests unitaires xUnit (~176 ms)."
+            "Export SMART élevé sans TOCTOU (`FileMode.CreateNew` strictement dans `%TEMP%`), liste blanche regex sur les IDs `winget`, écritures atomiques `.tmp` et 56 tests unitaires xUnit."
           ],
           en: [
-            "Anti DLL Sideloading (`CWE-427`): `[DefaultDllImportSearchPaths(DllImportSearchPath.System32)]` enforced on all P/Invoke declarations (`nvml.dll`, `dwmapi.dll`, `shell32.dll`, `kernel32.dll`).",
+            "Anti DLL Sideloading (`CWE-427`): `[DefaultDllImportSearchPaths(DllImportSearchPath.System32)]` enforced on all P/Invoke declarations (`nvml.dll`, `dwmapi.dll`, `shell32.dll`, `kernel32.dll`), plus absolute paths for every launched process (`powershell`, `ipconfig`, `explorer`, `winget`).",
             "Example review catch: fixed x64/x86 P/Invoke struct layout on `SHQUERYRBINFO` (24 bytes on x64 vs 20 on x86) and added thread-safe locking around `nvml.dll`.",
             "NTFS traversal guards: `ReparsePoint` (junction/symlink) blocking including root folders, dual `CreationTime` + `LastWriteTime` age checks, and hard blocks on drive roots, `Windows`, `Program Files` and `AppData`.",
-            "Zero-TOCTOU elevated SMART export (`FileMode.CreateNew` restricted to `%TEMP%`), strict regex whitelist on `winget` IDs, atomic `.tmp` writes and 35 xUnit tests (~176 ms)."
+            "Zero-TOCTOU elevated SMART export (`FileMode.CreateNew` restricted to `%TEMP%`), strict regex whitelist on `winget` IDs, atomic `.tmp` writes and 56 xUnit tests."
           ]
         }
       }

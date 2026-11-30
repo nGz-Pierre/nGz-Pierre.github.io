@@ -4,7 +4,7 @@ Site portfolio personnel hébergé sur **GitHub Pages** : [https://ngz-pierre.gi
 
 ## Contenu
 - **Présentation & parcours** : reconversion vers le développement logiciel (Desktop, Mobile & Web), développement assisté par IA encadré par audits et tests, entrée en formation prévue dès janvier, cap sur l'automatisation et l'agrégation de données.
-- **Projet #1 — Opti&Clean (`v2.0.2`)** : surveillance temps réel et utilitaire d'entretien prudent Windows 11 en C# / .NET 8 (Win32, WMI, NVML, durcissement sécurité, 35 tests xUnit).
+- **Projet #1 — Opti&Clean (`v2.0.3`)** : surveillance temps réel et utilitaire d'entretien prudent Windows 11 en C# / .NET 8 (Win32, WMI, NVML, durcissement sécurité, 56 tests xUnit).
 - **Projet #2 — Patristats *(en développement)*** : application orientée mobile de suivi d'investissements globaux (ETF, crypto, SCPI, assurance-vie) avec mode Débutant et mode Expert (TRI, DCA, synthèse, bilan).
 
 ## Stack technique du site
