@@ -42,8 +42,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif au SaaS financier — en combinant développement assisté par IA, architecture modulaire, sécurité et 124 tests automatisés.",
-      en: "I build practical end-to-end applications — from native Windows tools to financial SaaS — combining AI-assisted engineering, modular architecture, security hardening and 124 automated tests."
+      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif au SaaS financier — en combinant développement assisté par IA, architecture modulaire, sécurité et 276 tests automatisés.",
+      en: "I build practical end-to-end applications — from native Windows tools to financial SaaS — combining AI-assisted engineering, modular architecture, security hardening and 276 automated tests."
     }
   },
 
@@ -55,7 +55,7 @@ window.PORTFOLIO_DATA = {
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "Reconversion Tech · Formation janvier 2027", en: "Career Changer · Training starting Jan 2027" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Revues sécurité & 124 tests", en: "Guided AI · Security reviews & 124 tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Audits sécurité & 276 tests", en: "Guided AI · Security audits & 276 tests" } },
       // Tu peux préciser ta ville / région et le type de contrat recherché ici :
       { label: { fr: "Cap 2027", en: "2027 Focus" }, value: { fr: "Automatisation & Agrégation de données · France", en: "Automation & Data Aggregation · France" } }
     ],
@@ -71,10 +71,10 @@ window.PORTFOLIO_DATA = {
       },
       {
         period: { fr: "2026 — En développement", en: "2026 — In Development" },
-        title: { fr: "Patristats Fast (MVP v1.1) — SaaS de suivi & analyse patrimoniale", en: "Patristats Fast (MVP v1.1) — Personal Wealth & Investment SaaS" },
+        title: { fr: "Patristats Fast (bêta privée) — SaaS de suivi & analyse patrimoniale", en: "Patristats Fast (private beta) — Personal Wealth & Investment SaaS" },
         desc: {
-          fr: "Conception d'un MVP full-stack (Next.js 15, TypeScript strict, Prisma, Supabase PostgreSQL & Auth/RLS) : 8 enveloppes françaises, onglet Performance/Drawdown, sectoriel GICS, simulateur fiscal & retraite, espace RGPD et 68 tests Vitest.",
-          en: "Building a full-stack MVP (Next.js 15, strict TypeScript, Prisma, Supabase PostgreSQL & Auth/RLS): 8 French tax wrappers, Performance/Drawdown analytics, GICS sectors, tax & retirement simulators, GDPR controls and 68 Vitest tests."
+          fr: "SaaS full-stack en bêta privée en ligne (Next.js 15, TypeScript strict, Prisma, Supabase PostgreSQL, Auth 2FA & RLS) : 9 enveloppes françaises, bourse, assurance-vie détaillée (fonds euros / UC, arbitrages, rachats) et SCPI (prix de retrait, loyers), partage en lecture seule, Performance, fiscalité & retraite, RGPD et 220 tests Vitest.",
+          en: "Full-stack SaaS live in private beta (Next.js 15, strict TypeScript, Prisma, Supabase PostgreSQL, 2FA Auth & RLS): 9 French tax wrappers, stock market, detailed life insurance (euro fund / unit-linked, switches, partial surrenders) and SCPI real-estate funds (withdrawal price, rental income), read-only sharing, Performance, tax & retirement, GDPR and 220 Vitest tests."
         }
       },
       {
@@ -131,8 +131,8 @@ window.PORTFOLIO_DATA = {
       "tab.security": "Sécurité & Qualité",
       "tab.gallery": "Captures",
       "project.featuredLabel": "PROJET LIVRÉ",
-      "project.upcomingEyebrow": "SAAS EN DÉVELOPPEMENT",
-      "project.upcomingLabel": "EN DÉVELOPPEMENT",
+      "project.upcomingEyebrow": "SAAS EN BÊTA PRIVÉE",
+      "project.upcomingLabel": "BÊTA PRIVÉE",
       "caption.zoomHint": "Agrandir",
       "aria.skipMain": "Aller au contenu principal",
       "aria.close": "Fermer",
@@ -191,8 +191,8 @@ window.PORTFOLIO_DATA = {
       "tab.security": "Security & Quality",
       "tab.gallery": "Screenshots",
       "project.featuredLabel": "SHIPPED PROJECT",
-      "project.upcomingEyebrow": "SAAS IN DEVELOPMENT",
-      "project.upcomingLabel": "IN DEVELOPMENT",
+      "project.upcomingEyebrow": "SAAS IN PRIVATE BETA",
+      "project.upcomingLabel": "PRIVATE BETA",
       "caption.zoomHint": "Zoom",
       "aria.skipMain": "Skip to main content",
       "aria.close": "Close",
@@ -233,10 +233,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "124 Tests Automatisés & Revues", en: "124 Automated Tests & Reviews" },
+      title: { fr: "276 Tests Automatisés & Audits", en: "276 Automated Tests & Audits" },
       desc: {
-        fr: "56 tests xUnit (sécurité fichiers, SHA-256, structures x64) et 68 tests Vitest (PRU, XIRR, TTWROR, Drawdown, fiscalité FR, parsing CSV) couplés à des revues critiques dédiées.",
-        en: "56 xUnit tests (file safety, SHA-256, x64 structs) and 68 Vitest tests (ACB, XIRR, TTWROR, Drawdown, French tax, CSV parsing) paired with structured review passes."
+        fr: "56 tests xUnit (sécurité fichiers, SHA-256, structures x64) et 220 tests Vitest (PRU, XIRR, TTWROR, fiscalité FR, assurance-vie, partage, CSV) couplés à des audits multi-spécialistes et des tests RLS PostgreSQL.",
+        en: "56 xUnit tests (file safety, SHA-256, x64 structs) and 220 Vitest tests (ACB, XIRR, TTWROR, French tax, life insurance, sharing, CSV) paired with multi-specialist audits and PostgreSQL RLS tests."
       }
     },
     {
@@ -281,7 +281,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Qualité, Sécurité & Cap 2027", en: "Quality, Security & 2027 Focus" },
       items: [
-        "xUnit & Vitest (124 tests)",
+        "xUnit & Vitest (276 tests)",
         { fr: "Sécurité (CWE-427, OWASP, CSP, RGPD)", en: "Security (CWE-427, OWASP, CSP, GDPR)" },
         { fr: "IA Assistée & Revue critique", en: "Guided AI & Critical Review" },
         "Thread-Safety & Verrous SQL",
@@ -409,7 +409,7 @@ window.PORTFOLIO_DATA = {
     {
       id: "patristats",
       status: "upcoming",
-      version: "MVP v1.1",
+      version: "Bêta v1.4",
       year: "2026",
       repoUrl: "",
       demoUrl: "",
@@ -418,75 +418,105 @@ window.PORTFOLIO_DATA = {
         en: "Patristats Fast"
       },
       tagline: {
-        fr: "SaaS web responsive de suivi & analyse patrimoniale multi-enveloppes (PEA, AV, PER, SCPI, CTO, Crypto)",
+        fr: "SaaS web responsive de suivi & analyse patrimoniale multi-enveloppes (PEA, PEA-PME, AV, PER, SCPI, CTO, Crypto)",
         en: "Responsive web SaaS for multi-wrapper wealth tracking & analytics (PEA, Life Ins., PER, REITs, Crypto)"
       },
       summary: {
-        fr: "Application web SaaS full-stack (en développement actif) pour centraliser un patrimoine diversifié sans connexion bancaire fragile. Réunit moteur financier pur (PRU, XIRR, TTWROR, Drawdown), simulateur fiscal français, cours gratuits et interface Débutant / Expert.",
-        en: "Full-stack web SaaS (actively in development) to track diversified wealth without flaky bank sync. Combines a pure financial engine (ACB, XIRR, TTWROR, Drawdown), French tax & retirement simulators, free market quotes and a Beginner / Expert UI."
+        fr: "Application web SaaS full-stack en bêta privée en ligne (Vercel + Supabase, testeurs invités) pour centraliser un patrimoine diversifié sans connexion bancaire fragile. Réunit les trois piliers du patrimoine des épargnants français — bourse (ETF, actions, crypto), assurance-vie et SCPI (prix de part, prix de retrait, loyers perçus) — avec un moteur financier pur (PRU, XIRR, TTWROR, Drawdown), un simulateur fiscal français, partage en lecture seule, cours gratuits et interface Débutant / Expert.",
+        en: "Full-stack web SaaS live in private beta (Vercel + Supabase, invited testers) to track diversified wealth without flaky bank sync. Covers the three pillars of French household wealth — stock market (ETFs, shares, crypto), life insurance and SCPI real-estate funds (share and withdrawal prices, rental income) — with a pure financial engine (ACB, XIRR, TTWROR, Drawdown), French tax & retirement simulators, read-only sharing, free market quotes and a Beginner / Expert UI."
       },
       highlights: {
         fr: [
-          "Onglet Performance complet : périodes 1S→Tout, Drawdown max, perf. mensuelle et sectoriel GICS en transparence",
-          "Diagnostic patrimonial automatisé + simulateurs fiscalité & retraite français sur 8 enveloppes (PEA, AV, PER, SCPI…)",
-          "Cours EUR auto (Yahoo Finance & CoinGecko), import CSV courtier, catalogues 1 clic et exécution DCA atomique",
-          "Socle SaaS : Auth durcie (12 car., CSP nonce), espace /profil RGPD (export JSON/CSV, suppression) et 3 designs UI"
+          "Assurance-vie détaillée : part fonds euros / UC, supports avec plus-values et frais, arbitrages et rachats partiels en une opération",
+          "SCPI suivies en détail : valorisation au prix de retrait, loyers perçus et estimés, taux de distribution, ancienneté fiscale et SCPI logées en assurance-vie",
+          "Partage du patrimoine en lecture seule (invitation nominative, jeton haché, vue réduite) et 3 designs dont « Aurore » (verre & halo animé)",
+          "Performance, diagnostic, simulateurs fiscalité & retraite FR, catalogue 2025 (ETF, SCPI, fonds euros, non coté) et cours EUR automatiques",
+          "Sécurité & qualité : 2FA, RLS PostgreSQL testée, API REST fermée, RGPD, accessibilité RGAA, 220 tests et 4 audits multi-spécialistes"
         ],
         en: [
-          "Full Performance view: 1W→All windows, Max Drawdown, monthly returns and look-through GICS sector charts",
-          "Automated wealth diagnostics + French tax & retirement simulators across 8 wrappers (PEA, Life Ins., PER, REITs…)",
-          "Free live EUR quotes (Yahoo Finance & CoinGecko), broker CSV importer, 1-click catalogs and atomic 1-click DCA",
-          "SaaS foundation: hardened Auth (12-char, CSP nonce), GDPR /profil center (JSON/CSV export, erasure) and 3 UI themes"
+          "Detailed life insurance: euro fund vs unit-linked split, holdings with gains and fees, one-step switches and partial surrenders",
+          "SCPI real-estate funds tracked in depth: valued at withdrawal price, received and estimated rental income, distribution rate, tax seniority and SCPIs held inside life insurance",
+          "Read-only portfolio sharing (named invite, hashed token, reduced view) and 3 UI designs including “Aurora” (glass & animated glow)",
+          "Performance, diagnostics, French tax & retirement simulators, 2025 catalog (ETFs, REITs, euro funds, private markets) and live EUR quotes",
+          "Security & quality: 2FA, tested PostgreSQL RLS, closed REST API, GDPR, accessibility, 220 tests and 4 multi-specialist audits"
         ]
       },
       kpis: [
-        { value: "68/68", label: { fr: "Tests Vitest", en: "Vitest tests" } },
-        { value: "8", label: { fr: "Enveloppes FR", en: "Tax wrappers" } },
+        { value: "220/220", label: { fr: "Tests Vitest", en: "Vitest tests" } },
+        { value: "9", label: { fr: "Enveloppes FR", en: "Tax wrappers" } },
         { value: "3", label: { fr: "Designs UI", en: "UI themes" } },
-        { value: "6", label: { fr: "Tables + RLS", en: "Tables + RLS" } }
+        { value: "10", label: { fr: "Tables + RLS", en: "Tables + RLS" } }
       ],
       stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "Prisma ORM", "Supabase", "Zod", "Recharts", "Vitest"],
       screenshots: [
         {
-          src: "assets/patristats/01-situation-or-mauve.jpg",
+          src: "assets/patristats/01-situation-aurore-sombre.jpg",
           caption: {
-            fr: "Tableau de bord Situation (thème Or · Mauve · Noir) — Hero KPI, répartition actifs/comptes et courbe d'évolution",
-            en: "Portfolio Overview (Gold · Purple · Black theme) — Hero KPIs, asset/account donuts and wealth evolution chart"
+            fr: "Tableau de bord Situation (design Aurore, sombre) — patrimoine total, gain, patrimoine net, TRI, loyers SCPI et répartitions",
+            en: "Overview dashboard (Aurora design, dark) — total wealth, gain, net worth, IRR, REIT income and allocations"
           }
         },
         {
-          src: "assets/patristats/05-performance-drawdown.jpg",
+          src: "assets/patristats/02-situation-or-mauve.jpg",
           caption: {
-            fr: "Onglet Performance — Périodes 1S→Tout, filtre multi-comptes, TTWROR, Versé vs Valeur, Drawdown max et perf. mensuelle",
-            en: "Performance Tab — 1W→All periods, multi-account filter, TTWROR, Invested vs Value, Max Drawdown & monthly returns"
+            fr: "Même tableau de bord dans le design Or · Mauve · Noir (barre latérale)",
+            en: "Same dashboard in the Gold · Purple · Black design (sidebar)"
           }
         },
         {
-          src: "assets/patristats/06-diagnostic-patrimoine.jpg",
+          src: "assets/patristats/03-situation-emeraude-clair.jpg",
           caption: {
-            fr: "Diagnostic patrimonial automatisé — Alertes d'allocation, épargne de précaution, endettement, ancienneté fiscale et frais TER + AV",
-            en: "Automated Portfolio Diagnostics — Allocation drift alerts, emergency fund, debt ratio, tax seniority & TER + AV fee impact"
+            fr: "Même tableau de bord dans le design Ardoise · Émeraude, mode clair",
+            en: "Same dashboard in the Slate · Emerald design, light mode"
           }
         },
         {
-          src: "assets/patristats/02-fiscalite-retraite-emeraude.jpg",
+          src: "assets/patristats/04-assurance-vie-detaillee.jpg",
           caption: {
-            fr: "Fiscalité & Retraite (thème Ardoise · Émeraude) — Intérêts composés nets de frais/inflation et plan retraite",
-            en: "Tax & Retirement (Slate · Emerald theme) — Fee/inflation-adjusted compounding simulator and retirement planner"
+            fr: "Fiche d’une assurance-vie — part fonds euros / UC, répartition par classe, supports détenus et frais estimés",
+            en: "Life insurance account page — euro fund vs unit-linked split, asset classes, holdings and estimated fees"
           }
         },
         {
-          src: "assets/patristats/03-transactions-couleurs.jpg",
+          src: "assets/patristats/05-titres-catalogue-2025.jpg",
           caption: {
-            fr: "Historique des opérations — 8 types colorés, filtres rapides en 1 clic, virements liés et recherche",
-            en: "Transactions History — 8 color-coded operation types, 1-click quick filters, linked transfers and search"
+            fr: "Ajout de titres — recherche Yahoo Finance / CoinGecko et catalogue compact 2025 (ETF, crypto, SCPI, fonds euros, non coté)",
+            en: "Add securities — Yahoo Finance / CoinGecko lookup and compact 2025 catalog (ETFs, crypto, REITs, euro funds, private markets)"
           }
         },
         {
-          src: "assets/patristats/04-titres-catalogue-scpi.jpg",
+          src: "assets/patristats/06-performance.jpg",
           caption: {
-            fr: "Ajout de titres (Mode Débutant) — Recherche Yahoo Finance / CoinGecko + catalogues 1 clic ETF PEA, SCPI & Fonds en euros",
-            en: "Add Securities (Beginner Mode) — Yahoo Finance / CoinGecko lookup + 1-click PEA ETF, REIT/SCPI & Euro-fund catalogs"
+            fr: "Onglet Performance — périodes, filtre multi-comptes, TTWROR, versé vs valeur et alternative textuelle des graphiques",
+            en: "Performance tab — periods, multi-account filter, TTWROR, invested vs value and accessible chart data tables"
+          }
+        },
+        {
+          src: "assets/patristats/07-fiscalite-retraite.jpg",
+          caption: {
+            fr: "Fiscalité & Retraite — impôt sur le revenu 2026 et simulateur de retrait par enveloppe (PEA 5 ans, AV 8 ans)",
+            en: "Tax & Retirement — 2026 income tax and per-wrapper withdrawal simulator (PEA 5 years, life insurance 8 years)"
+          }
+        },
+        {
+          src: "assets/patristats/08-operations-ajout-rapide.jpg",
+          caption: {
+            fr: "Opérations — ajout rapide d’une position existante et dépôt automatique limité à la part manquante",
+            en: "Transactions — quick add of an existing holding and auto-deposit limited to the missing cash"
+          }
+        },
+        {
+          src: "assets/patristats/09-partage-lecture-seule.jpg",
+          caption: {
+            fr: "Partage en lecture seule — invitation nominative par lien, accès révocable, vue réduite pour l’invité",
+            en: "Read-only sharing — named invite link, revocable access, reduced view for the guest"
+          }
+        },
+        {
+          src: "assets/patristats/10-diagnostic-patrimoine.jpg",
+          caption: {
+            fr: "Diagnostic patrimonial automatisé — épargne de précaution, dérive d’allocation, endettement et ancienneté fiscale",
+            en: "Automated wealth diagnostics — emergency fund, allocation drift, debt ratio and tax seniority"
           }
         }
       ],
@@ -496,20 +526,20 @@ window.PORTFOLIO_DATA = {
           en: "Tracking a diversified French portfolio (savings, PEA, life insurance, PER, PEE, brokerage, REITs, crypto) usually means fragile spreadsheets or paid aggregators with flaky bank sync and oversimplified tax/fee modeling."
         },
         solution: {
-          fr: "MVP v1.1 full-stack en développement actif (bêta privée prête, ouverture publique préparée via la feuille de route V1.2) : architecture Next.js 15 App Router + Prisma + Supabase PostgreSQL combinant mode Débutant pédagogique (tutoriel, guides, catalogues 1 clic) et mode Expert (Performance/Drawdown/GICS, diagnostic, import CSV, fiscalité/retraite, DCA 1 clic, rapport PDF et espace /profil RGPD).",
-          en: "Full-stack MVP v1.1 under active development (private beta ready, public launch tracked via the V1.2 roadmap): Next.js 15 App Router + Prisma + Supabase PostgreSQL combining a guided Beginner mode (tutorial, guides, 1-click catalogs) and an Expert mode (Performance/Drawdown/GICS, diagnostics, CSV import, tax/retirement, 1-click DCA, PDF report and GDPR /profil center)."
+          fr: "Bêta privée en ligne depuis le 30/11/2026 (Vercel dub1 + Supabase eu-west-1, testeurs invités) : architecture Next.js 15 App Router + Prisma + Supabase PostgreSQL combinant mode Débutant pédagogique (tutoriel, guides, catalogues 1 clic) et mode Expert (Performance/Drawdown/GICS, diagnostic, import CSV, fiscalité/retraite, DCA 1 clic, rapport PDF et espace /profil RGPD).",
+          en: "Private beta live since 30 Nov 2026 (Vercel dub1 + Supabase eu-west-1, invited testers): Next.js 15 App Router + Prisma + Supabase PostgreSQL combining a guided Beginner mode (tutorial, guides, 1-click catalogs) and an Expert mode (Performance/Drawdown/GICS, diagnostics, CSV import, tax/retirement, 1-click DCA, PDF report and GDPR /profil center)."
         },
         architecture: {
           fr: [
             "Séparation stricte entre le moteur financier pur (`src/lib/finance/`: `engine.ts`, `performance.ts`, `diagnostics.ts`, `analytics.ts`, `csv.ts`, sans dépendance DOM/BDD) et la couche Next.js Server Actions + Prisma ORM.",
             "Module Performance dédié (`performance.ts`) : fenêtrage calendaire `1S`→`Tout`/Perso, filtrage multi-comptes, courbe de Drawdown, recherche binaire `priceHistory` et décomposition sectorielle GICS / géographique en look-through.",
-            "Schéma PostgreSQL Supabase en 6 tables (`accounts`, `securities`, `security_prices`, `transactions`, `other_assets`, `user_settings`) avec virements internes liés (`transfer_id`), DCA 1 clic atomique et cours gratuits normalisés (cache FX & batch CoinGecko).",
-            "3 designs persistés en BDD (`Or · Mauve · Noir`, `Ardoise · Émeraude`, `Classique`) avec script anti-FOUC protégé par nonce CSP, `next/dynamic` sur Recharts, toasts/spinners et vues cartes responsives mobile."
+            "Schéma PostgreSQL Supabase en 10 tables (comptes, titres, cours, opérations, réglages, consentements, audit, partage…) migré par `dbmate`, avec opérations groupées (`transfer_id` : virements, arbitrages, rachats), DCA atomique et cours gratuits normalisés (cache FX & batch CoinGecko).",
+            "3 designs persistés en BDD (`Or · Mauve · Noir`, `Ardoise · Émeraude`, `Aurore`) avec script anti-FOUC protégé par nonce CSP, `next/dynamic` sur Recharts, toasts/spinners et vues cartes responsives mobile."
           ],
           en: [
             "Strict separation between the pure financial engine (`src/lib/finance/`: `engine.ts`, `performance.ts`, `diagnostics.ts`, `analytics.ts`, `csv.ts`, zero DOM/DB coupling) and Next.js Server Actions + Prisma ORM.",
             "Dedicated Performance module (`performance.ts`): `1W`–`All`/Custom date windows, multi-account filtering, Drawdown curve, binary-search `priceHistory` and look-through GICS sector & geographic breakdown.",
-            "6-table Supabase PostgreSQL schema with `transfer_id`-linked transfers, atomic 1-click DCA execution, and free normalized market quotes (FX cache & batched CoinGecko calls).",
+            "10-table Supabase PostgreSQL schema migrated with `dbmate`, `transfer_id`-grouped operations (transfers, switches, surrenders), atomic DCA execution and free normalized market quotes (FX cache & batched CoinGecko calls).",
             "3 DB-persisted UI designs with CSP-nonced anti-FOUC bootstrap script, lazy-loaded Recharts (`next/dynamic`), global toasts/spinners and responsive mobile card views."
           ]
         },
@@ -518,13 +548,13 @@ window.PORTFOLIO_DATA = {
             "Sécurité HTTP & Auth : CSP avec nonce cryptographique par requête, HSTS, `poweredByHeader: false`, mots de passe 12 caractères min. + consentement CGU validé Zod, parcours `/forgot-password` & `/update-password`, pages légales et disclaimers AMF/CIF.",
             "Exemples de corrections issues des revues : normalisation `GBp`/`GBX ÷ 100` (titres cotés en pence à Londres), passage du calculateur DCA en `O(N)` anti-boucle CPU, verrous SQL `pg_advisory_xact_lock` et défense CSV Formula Injection (`escapeCsvCell`).",
             "Conformité RGPD intégrée dans `/profil` : portabilité JSON/CSV (Art. 20), réinitialisation du portefeuille en 1 clic et droit à l'effacement (Art. 17) avec purge transactionnelle Prisma + suppression Auth.",
-            "68 tests unitaires Vitest verts et démarche d'auto-revues critiques multi-angles (justesse financière, UX mobile-first, AppSec/RGPD, résilience SaaS) pilotant les derniers correctifs V1.2 avant ouverture publique."
+            "220 tests Vitest verts, tests RLS PostgreSQL et exercice de restauration en CI, 2FA (AAL2), API REST Supabase fermée, et 4 audits multi-spécialistes (sécurité, calculs, UX/UI, RGAA) traités avant l'ouverture de la bêta."
           ],
           en: [
             "HTTP & Auth security: per-request cryptographic CSP nonce, HSTS, `poweredByHeader: false`, 12-char password policy + Zod-validated terms consent, `/forgot-password` & `/update-password` flows, legal pages and AMF/CIF non-advice disclaimers.",
             "Key review fixes: London `GBp`/`GBX ÷ 100` pence normalization, `O(N)` DCA redistribution guard, `pg_advisory_xact_lock` transactional locks and CSV Formula Injection neutralization (`escapeCsvCell`).",
             "Built-in GDPR `/profil` center: JSON/CSV portability (Art. 20), 1-click portfolio reset and right to erasure (Art. 17) with transactional Prisma purge + Auth deletion.",
-            "68 passing Vitest unit tests backed by structured multi-angle reviews (financial accuracy, mobile-first UX, AppSec/GDPR, SaaS resilience) driving final V1.2 hardening before public launch."
+            "220 passing Vitest tests, PostgreSQL RLS tests and backup-restore drill in CI, 2FA (AAL2), closed Supabase REST API, and 4 multi-specialist audits (security, finance, UX/UI, accessibility) addressed before the beta."
           ]
         }
       }
