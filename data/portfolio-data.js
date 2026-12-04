@@ -42,8 +42,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif au SaaS financier — en combinant développement assisté par IA, architecture modulaire, sécurité et 303 tests automatisés.",
-      en: "I build practical end-to-end applications — from native Windows tools to financial SaaS — combining AI-assisted engineering, modular architecture, security hardening and 303 automated tests."
+      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif au SaaS financier — en combinant développement assisté par IA, architecture modulaire, sécurité et 318 tests automatisés.",
+      en: "I build practical end-to-end applications — from native Windows tools to financial SaaS — combining AI-assisted engineering, modular architecture, security hardening and 318 automated tests."
     }
   },
 
@@ -55,7 +55,7 @@ window.PORTFOLIO_DATA = {
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "Reconversion Tech · Formation janvier 2027", en: "Career Changer · Training starting Jan 2027" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Audits sécurité & 303 tests", en: "Guided AI · Security audits & 303 tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Audits sécurité & 318 tests", en: "Guided AI · Security audits & 318 tests" } },
       // Tu peux préciser ta ville / région et le type de contrat recherché ici :
       { label: { fr: "Cap 2027", en: "2027 Focus" }, value: { fr: "Automatisation & Agrégation de données · France", en: "Automation & Data Aggregation · France" } }
     ],
@@ -73,8 +73,8 @@ window.PORTFOLIO_DATA = {
         period: { fr: "2026 — En développement", en: "2026 — In Development" },
         title: { fr: "Patristats V1.5 (bêta privée) — SaaS de suivi & analyse patrimoniale", en: "Patristats V1.5 (private beta) — Personal Wealth & Investment SaaS" },
         desc: {
-          fr: "SaaS full-stack en bêta privée en ligne (Next.js 15, TypeScript strict, Prisma, Supabase PostgreSQL, Auth 2FA & RLS) : 9 enveloppes françaises, bourse, assurance-vie détaillée (fonds euros / UC, arbitrages, rachats) et SCPI (prix de retrait, loyers), partage en lecture seule, Performance, fiscalité & retraite, RGPD et 236 tests Vitest.",
-          en: "Full-stack SaaS live in private beta (Next.js 15, strict TypeScript, Prisma, Supabase PostgreSQL, 2FA Auth & RLS): 9 French tax wrappers, stock market, detailed life insurance (euro fund / unit-linked, switches, partial surrenders) and SCPI real-estate funds (withdrawal price, rental income), read-only sharing, Performance, tax & retirement, GDPR and 236 Vitest tests."
+          fr: "SaaS full-stack en bêta privée en ligne (Next.js 15, TypeScript strict, Prisma, Supabase PostgreSQL, Auth 2FA & RLS) : 9 enveloppes françaises, bourse, assurance-vie détaillée (fonds euros / UC, arbitrages, rachats) et SCPI (prix de retrait, loyers), partage en lecture seule, Performance, fiscalité & retraite, RGPD et 251 tests Vitest.",
+          en: "Full-stack SaaS live in private beta (Next.js 15, strict TypeScript, Prisma, Supabase PostgreSQL, 2FA Auth & RLS): 9 French tax wrappers, stock market, detailed life insurance (euro fund / unit-linked, switches, partial surrenders) and SCPI real-estate funds (withdrawal price, rental income), read-only sharing, Performance, tax & retirement, GDPR and 251 Vitest tests."
         }
       },
       {
@@ -233,10 +233,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "303 Tests Automatisés & Audits", en: "303 Automated Tests & Audits" },
+      title: { fr: "318 Tests Automatisés & Audits", en: "318 Automated Tests & Audits" },
       desc: {
-        fr: "56 tests xUnit (sécurité fichiers, SHA-256, structures x64) 236 tests Vitest (PRU, XIRR, TTWROR, fiscalité FR, assurance-vie, partage, CSV) et 11 parcours de bout en bout Playwright rejoués en CI couplés à des audits multi-spécialistes et des tests RLS PostgreSQL.",
-        en: "56 xUnit tests (file safety, SHA-256, x64 structs) 236 Vitest tests (ACB, XIRR, TTWROR, French tax, life insurance, sharing, CSV) and 11 Playwright end-to-end journeys run in CI paired with multi-specialist audits and PostgreSQL RLS tests."
+        fr: "56 tests xUnit (sécurité fichiers, SHA-256, structures x64) 251 tests Vitest (PRU, XIRR, TTWROR, fiscalité FR, assurance-vie, partage, CSV) et 11 parcours de bout en bout Playwright rejoués en CI couplés à des audits multi-spécialistes et des tests RLS PostgreSQL.",
+        en: "56 xUnit tests (file safety, SHA-256, x64 structs) 251 Vitest tests (ACB, XIRR, TTWROR, French tax, life insurance, sharing, CSV) and 11 Playwright end-to-end journeys run in CI paired with multi-specialist audits and PostgreSQL RLS tests."
       }
     },
     {
@@ -281,7 +281,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Qualité, Sécurité & Cap 2027", en: "Quality, Security & 2027 Focus" },
       items: [
-        "xUnit, Vitest & Playwright (303 tests)",
+        "xUnit, Vitest & Playwright (318 tests)",
         { fr: "Sécurité (CWE-427, OWASP, CSP, RGPD)", en: "Security (CWE-427, OWASP, CSP, GDPR)" },
         { fr: "IA Assistée & Revue critique", en: "Guided AI & Critical Review" },
         "Thread-Safety & Verrous SQL",
@@ -432,7 +432,7 @@ window.PORTFOLIO_DATA = {
           "Partage du patrimoine en lecture seule (invitation nominative, jeton haché, vue réduite) et 3 designs dont « Aurore » (verre & halo animé)",
           "Performance, diagnostic, simulateurs fiscalité & retraite FR, catalogue 2025 (ETF, SCPI, fonds euros, non coté) et cours EUR automatiques",
           "Profil de risque indicatif (Défensif / Intermédiaire / Offensif), répartition Core / Satellite, DCA ciblé par compte ou famille d'actifs et valeur liquidative automatique des fonds non cotés via l'ISIN",
-          "Sécurité & qualité : 2FA, RLS PostgreSQL testée, API REST fermée, RGPD, accessibilité RGAA, 247 tests (dont 11 parcours Playwright) et 5 audits multi-spécialistes"
+          "Sécurité & qualité : 2FA, RLS PostgreSQL testée, API REST fermée, RGPD, accessibilité RGAA, 262 tests (dont 11 parcours Playwright) et 6 audits multi-spécialistes"
         ],
         en: [
           "Detailed life insurance: euro fund vs unit-linked split, holdings with gains and fees, one-step switches and partial surrenders",
@@ -440,11 +440,11 @@ window.PORTFOLIO_DATA = {
           "Read-only portfolio sharing (named invite, hashed token, reduced view) and 3 UI designs including “Aurora” (glass & animated glow)",
           "Performance, diagnostics, French tax & retirement simulators, 2025 catalog (ETFs, REITs, euro funds, private markets) and live EUR quotes",
           "Indicative risk profile (Defensive / Balanced / Aggressive), Core / Satellite split, DCA targeted by account or asset family and automatic NAV for unlisted funds via ISIN",
-          "Security & quality: 2FA, tested PostgreSQL RLS, closed REST API, GDPR, accessibility, 247 tests (incl. 11 Playwright journeys) and 5 multi-specialist audits"
+          "Security & quality: 2FA, tested PostgreSQL RLS, closed REST API, GDPR, accessibility, 262 tests (incl. 11 Playwright journeys) and 6 multi-specialist audits"
         ]
       },
       kpis: [
-        { value: "236/236", label: { fr: "Tests Vitest", en: "Vitest tests" } },
+        { value: "251/251", label: { fr: "Tests Vitest", en: "Vitest tests" } },
         { value: "9", label: { fr: "Enveloppes FR", en: "Tax wrappers" } },
         { value: "3", label: { fr: "Designs UI", en: "UI themes" } },
         { value: "10", label: { fr: "Tables + RLS", en: "Tables + RLS" } }
@@ -550,13 +550,13 @@ window.PORTFOLIO_DATA = {
             "Sécurité HTTP & Auth : CSP avec nonce cryptographique par requête, HSTS, `poweredByHeader: false`, mots de passe 12 caractères min. + consentement CGU validé Zod, parcours `/forgot-password` & `/update-password`, pages légales et disclaimers AMF/CIF.",
             "Exemples de corrections issues des revues : normalisation `GBp`/`GBX ÷ 100` (titres cotés en pence à Londres), passage du calculateur DCA en `O(N)` anti-boucle CPU, verrous SQL `pg_advisory_xact_lock` et défense CSV Formula Injection (`escapeCsvCell`).",
             "Conformité RGPD intégrée dans `/profil` : portabilité JSON/CSV (Art. 20), réinitialisation du portefeuille en 1 clic et droit à l'effacement (Art. 17) avec purge transactionnelle Prisma + suppression Auth.",
-            "236 tests Vitest verts, 11 parcours de bout en bout Playwright (inscription, 2FA, opérations, import CSV, restauration), tests RLS PostgreSQL et exercice de restauration en CI, 2FA (AAL2), API REST Supabase fermée, et 4 audits multi-spécialistes (sécurité, calculs, UX/UI, RGAA) traités avant l'ouverture de la bêta."
+            "251 tests Vitest verts, 11 parcours de bout en bout Playwright (inscription, 2FA, opérations, import CSV, restauration), tests RLS PostgreSQL et exercice de restauration en CI, 2FA (AAL2), API REST Supabase fermée, et 4 audits multi-spécialistes (sécurité, calculs, UX/UI, RGAA) traités avant l'ouverture de la bêta."
           ],
           en: [
             "HTTP & Auth security: per-request cryptographic CSP nonce, HSTS, `poweredByHeader: false`, 12-char password policy + Zod-validated terms consent, `/forgot-password` & `/update-password` flows, legal pages and AMF/CIF non-advice disclaimers.",
             "Key review fixes: London `GBp`/`GBX ÷ 100` pence normalization, `O(N)` DCA redistribution guard, `pg_advisory_xact_lock` transactional locks and CSV Formula Injection neutralization (`escapeCsvCell`).",
             "Built-in GDPR `/profil` center: JSON/CSV portability (Art. 20), 1-click portfolio reset and right to erasure (Art. 17) with transactional Prisma purge + Auth deletion.",
-            "236 passing Vitest tests, 11 Playwright end-to-end journeys (sign-up, 2FA, transactions, CSV import, restore), PostgreSQL RLS tests and backup-restore drill in CI, 2FA (AAL2), closed Supabase REST API, and 4 multi-specialist audits (security, finance, UX/UI, accessibility) addressed before the beta."
+            "251 passing Vitest tests, 11 Playwright end-to-end journeys (sign-up, 2FA, transactions, CSV import, restore), PostgreSQL RLS tests and backup-restore drill in CI, 2FA (AAL2), closed Supabase REST API, and 4 multi-specialist audits (security, finance, UX/UI, accessibility) addressed before the beta."
           ]
         }
       }
