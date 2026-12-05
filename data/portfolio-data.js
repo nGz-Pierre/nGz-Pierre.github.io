@@ -42,8 +42,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif à la sauvegarde chiffrée 3-2-1 et au SaaS financier — en combinant développement assisté par IA, architecture modulaire, audits sécurité et 701 tests automatisés.",
-      en: "I build practical end-to-end applications — from native Windows tools and encrypted 3-2-1 backup software to financial SaaS — combining AI-assisted engineering, modular architecture, security audits and 701 automated tests."
+      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif à la sauvegarde chiffrée 3-2-1 et au SaaS financier — en combinant développement assisté par IA, architecture modulaire, audits sécurité et 704 tests automatisés.",
+      en: "I build practical end-to-end applications — from native Windows tools and encrypted 3-2-1 backup software to financial SaaS — combining AI-assisted engineering, modular architecture, security audits and 704 automated tests."
     }
   },
 
@@ -55,7 +55,7 @@ window.PORTFOLIO_DATA = {
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "Reconversion Tech · Formation janvier 2027", en: "Career Changer · Training starting Jan 2027" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Audits sécurité & 701 tests", en: "Guided AI · Security audits & 701 tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Audits sécurité & 704 tests", en: "Guided AI · Security audits & 704 tests" } },
       // Tu peux préciser ta ville / région et le type de contrat recherché ici :
       { label: { fr: "Cap 2027", en: "2027 Focus" }, value: { fr: "Automatisation & Agrégation de données · France", en: "Automation & Data Aggregation · France" } }
     ],
@@ -71,18 +71,18 @@ window.PORTFOLIO_DATA = {
       },
       {
         period: { fr: "Déc. 2026 — En validation", en: "Dec 2026 — In Validation" },
-        title: { fr: "Agent Mails IA — Assistant multi-boîtes encadré (Claude)", en: "AI Email Agent — Human-in-the-Loop Multi-Inbox Assistant (Claude)" },
+        title: { fr: "Suite Agents IA — E-mails (actif), Prospection & Pub/Réseaux/SEO", en: "AI Agents Suite — Email (active), Prospecting & Social/SEO" },
         desc: {
-          fr: "Consolidation multi-boîtes (Gmail & Hotmail) connectée aux connecteurs Claude (Gmail, Agenda, Drive) : tri automatique par libellés thématiques et de priorité, résumés, brouillons validés humainement, proposition de créneaux Agenda et garde-fous anti prompt-injection.",
-          en: "Multi-inbox consolidation (Gmail & Hotmail) connected to Claude connectors (Gmail, Calendar, Drive): automated priority and category labeling, daily summaries, human-approved drafts, Calendar slot suggestions and prompt-injection safeguards."
+          fr: "Consolidation multi-boîtes (Gmail & Hotmail) connectée à Claude (Gmail, Agenda, Drive) avec tri par libellés, résumés, brouillons encadrés et garde-fous anti prompt-injection — étendue à deux nouveaux agents en préparation (Prospection IA et Pub, Réseaux & SEO IA), toujours sous validation humaine obligatoire.",
+          en: "Multi-inbox consolidation (Gmail & Hotmail) connected to Claude (Gmail, Calendar, Drive) with label triage, daily summaries, human-approved drafts and prompt-injection safeguards — expanded with two upcoming agents (AI Prospecting and Social/Ads/SEO), all strictly human-in-the-loop."
         }
       },
       {
         period: { fr: "Déc. 2026 — Livré", en: "Dec 2026 — Shipped" },
         title: { fr: "SauvegardesApp v1.0.1 — Sauvegarde chiffrée 3-2-1 Windows 11 (.NET 10)", en: "SauvegardesApp v1.0.1 — Encrypted 3-2-1 Backup for Windows 11 (.NET 10)" },
         desc: {
-          fr: "Application desktop WPF / WPF-UI pilotant restic 0.20.0 vers disque externe USB (détection physique au branchement) et Google Drive : secrets DPAPI, garde-fou anti-rançongiciel, restauration guidée, audit Claude Security (38 chercheurs) et 373 tests xUnit.",
-          en: "WPF / WPF-UI desktop application orchestrating restic 0.20.0 to an external USB drive (physical plug detection) and Google Drive: Windows DPAPI secrets, anti-ransomware hold, guided restore, Claude Security audit (38 researchers) and 373 xUnit tests."
+          fr: "Application desktop WPF / WPF-UI pilotant restic 0.20.0 vers disque externe USB (détection physique au branchement) et Google Drive : secrets DPAPI, garde-fou anti-rançongiciel, restauration guidée, module Journaux intégré, audit Claude Security (38 chercheurs) et 375 tests xUnit.",
+          en: "WPF / WPF-UI desktop application orchestrating restic 0.20.0 to an external USB drive (physical plug detection) and Google Drive: Windows DPAPI secrets, anti-ransomware hold, guided restore, built-in Logs viewer, Claude Security audit (38 researchers) and 375 xUnit tests."
         }
       },
       {
@@ -97,8 +97,8 @@ window.PORTFOLIO_DATA = {
         period: { fr: "2026 — Livré", en: "2026 — Shipped" },
         title: { fr: "Opti&Clean v3.0.1 — Utilitaire Windows 11 (.NET 10 / WPF Fluent)", en: "Opti&Clean v3.0.1 — Windows 11 utility (.NET 10 / WPF Fluent)" },
         desc: {
-          fr: "Premier logiciel livré de bout en bout, migré de WinForms .NET 8 vers WPF Fluent .NET 10 : télémétrie matérielle native (Win32, WMI, NVML), 3 thèmes, durcissement sécurité (CWE-427, NTFS ReparsePoint, zéro TOCTOU) et 66 tests unitaires xUnit.",
-          en: "First end-to-end shipped desktop app, migrated from WinForms .NET 8 to WPF Fluent .NET 10: native hardware telemetry (Win32, WMI, NVML), 3 themes, security hardening (CWE-427, NTFS ReparsePoint, zero TOCTOU) and 66 xUnit unit tests."
+          fr: "Premier logiciel livré de bout en bout, migré de WinForms .NET 8 vers WPF Fluent .NET 10 : télémétrie matérielle native (Win32, WMI, NVML), 3 thèmes, module Journaux intégré, durcissement sécurité (CWE-427, NTFS ReparsePoint, zéro TOCTOU) et 67 tests unitaires xUnit.",
+          en: "First end-to-end shipped desktop app, migrated from WinForms .NET 8 to WPF Fluent .NET 10: native hardware telemetry (Win32, WMI, NVML), 3 themes, built-in Logs viewer, security hardening (CWE-427, NTFS ReparsePoint, zero TOCTOU) and 67 xUnit unit tests."
         }
       }
     ]
@@ -249,10 +249,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "701 Tests Automatisés & Audits", en: "701 Automated Tests & Audits" },
+      title: { fr: "704 Tests Automatisés & Audits", en: "704 Automated Tests & Audits" },
       desc: {
-        fr: "439 tests xUnit (66 sur Opti&Clean + 373 unitaires et d'intégration restic sur SauvegardesApp), 251 tests Vitest et 11 parcours Playwright E2E rejoués en CI — couplés à un audit Claude Security (38 chercheurs), 6 audits multi-spécialistes Patristats et des tests RLS PostgreSQL.",
-        en: "439 xUnit tests (66 on Opti&Clean + 373 unit & live restic integration tests on SauvegardesApp), 251 Vitest tests and 11 Playwright E2E journeys in CI — paired with a Claude Security scan (38 researchers), 6 Patristats multi-specialist audits and PostgreSQL RLS tests."
+        fr: "442 tests xUnit (67 sur Opti&Clean + 375 unitaires et d'intégration restic sur SauvegardesApp), 251 tests Vitest et 11 parcours Playwright E2E rejoués en CI — couplés à un audit Claude Security (38 chercheurs), 6 audits multi-spécialistes Patristats et des tests RLS PostgreSQL.",
+        en: "442 xUnit tests (67 on Opti&Clean + 375 unit & live restic integration tests on SauvegardesApp), 251 Vitest tests and 11 Playwright E2E journeys in CI — paired with a Claude Security scan (38 researchers), 6 Patristats multi-specialist audits and PostgreSQL RLS tests."
       }
     },
     {
@@ -305,7 +305,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Automatisation, Qualité & Sécurité", en: "Automation, Quality & Security" },
       items: [
-        "xUnit, Vitest & Playwright (701 tests)",
+        "xUnit, Vitest & Playwright (704 tests)",
         { fr: "Workflows n8n & Agents IA (Human-in-the-Loop)", en: "n8n Workflows & AI Agents (Human-in-the-Loop)" },
         { fr: "Sécurité (DPAPI, CWE-427/59/367, OWASP, CSP, RGPD)", en: "Security (DPAPI, CWE-427/59/367, OWASP, CSP, GDPR)" },
         { fr: "Audits multi-spécialistes & Claude Security", en: "Multi-specialist Audits & Claude Security" },
@@ -338,19 +338,21 @@ window.PORTFOLIO_DATA = {
           "Interface WPF Fluent Windows 11 : Mica, 3 thèmes repeints à chaud, vue compacte, rendu net en 125 / 150 % (DPI par écran)",
           "Télémétrie native sans pilote noyau risqué : NVIDIA NVML, WMI MSFT_PhysicalDisk & SMART",
           "Mises à jour winget automatiques : une seule autorisation UAC, relance avec l'installeur adapté (32 / 64 bits, EXE / MSI)",
-          "Doublons SHA-256 en 3 étapes avec garde-fou : jamais un fichier utilisé par un raccourci, le démarrage, un logiciel installé ou une app portable"
+          "Doublons SHA-256 en 3 étapes avec garde-fou : jamais un fichier utilisé par un raccourci, le démarrage, un logiciel installé ou une app portable",
+          "Module Journaux & diagnostics intégré : lecture directe de erreurs.log, archive et journal de maintenance avec filtrage plein texte et purge confirmée"
         ],
         en: [
           "WPF Fluent Windows 11 UI: Mica, 3 themes repainted live, compact view, crisp at 125 / 150 % (per-monitor DPI)",
           "Native hardware telemetry without risky kernel drivers: NVIDIA NVML, WMI PhysicalDisk & SMART",
           "Automatic winget updates: a single UAC prompt, retried with the matching installer (32 / 64-bit, EXE / MSI)",
-          "3-stage SHA-256 duplicate finder with a safety guard: never a file used by a shortcut, startup entry, installed software or portable app"
+          "3-stage SHA-256 duplicate finder with a safety guard: never a file used by a shortcut, startup entry, installed software or portable app",
+          "Built-in Logs & diagnostics module: direct viewer for error logs, archives and maintenance history with text search and confirmed clearing"
         ]
       },
       kpis: [
         { value: { fr: "9 Mo", en: "9 MB" }, label: { fr: "Single-file .NET 10", en: "Single-file .NET 10" } },
-        { value: "66/66", label: { fr: "Tests xUnit", en: "xUnit tests" } },
-        { value: "10", label: { fr: "Modules intégrés", en: "Built-in modules" } },
+        { value: "67/67", label: { fr: "Tests xUnit", en: "xUnit tests" } },
+        { value: "11", label: { fr: "Modules intégrés", en: "Built-in modules" } },
         { value: "3", label: { fr: "Thèmes (clair · sombre · Matrix)", en: "Themes (light · dark · Matrix)" } }
       ],
       stack: ["C#", ".NET 10", "WPF", "WPF-UI (Fluent)", "Win32 P/Invoke", "NVIDIA NVML", "WMI", "xUnit"],
@@ -433,13 +435,13 @@ window.PORTFOLIO_DATA = {
             "Durcissement anti DLL Sideloading (`CWE-427`) : `[DefaultDllImportSearchPaths(DllImportSearchPath.System32)]` sur tous les P/Invoke (`nvml.dll`, `dwmapi.dll`, `shell32.dll`, `kernel32.dll`) et chemins absolus pour chaque processus lancé (`powershell`, `ipconfig`, `explorer`, `winget`).",
             "Exemples de bugs détectés en revue : alignement P/Invoke x64 sur `SHQUERYRBINFO` (24 octets en x64 vs 20 en x86), verrouillage thread-safe autour de `nvml.dll`, et un caractère de contrôle invisible dans un chemin PowerShell qui désactivait silencieusement le nettoyage Windows Update.",
             "Garde-fou avant suppression des doublons : écarte tout fichier modifié depuis l'analyse, devenu la dernière copie, cible d'un raccourci, utilisé au démarrage ou situé dans un logiciel installé / une application portable ; blocage des `ReparsePoint` et des dossiers système.",
-            "Export SMART élevé sans TOCTOU (`FileMode.CreateNew` strictement dans `%TEMP%`), liste blanche regex sur les IDs `winget`, écritures atomiques `.tmp` et 66 tests unitaires xUnit."
+            "Export SMART élevé sans TOCTOU (`FileMode.CreateNew` strictement dans `%TEMP%`), liste blanche regex sur les IDs `winget`, écritures atomiques `.tmp` et 67 tests unitaires xUnit."
           ],
           en: [
             "Anti DLL Sideloading (`CWE-427`): `[DefaultDllImportSearchPaths(DllImportSearchPath.System32)]` enforced on all P/Invoke declarations (`nvml.dll`, `dwmapi.dll`, `shell32.dll`, `kernel32.dll`), plus absolute paths for every launched process (`powershell`, `ipconfig`, `explorer`, `winget`).",
             "Review catches: x64/x86 P/Invoke struct layout on `SHQUERYRBINFO` (24 vs 20 bytes), thread-safe locking around `nvml.dll`, and an invisible control character in a PowerShell path that silently disabled the Windows Update cleanup.",
             "Duplicate deletion safety guard: skips any file modified since the scan, left as the last copy, targeted by a shortcut, used at startup or located inside installed software / a portable app; `ReparsePoint` and system folders are blocked.",
-            "Zero-TOCTOU elevated SMART export (`FileMode.CreateNew` restricted to `%TEMP%`), strict regex whitelist on `winget` IDs, atomic `.tmp` writes and 66 xUnit tests."
+            "Zero-TOCTOU elevated SMART export (`FileMode.CreateNew` restricted to `%TEMP%`), strict regex whitelist on `winget` IDs, atomic `.tmp` writes and 67 xUnit tests."
           ]
         }
       }
@@ -466,19 +468,19 @@ window.PORTFOLIO_DATA = {
           "Mode veille discret (--watch) avec détection physique USB (WM_DEVICECHANGE + nom & n° de série) : sauvegarde auto au branchement si > 3 j et rappel à 7 j",
           "Planification quotidienne vers Google Drive (20 h + rattrapage au démarrage) avec budget 8 Go et garde-fou quota < 2 Go pour ne jamais bloquer Gmail",
           "Garde-fou anti-rançongiciel (détection renommages/chiffrages et suppressions massives) suspendant automatiquement la purge des anciens instantanés",
-          "Restauration guidée par instantané vers un dossier neuf + module « Archives du disque » vérifié intégralement + guide autonome sans l'application",
-          "Auditée par Claude Security (38 chercheurs : 0 critique/élevé/moyen, 3 constats faibles corrigés et testés) et couverte par 373 tests xUnit"
+          "Restauration guidée par instantané vers un dossier neuf + module « Archives du disque » vérifié intégralement + module « Journaux » intégré (plantages, diagnostics, rapports)",
+          "Auditée par Claude Security (38 chercheurs : 0 critique/élevé/moyen, 3 constats faibles corrigés et testés) et couverte par 375 tests xUnit"
         ],
         en: [
           "Silent tray watch mode (--watch) with physical USB detection (WM_DEVICECHANGE + volume label & serial): auto-backup on plug if > 3 days and 7-day reminder",
           "Daily scheduled Google Drive backup (8 PM + missed-run catch-up) with 8 GB budget and < 2 GB free-quota guard so Gmail is never blocked",
           "Anti-ransomware hold (detecting mass renames/encryption and deletions) automatically pausing snapshot pruning until human confirmation",
-          "Guided point-in-time restore to a fresh folder + verified disk archive vault module + standalone restore README usable without the app",
-          "Audited by Claude Security (38 researchers: 0 critical/high/medium, 3 low findings fixed and tested) and backed by 373 xUnit tests"
+          "Guided point-in-time restore to a fresh folder + verified disk archive vault module + built-in Logs viewer (crashes, diagnostics, reports)",
+          "Audited by Claude Security (38 researchers: 0 critical/high/medium, 3 low findings fixed and tested) and backed by 375 xUnit tests"
         ]
       },
       kpis: [
-        { value: "373/373", label: { fr: "Tests xUnit", en: "xUnit tests" } },
+        { value: "375/375", label: { fr: "Tests xUnit", en: "xUnit tests" } },
         { value: ".NET 10", label: { fr: "LTS · WPF-UI", en: "LTS · WPF-UI" } },
         { value: "3-2-1", label: { fr: "Chiffré restic", en: "Encrypted restic" } },
         { value: "0", label: { fr: "Crit/High/Med", en: "Crit/High/Med" } }
@@ -549,13 +551,13 @@ window.PORTFOLIO_DATA = {
             "Gestion des secrets via Windows DPAPI (`crypt32.dll`, lié au compte Windows) : mot de passe généré fort, transmis à `restic` uniquement via l'environnement du processus enfant (jamais en arguments, config, logs ou rapports), masquage systématique et vidage temporisé du presse-papiers hors historique cloud.",
             "Audit Claude Security (38 chercheurs, 0 critique / 0 élevé / 0 moyen, 3 constats faibles) entièrement corrigé et prouvé par `SecurityFixesTests` : détection rançongiciel élargie aux renommages (`files_new`) et chutes de volume (`CWE-1023/693`), blocage des symlinks lors de l'écriture de `LISEZMOI-RESTAURATION.txt` (`CWE-59`, `FileMode.CreateNew`), et résolution anti-jonction TOCTOU de la cible de restauration (`CWE-367`).",
             "Politique anti-perte : refus de passer « Protégé » tant que la fiche de secours (KeePassXC hors PC ou papier) n'est pas confirmée, `forget` toujours protégé par `--keep-last 1` et `--keep-tag archive`, restauration toujours dans un dossier neuf et zéro suppression automatique dans « Archives du disque ».",
-            "373 tests xUnit verts (0 avertissement) couvrant parseur JSON restic, intégration sur vrai `restic.exe`, gestion de quotas Drive, concurrence de branchement USB, ViewModels et correctifs d'audit."
+            "375 tests xUnit verts (0 avertissement) couvrant parseur JSON restic, intégration sur vrai `restic.exe`, gestion de quotas Drive, concurrence de branchement USB, ViewModels (dont Journaux) et correctifs d'audit."
           ],
           en: [
             "Secret management via Windows DPAPI (`crypt32.dll`, user-scoped): strong generated password passed to `restic` exclusively through child-process environment variables (never CLI args, config, logs or reports), output redaction and cloud-excluded timed clipboard clearing.",
             "Claude Security audit (38 researchers: 0 critical / 0 high / 0 medium, 3 low findings) fully fixed and regression-tested in `SecurityFixesTests`: ransomware detection expanded to renames (`files_new`) and mass deletions (`CWE-1023/693`), symlink guard on `LISEZMOI-RESTAURATION.txt` (`CWE-59`, `FileMode.CreateNew`) and anti-junction TOCTOU restore-target resolution (`CWE-367`).",
             "Data-safety invariants: never reports “Protected” until the off-PC KeePassXC/paper recovery sheet is confirmed, `forget` always guarded with `--keep-last 1` and `--keep-tag archive`, restore strictly targets a fresh directory and Disk Archives never auto-deletes originals.",
-            "373 passing xUnit tests (0 warnings) covering restic JSON parsing, real `restic.exe` integration, Drive quota guards, USB plug concurrency, ViewModels and security fixes."
+            "375 passing xUnit tests (0 warnings) covering restic JSON parsing, real `restic.exe` integration, Drive quota guards, USB plug concurrency, ViewModels (incl. Logs) and security fixes."
           ]
         }
       }
@@ -716,24 +718,24 @@ window.PORTFOLIO_DATA = {
     {
       id: "agent-mails",
       status: "upcoming",
-      version: { fr: "Workflow IA · En validation", en: "AI Workflow · In Validation" },
+      version: { fr: "Suite Agents IA · En validation", en: "AI Agents Suite · In Validation" },
       year: "2026",
       repoUrl: "",
       demoUrl: "",
       name: {
-        fr: "Agent Mails IA (Human-in-the-Loop)",
-        en: "AI Email Agent (Human-in-the-Loop)"
+        fr: "Suite Agents IA (Human-in-the-Loop)",
+        en: "AI Agents Suite (Human-in-the-Loop)"
       },
       summary: {
-        fr: "Architecture multi-boîtes (Gmail & Hotmail consolidés) pilotée par Claude via connecteurs Gmail, Google Agenda et Drive : tri quotidien par libellés thématiques et de priorité, résumés priorisés, brouillons de réponse avec choix de l'adresse d'expédition, proposition de créneaux libres et archivage hebdomadaire. Encadré par une validation humaine obligatoire (zéro envoi/suppression autonome) et des garde-fous anti prompt-injection.",
-        en: "Consolidated multi-inbox workflow (Gmail & Hotmail) powered by Claude via Gmail, Google Calendar and Drive connectors: daily priority and category labeling, prioritized summaries, reply drafts with sender-address routing, Calendar free-slot suggestions and conditional weekly archiving. Enforced by strict human-in-the-loop approval (zero autonomous send/delete) and prompt-injection safeguards."
+        fr: "Écosystème d'agents IA encadrés par une validation humaine obligatoire (zéro action externe autonome) et des garde-fous anti prompt-injection : Agent Mails IA actif (consolidation Gmail & Hotmail via Claude, tri par libellés, résumés, brouillons et créneaux Agenda) complété par deux nouveaux agents en préparation : Prospection IA (ciblage prospects, e-mail/LinkedIn, suivi CRM/Notion) et Pub, Réseaux & SEO IA (déclinaison multi-formats Instagram, Meta, LinkedIn, SEO Google & fiche d'établissement).",
+        en: "Ecosystem of AI agents governed by mandatory human approval (zero autonomous external actions) and prompt-injection safeguards: active AI Email Agent (consolidated Gmail & Hotmail via Claude with labeling, summaries, reply drafts and Calendar slots) expanded with two upcoming agents: AI Prospecting (targeting, email/LinkedIn outreach, CRM/Notion tracking) and Social, Ads & SEO AI (multi-format publishing for Instagram, Meta, LinkedIn, Google SEO & Business Profile)."
       },
       stack: [
         "Claude",
         "Gmail / Agenda / Drive",
         "Human-in-the-Loop",
-        { fr: "Anti Prompt-Injection", en: "Prompt-Injection Guard" },
-        { fr: "Automatisation", en: "Automation" }
+        { fr: "Prospection & SEO / Réseaux", en: "Prospecting & Social / SEO" },
+        { fr: "Anti Prompt-Injection", en: "Prompt-Injection Guard" }
       ]
     }
   ]
