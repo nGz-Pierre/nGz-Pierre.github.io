@@ -14,48 +14,48 @@ window.PORTFOLIO_DATA = {
     },
     availability: {
       // Pense à préciser ta ville/mobilité et le contrat visé (alternance / stage / poste junior) :
-      fr: "Reconversion Tech · Entrée en formation janvier 2027 — Desktop & Web Full-Stack",
-      en: "Career Changer in Tech · Training starting January 2027 — Desktop & Full-Stack Web"
+      fr: "Reconversion Tech · Entrée en formation janvier 2027 — Desktop, Web Full-Stack & Automatisation",
+      en: "Career Changer in Tech · Training starting January 2027 — Desktop, Full-Stack Web & Automation"
     },
     heroTitle: {
       fr: {
         prefix: "Développement ",
-        accent: "logiciel & web full-stack",
+        accent: "logiciel, web & automatisation",
         suffix: ", du système au SaaS."
       },
       en: {
         prefix: "Building ",
-        accent: "desktop & full-stack web",
+        accent: "desktop, web & automation",
         suffix: " software, from system tools to SaaS."
       }
     },
     roles: {
       fr: [
-        "Applications Desktop C# / .NET 8",
-        "SaaS Web Full-Stack (Next.js / TypeScript)",
-        "Cap 2027 : Automatisation & Agrégation de données"
+        "Applications Desktop C# / .NET 8 & 10 (WinForms & WPF)",
+        "SaaS Web Full-Stack (Next.js / TypeScript / PostgreSQL)",
+        "Automatisation, Sauvegarde 3-2-1 & Workflows IA (n8n, Claude)"
       ],
       en: [
-        "C# / .NET 8 Desktop Applications",
-        "Full-Stack Web SaaS (Next.js / TypeScript)",
-        "2027 Focus: Automation & Data Aggregation"
+        "C# / .NET 8 & 10 Desktop Applications (WinForms & WPF)",
+        "Full-Stack Web SaaS (Next.js / TypeScript / PostgreSQL)",
+        "Automation, 3-2-1 Backup & AI Workflows (n8n, Claude)"
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif au SaaS financier — en combinant développement assisté par IA, architecture modulaire, sécurité et 318 tests automatisés.",
-      en: "I build practical end-to-end applications — from native Windows tools to financial SaaS — combining AI-assisted engineering, modular architecture, security hardening and 318 automated tests."
+      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif à la sauvegarde chiffrée 3-2-1 et au SaaS financier — en combinant développement assisté par IA, architecture modulaire, audits sécurité et 691 tests automatisés.",
+      en: "I build practical end-to-end applications — from native Windows tools and encrypted 3-2-1 backup software to financial SaaS — combining AI-assisted engineering, modular architecture, security audits and 691 automated tests."
     }
   },
 
   about: {
     bio: {
-      fr: "Issu d'un parcours hors informatique initiale et en reconversion active, j'assume pleinement mon utilisation de l'IA comme levier de réalisation et d'apprentissage. Mon rôle : définir le besoin métier, structurer l'architecture, challenger chaque choix technique, traquer les failles sécurité et vérifier par les tests. Dès janvier 2027, j'entre en formation pour consolider mes fondamentaux informatiques et monter en puissance sur l'automatisation et l'agrégation de données.",
-      en: "Transitioning into software development from a non-CS background, I openly use AI as a build and learning accelerator. My focus is defining real user needs, structuring modular architectures, challenging every technical choice, auditing security and validating through automated tests. In January 2027, I begin formal tech training to solidify my CS fundamentals while expanding into workflow automation and data aggregation."
+      fr: "Issu d'un parcours hors informatique initiale et en reconversion active, j'assume pleinement mon utilisation de l'IA comme levier de réalisation et d'apprentissage. Mon rôle : définir le besoin métier, structurer l'architecture, challenger chaque choix technique, traquer les failles sécurité et vérifier par les tests. Après deux logiciels desktop Windows livrés, un SaaS patrimonial en bêta privée et mes premiers workflows d'automatisation (n8n, agent e-mails encadré), j'entre en formation en janvier 2027 pour consolider mes fondamentaux informatiques et monter en puissance sur l'automatisation et l'agrégation de données.",
+      en: "Transitioning into software development from a non-CS background, I openly use AI as a build and learning accelerator. My focus is defining real user needs, structuring modular architectures, challenging every technical choice, auditing security and validating through automated tests. After shipping two Windows desktop apps, launching a personal wealth SaaS in private beta and building my first automation workflows (n8n, human-in-the-loop email agent), I begin formal tech training in January 2027 to solidify my CS fundamentals while expanding into workflow automation and data aggregation."
     },
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "Reconversion Tech · Formation janvier 2027", en: "Career Changer · Training starting Jan 2027" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Audits sécurité & 318 tests", en: "Guided AI · Security audits & 318 tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Audits sécurité & 691 tests", en: "Guided AI · Security audits & 691 tests" } },
       // Tu peux préciser ta ville / région et le type de contrat recherché ici :
       { label: { fr: "Cap 2027", en: "2027 Focus" }, value: { fr: "Automatisation & Agrégation de données · France", en: "Automation & Data Aggregation · France" } }
     ],
@@ -70,15 +70,31 @@ window.PORTFOLIO_DATA = {
         }
       },
       {
-        period: { fr: "2026 — En développement", en: "2026 — In Development" },
-        title: { fr: "Patristats V1.5 (bêta privée) — SaaS de suivi & analyse patrimoniale", en: "Patristats V1.5 (private beta) — Personal Wealth & Investment SaaS" },
+        period: { fr: "Déc. 2026 — En validation", en: "Dec 2026 — In Validation" },
+        title: { fr: "Agent Mails IA — Assistant multi-boîtes encadré (Claude)", en: "AI Email Agent — Human-in-the-Loop Multi-Inbox Assistant (Claude)" },
         desc: {
-          fr: "SaaS full-stack en bêta privée en ligne (Next.js 15, TypeScript strict, Prisma, Supabase PostgreSQL, Auth 2FA & RLS) : 9 enveloppes françaises, bourse, assurance-vie détaillée (fonds euros / UC, arbitrages, rachats) et SCPI (prix de retrait, loyers), partage en lecture seule, Performance, fiscalité & retraite, RGPD et 251 tests Vitest.",
-          en: "Full-stack SaaS live in private beta (Next.js 15, strict TypeScript, Prisma, Supabase PostgreSQL, 2FA Auth & RLS): 9 French tax wrappers, stock market, detailed life insurance (euro fund / unit-linked, switches, partial surrenders) and SCPI real-estate funds (withdrawal price, rental income), read-only sharing, Performance, tax & retirement, GDPR and 251 Vitest tests."
+          fr: "Consolidation multi-boîtes (Gmail & Hotmail) connectée aux connecteurs Claude (Gmail, Agenda, Drive) : tri automatique par libellés thématiques et de priorité, résumés, brouillons validés humainement, proposition de créneaux Agenda et garde-fous anti prompt-injection.",
+          en: "Multi-inbox consolidation (Gmail & Hotmail) connected to Claude connectors (Gmail, Calendar, Drive): automated priority and category labeling, daily summaries, human-approved drafts, Calendar slot suggestions and prompt-injection safeguards."
         }
       },
       {
-        period: { fr: "2026", en: "2026" },
+        period: { fr: "Déc. 2026 — Livré", en: "Dec 2026 — Shipped" },
+        title: { fr: "SauvegardesApp v1.0.1 — Sauvegarde chiffrée 3-2-1 Windows 11 (.NET 10)", en: "SauvegardesApp v1.0.1 — Encrypted 3-2-1 Backup for Windows 11 (.NET 10)" },
+        desc: {
+          fr: "Application desktop WPF / WPF-UI pilotant restic 0.20.0 vers disque externe USB (détection physique au branchement) et Google Drive : secrets DPAPI, garde-fou anti-rançongiciel, restauration guidée, audit Claude Security (38 chercheurs) et 373 tests xUnit.",
+          en: "WPF / WPF-UI desktop application orchestrating restic 0.20.0 to an external USB drive (physical plug detection) and Google Drive: Windows DPAPI secrets, anti-ransomware hold, guided restore, Claude Security audit (38 researchers) and 373 xUnit tests."
+        }
+      },
+      {
+        period: { fr: "2026 — Bêta privée", en: "2026 — Private Beta" },
+        title: { fr: "Patristats V1.5 — SaaS de suivi & analyse patrimoniale", en: "Patristats V1.5 — Personal Wealth & Investment SaaS" },
+        desc: {
+          fr: "SaaS full-stack en bêta privée en ligne (Next.js 15, TypeScript strict, Prisma, Supabase PostgreSQL, Auth 2FA & RLS) : 9 enveloppes françaises, bourse, assurance-vie détaillée, SCPI, workflow n8n pour 17 actifs non cotés, sauvegardes AES-256-GCM, 6 audits et 262 tests (251 Vitest + 11 Playwright E2E).",
+          en: "Full-stack SaaS live in private beta (Next.js 15, strict TypeScript, Prisma, Supabase PostgreSQL, 2FA Auth & RLS): 9 French tax wrappers, stock market, detailed life insurance, SCPI funds, n8n workflow for 17 unlisted assets, AES-256-GCM encrypted backups, 6 audits and 262 tests (251 Vitest + 11 Playwright E2E)."
+        }
+      },
+      {
+        period: { fr: "2026 — Livré", en: "2026 — Shipped" },
         title: { fr: "Opti&Clean v2.0.3 — Utilitaire natif Windows 11 (.NET 8)", en: "Opti&Clean v2.0.3 — Native Windows 11 utility (.NET 8)" },
         desc: {
           fr: "Premier logiciel livré de bout en bout : télémétrie matérielle native (Win32, WMI, NVML), durcissement sécurité (CWE-427, NTFS ReparsePoint, zéro TOCTOU) et 56 tests unitaires xUnit.",
@@ -101,13 +117,13 @@ window.PORTFOLIO_DATA = {
       "hero.ctaContact": "Me contacter",
       "projects.eyebrow": "RÉALISATIONS",
       "projects.title": "Projets mis en avant",
-      "projects.desc": "Conception d'applications de bout en bout : desktop natif Windows, SaaS web full-stack responsive, sécurité et tests automatisés.",
+      "projects.desc": "Conception d'applications de bout en bout : logiciels natifs Windows 11, SaaS web full-stack responsive, automatisation, sécurité et tests automatisés.",
       "approach.eyebrow": "INGÉNIERIE & QUALITÉ",
       "approach.title": "Ma démarche technique",
-      "approach.desc": "Quatre principes concrets appliqués aussi bien côté système Windows que sur mes architectures web full-stack.",
+      "approach.desc": "Quatre principes concrets appliqués aussi bien côté système Windows que sur mes architectures web et automatisations.",
       "skills.eyebrow": "ÉCOSYSTÈME TECHNIQUE",
       "skills.title": "Technologies & axes de progression",
-      "skills.desc": "Stack pratiquée sur mes deux projets (C# / .NET 8 et Next.js / TypeScript) et cap 2027 vers l'automatisation.",
+      "skills.desc": "Stack pratiquée sur mes projets desktop, web et automatisation (C# / .NET 8–10, Next.js / TypeScript, restic, n8n) et cap formation 2027.",
       "about.eyebrow": "PARCOURS & PROFIL",
       "about.title": "À propos & parcours",
       "about.desc": "Présentation synthétique, repères clés et accès au CV PDF.",
@@ -161,13 +177,13 @@ window.PORTFOLIO_DATA = {
       "hero.ctaContact": "Get in touch",
       "projects.eyebrow": "SELECTED WORK",
       "projects.title": "Featured projects",
-      "projects.desc": "End-to-end application engineering: native Windows desktop, responsive full-stack web SaaS, security hardening and automated tests.",
+      "projects.desc": "End-to-end application engineering: native Windows 11 software, responsive full-stack web SaaS, workflow automation, security hardening and automated tests.",
       "approach.eyebrow": "ENGINEERING & QUALITY",
       "approach.title": "How I build software",
-      "approach.desc": "Four concrete engineering standards applied across both native Windows software and full-stack web applications.",
+      "approach.desc": "Four concrete engineering standards applied across native Windows software, full-stack web applications and automation workflows.",
       "skills.eyebrow": "TECH ECOSYSTEM",
       "skills.title": "Technologies & growth roadmap",
-      "skills.desc": "Core stack used across my two builds (C# / .NET 8 and Next.js / TypeScript) plus my 2027 automation roadmap.",
+      "skills.desc": "Core stack used across my desktop, web and automation builds (C# / .NET 8–10, Next.js / TypeScript, restic, n8n) plus my 2027 training roadmap.",
       "about.eyebrow": "PROFILE & BACKGROUND",
       "about.title": "About & background",
       "about.desc": "Quick overview, key milestones and PDF resume access.",
@@ -217,76 +233,84 @@ window.PORTFOLIO_DATA = {
       icon: "shield",
       title: { fr: "Sécurité & Isolation by Design", en: "Security & Isolation by Design" },
       desc: {
-        fr: "Côté système : durcissement P/Invoke (CWE-427), blocage NTFS ReparsePoint et zéro TOCTOU. Côté web : Auth serveur, CSP nonce, validation Zod, RLS PostgreSQL et RGPD.",
-        en: "Systems side: P/Invoke hardening (CWE-427), NTFS ReparsePoint blocking and zero TOCTOU. Web side: server Auth, CSP nonce, Zod validation, PostgreSQL RLS and GDPR."
+        fr: "Côté système : DPAPI Windows, garde-fou anti-rançongiciel, durcissement P/Invoke (CWE-427), blocage symlinks/jonctions NTFS (CWE-59, CWE-367) et zéro TOCTOU. Côté web & IA : Auth 2FA fail-closed, cookies httpOnly, CSP nonce, RLS PostgreSQL, sauvegardes AES-256-GCM et validation humaine anti prompt-injection.",
+        en: "Systems side: Windows DPAPI, anti-ransomware hold, P/Invoke hardening (CWE-427), NTFS symlink/junction guards (CWE-59, CWE-367) and zero TOCTOU. Web & AI side: fail-closed 2FA, httpOnly cookies, CSP nonce, PostgreSQL RLS, AES-256-GCM backups and human-in-the-loop prompt-injection defenses."
       }
     },
     {
       num: "02",
       icon: "cpu",
-      title: { fr: "Architecture Découplée & Sobriété", en: "Decoupled & Lean Architecture" },
+      title: { fr: "Architecture Découplée & Pragmatisme", en: "Decoupled & Pragmatic Architecture" },
       desc: {
-        fr: "Séparation stricte entre logique métier et UI/BDD : appels natifs Win32/WMI/NVML en C# (1,7 Mo) ou moteur financier pur TypeScript isolé du DOM et de Prisma.",
-        en: "Strict separation between domain logic and UI/DB: direct Win32/WMI/NVML calls in C# (1.7 MB) or a pure TypeScript financial engine decoupled from DOM and Prisma."
+        fr: "Séparation stricte logique métier / UI / infrastructure : appels natifs Win32/WMI/NVML (1,7 Mo), moteur Core .NET 10 orchestrant restic plutôt que réinventer le chiffrement, moteur financier pur TypeScript isolé de Prisma et automatisations ciblées (n8n).",
+        en: "Strict separation between domain logic, UI and infrastructure: native Win32/WMI/NVML calls (1.7 MB), a .NET 10 Core engine orchestrating restic instead of rolling custom crypto, a pure TypeScript financial engine decoupled from Prisma and focused n8n automations."
       }
     },
     {
       num: "03",
       icon: "check",
-      title: { fr: "318 Tests Automatisés & Audits", en: "318 Automated Tests & Audits" },
+      title: { fr: "691 Tests Automatisés & Audits", en: "691 Automated Tests & Audits" },
       desc: {
-        fr: "56 tests xUnit (sécurité fichiers, SHA-256, structures x64) 251 tests Vitest (PRU, XIRR, TTWROR, fiscalité FR, assurance-vie, partage, CSV) et 11 parcours de bout en bout Playwright rejoués en CI couplés à des audits multi-spécialistes et des tests RLS PostgreSQL.",
-        en: "56 xUnit tests (file safety, SHA-256, x64 structs) 251 Vitest tests (ACB, XIRR, TTWROR, French tax, life insurance, sharing, CSV) and 11 Playwright end-to-end journeys run in CI paired with multi-specialist audits and PostgreSQL RLS tests."
+        fr: "429 tests xUnit (56 sur Opti&Clean + 373 unitaires et d'intégration restic sur SauvegardesApp), 251 tests Vitest et 11 parcours Playwright E2E rejoués en CI — couplés à un audit Claude Security (38 chercheurs), 6 audits multi-spécialistes Patristats et des tests RLS PostgreSQL.",
+        en: "429 xUnit tests (56 on Opti&Clean + 373 unit & live restic integration tests on SauvegardesApp), 251 Vitest tests and 11 Playwright E2E journeys in CI — paired with a Claude Security scan (38 researchers), 6 Patristats multi-specialist audits and PostgreSQL RLS tests."
       }
     },
     {
       num: "04",
       icon: "compass",
-      title: { fr: "IA Encadrée & Cap 2027", en: "Guided AI & 2027 Roadmap" },
+      title: { fr: "IA Encadrée & Cap Automatisation", en: "Guided AI & Automation Focus" },
       desc: {
-        fr: "Développement assisté par IA en toute transparence, toujours vérifié par des audits, un découpage modulaire, Git et des tests — complété dès janvier 2027 par une formation dédiée.",
-        en: "Transparent AI-assisted engineering always validated via audits, modular design, Git and automated tests — paired with formal training starting January 2027."
+        fr: "Développement assisté par IA en toute transparence, toujours vérifié par des audits critiques, un bac à sable dédié, Git et des tests — déjà appliqué à des flux concrets (n8n, sauvegarde 3-2-1, agent e-mails) et complété dès janvier 2027 par une formation dédiée.",
+        en: "Transparent AI-assisted engineering always validated via critical audits, strict sandboxing, Git and automated tests — already powering live workflows (n8n, 3-2-1 backups, email agent) and complemented by formal training starting January 2027."
       }
     }
   ],
 
   /* Exactement 7 badges alignés avec les 7 câbles SVG du diagramme orbital */
   orbitBadges: [
-    "C# / .NET 8",
+    "C# / .NET 8–10",
+    "WPF / Win32",
     "TypeScript",
     "Next.js",
     "PostgreSQL",
-    "Win32 / WMI",
-    "xUnit/Vitest/Playwright",
-    "Git & Sec"
+    "n8n & restic",
+    { fr: "Tests & Sécu", en: "Tests & Sec" }
   ],
 
   skills: [
     {
-      category: { fr: "Desktop & Système (Opti&Clean)", en: "Desktop & Systems (Opti&Clean)" },
-      items: ["C#", ".NET 8", "Windows Forms", "Win32 P/Invoke", "WMI / CIM", "NVIDIA NVML", "SHA-256 & NTFS"]
+      category: { fr: "Desktop & Système (Opti&Clean · SauvegardesApp)", en: "Desktop & Systems (Opti&Clean · SauvegardesApp)" },
+      items: [
+        "C#",
+        ".NET 8 & .NET 10 (LTS)",
+        "WPF / WPF-UI & WinForms",
+        "Win32 P/Invoke & DPAPI",
+        "WMI / CIM & NVIDIA NVML",
+        "restic (3-2-1 & SHA-256)",
+        { fr: "Planificateur Windows & NTFS", en: "Windows Task Scheduler & NTFS" }
+      ]
     },
     {
-      category: { fr: "Web Full-Stack (Patristats)", en: "Full-Stack Web (Patristats)" },
+      category: { fr: "Web Full-Stack & Data (Patristats)", en: "Full-Stack Web & Data (Patristats)" },
       items: [
         "TypeScript strict",
         "Next.js 15 / React",
         "Tailwind CSS",
         "Prisma ORM / PostgreSQL",
-        "Supabase (Auth & RLS)",
-        "Zod / Recharts",
+        "Supabase (Auth 2FA & RLS)",
+        "Zod / Recharts / Sentry",
         { fr: "UI Responsive (Mobile-first)", en: "Responsive UI (Mobile-first)" }
       ]
     },
     {
-      category: { fr: "Qualité, Sécurité & Cap 2027", en: "Quality, Security & 2027 Focus" },
+      category: { fr: "Automatisation, Qualité & Sécurité", en: "Automation, Quality & Security" },
       items: [
-        "xUnit, Vitest & Playwright (318 tests)",
-        { fr: "Sécurité (CWE-427, OWASP, CSP, RGPD)", en: "Security (CWE-427, OWASP, CSP, GDPR)" },
-        { fr: "IA Assistée & Revue critique", en: "Guided AI & Critical Review" },
-        "Thread-Safety & Verrous SQL",
-        "Git & Versioning",
-        { fr: "Automatisation & Agrégation (Cap 2027)", en: "Automation & Aggregation (2027 Focus)" }
+        "xUnit, Vitest & Playwright (691 tests)",
+        { fr: "Workflows n8n & Agents IA (Human-in-the-Loop)", en: "n8n Workflows & AI Agents (Human-in-the-Loop)" },
+        { fr: "Sécurité (DPAPI, CWE-427/59/367, OWASP, CSP, RGPD)", en: "Security (DPAPI, CWE-427/59/367, OWASP, CSP, GDPR)" },
+        { fr: "Audits multi-spécialistes & Claude Security", en: "Multi-specialist Audits & Claude Security" },
+        { fr: "Git, CI GitHub & Chiffrement AES-256", en: "Git, GitHub CI & AES-256 Encryption" },
+        { fr: "Cap 2027 : Formation & Agrégation", en: "2027 Focus: Training & Data Aggregation" }
       ]
     }
   ],
@@ -407,9 +431,125 @@ window.PORTFOLIO_DATA = {
       }
     },
     {
+      id: "sauvegardes",
+      status: "shipped",
+      featured: true,
+      version: "v1.0.1",
+      year: "2026",
+      repoUrl: "",
+      demoUrl: "",
+      name: { fr: "SauvegardesApp", en: "SauvegardesApp" },
+      tagline: {
+        fr: "Sauvegarde chiffrée et automatisée 3-2-1 pour Windows 11 (WPF / .NET 10 + restic)",
+        en: "Encrypted, automated 3-2-1 backup application for Windows 11 (WPF / .NET 10 + restic)"
+      },
+      summary: {
+        fr: "Application desktop Windows 11 conçue en C# / .NET 10 LTS + WPF-UI pour automatiser une stratégie de sauvegarde 3-2-1 chiffrée et dédupliquée (moteur restic 0.20.0 épinglé) vers un disque externe débranché hors sauvegarde et Google Drive, sans aucun échec silencieux.",
+        en: "Windows 11 desktop app built in C# / .NET 10 LTS + WPF-UI to automate an encrypted, deduplicated 3-2-1 backup strategy (pinned restic 0.20.0 engine) to an offline-by-default external USB drive and Google Drive, with zero silent failures."
+      },
+      highlights: {
+        fr: [
+          "Mode veille discret (--watch) avec détection physique USB (WM_DEVICECHANGE + nom & n° de série) : sauvegarde auto au branchement si > 3 j et rappel à 7 j",
+          "Planification quotidienne vers Google Drive (20 h + rattrapage au démarrage) avec budget 8 Go et garde-fou quota < 2 Go pour ne jamais bloquer Gmail",
+          "Garde-fou anti-rançongiciel (détection renommages/chiffrages et suppressions massives) suspendant automatiquement la purge des anciens instantanés",
+          "Restauration guidée par instantané vers un dossier neuf + module « Archives du disque » vérifié intégralement + guide autonome sans l'application",
+          "Auditée par Claude Security (38 chercheurs : 0 critique/élevé/moyen, 3 constats faibles corrigés et testés) et couverte par 373 tests xUnit"
+        ],
+        en: [
+          "Silent tray watch mode (--watch) with physical USB detection (WM_DEVICECHANGE + volume label & serial): auto-backup on plug if > 3 days and 7-day reminder",
+          "Daily scheduled Google Drive backup (8 PM + missed-run catch-up) with 8 GB budget and < 2 GB free-quota guard so Gmail is never blocked",
+          "Anti-ransomware hold (detecting mass renames/encryption and deletions) automatically pausing snapshot pruning until human confirmation",
+          "Guided point-in-time restore to a fresh folder + verified disk archive vault module + standalone restore README usable without the app",
+          "Audited by Claude Security (38 researchers: 0 critical/high/medium, 3 low findings fixed and tested) and backed by 373 xUnit tests"
+        ]
+      },
+      kpis: [
+        { value: "373/373", label: { fr: "Tests xUnit", en: "xUnit tests" } },
+        { value: ".NET 10", label: { fr: "LTS · WPF-UI", en: "LTS · WPF-UI" } },
+        { value: "3-2-1", label: { fr: "Chiffré restic", en: "Encrypted restic" } },
+        { value: "0", label: { fr: "Crit/High/Med", en: "Crit/High/Med" } }
+      ],
+      stack: ["C#", ".NET 10", "WPF / WPF-UI", "restic 0.20", "Windows DPAPI", "Win32", "Task Scheduler", "xUnit"],
+      screenshots: [
+        {
+          src: "assets/sauvegardes/01-tableau-de-bord.png",
+          caption: {
+            fr: "Écran principal (mode bac à sable) — bandeau de sécurité actif tant que la fiche de secours KeePassXC/papier n'est pas confirmée",
+            en: "Main window (sandbox mode) — safety banner stays active until the KeePassXC/paper recovery sheet is confirmed"
+          }
+        },
+        {
+          src: "assets/sauvegardes/02-restauration.png",
+          caption: {
+            fr: "Restauration guidée — choix de la destination, instantanés datés, arborescence sélective et cible toujours neuve",
+            en: "Guided restore — destination selector, dated snapshots, selective tree view and guaranteed fresh target folder"
+          }
+        },
+        {
+          src: "assets/sauvegardes/03-parametres.png",
+          caption: {
+            fr: "Paramètres — gestion par onglets des dossiers par destination, horaires, exclusions, rétention, archives et fiche de secours",
+            en: "Settings — per-destination source folders, schedule, exclusions, retention, disk archives and recovery sheet"
+          }
+        },
+        {
+          src: "assets/sauvegardes/04-archives-coffre.png",
+          caption: {
+            fr: "Archives du disque — mise en coffre chiffré (tag archive jamais purgé) et vérification intégrale sans jamais supprimer les originaux",
+            en: "Disk archives — encrypted vaulting (never-pruned archive tag) with full verification while never deleting originals"
+          }
+        },
+        {
+          src: "assets/sauvegardes/05-assistant-demarrage.png",
+          caption: {
+            fr: "Assistant de premier lancement — parcours en 5 étapes guidant dossiers, destinations, mot de passe DPAPI et fiche de secours",
+            en: "First-run setup wizard — 5-step flow guiding folders, destinations, DPAPI password setup and recovery sheet"
+          }
+        }
+      ],
+      caseStudy: {
+        problem: {
+          fr: "Les sauvegardes manuelles finissent par être oubliées, les synchronisations cloud classiques propagent les rançongiciels, et un premier prototype « moteur de copie maison » s'est révélé trop risqué après deux audits d'architecture (10 relecteurs IA).",
+          en: "Manual backups get forgotten, naive cloud sync propagates ransomware, and an initial custom copy-engine design proved too fragile after two architecture audits (10 AI reviewers)."
+        },
+        solution: {
+          fr: "Pivot assumé vers une architecture pragmatique en .NET 10 LTS + WPF-UI : confier chiffrement, déduplication, instantanés datés et reprise après coupure à restic 0.20.0 (binaire épinglé et vérifié SHA-256), tout en développant l'orchestrateur C#, la surveillance USB, la planification Windows, les alertes et la restauration guidée — le tout installé et actif en production quotidienne.",
+          en: "A pragmatic pivot in .NET 10 LTS + WPF-UI: delegate encryption, deduplication, dated snapshots and crash recovery to pinned, SHA-256-verified restic 0.20.0, while engineering the C# orchestrator, USB watch mode, Windows scheduler, notifications and guided restore — now installed and running daily."
+        },
+        architecture: {
+          fr: [
+            "Séparation stricte `Backup.Core` (40+ classes sans dépendance WPF : `BackupOrchestrator`, `BackupService`, `Maintenance`, `RestoreService`, `ArchiveService`, `DiskPlugHandler`, `StatusEvaluator`, ViewModels MVVM) et `Backup.App` (fenêtres WPF-UI, graphique de débit `SpeedChart`, icône de notification).",
+            "Exécution multi-modes via un point d'entrée unique (`Program.cs`) : interface graphique, `--auto` (tâche planifiée 20 h + rattrapage), `--check` (contrôle silencieux à l'ouverture de session), `--watch` (veille USB `WM_DEVICECHANGE` + `GetVolumeInformationW`), et bac à sable isolé `SAUVEGARDES_SANDBOX=1`.",
+            "Reconnaissance fiable du disque externe par nom de volume + numéro de série (indépendant de la lettre attribuée par Windows), sources configurables par destination et exclusions automatiques des coffres `vault.cryptomator`.",
+            "Planification Windows générée en XML UTF-16 (`LeastPrivilege`, `InteractiveToken`, sans droits admin), verrou inter-processus (`NamedLock` via `Mutex` sur fil dédié) et vérification par échantillon (`check --read-data-subset`) après chaque passe."
+          ],
+          en: [
+            "Strict separation between `Backup.Core` (40+ UI-free classes: `BackupOrchestrator`, `BackupService`, `Maintenance`, `RestoreService`, `ArchiveService`, `DiskPlugHandler`, `StatusEvaluator`, MVVM ViewModels) and `Backup.App` (WPF-UI windows, `SpeedChart`, system tray).",
+            "Single-binary multi-mode entry point (`Program.cs`): GUI, `--auto` (8 PM scheduled run + catch-up), `--check` (logon freshness verification), `--watch` (USB `WM_DEVICECHANGE` + `GetVolumeInformationW` listener) and strict `SAUVEGARDES_SANDBOX=1` isolation.",
+            "Reliable external drive identification via volume label + serial number (immune to Windows drive-letter changes), per-destination folder sets and automatic exclusion of `vault.cryptomator` vaults.",
+            "Windows Task Scheduler XML in UTF-16 (`LeastPrivilege`, `InteractiveToken`, zero admin prompts), cross-process `NamedLock` mutex on a dedicated thread and sample verification (`check --read-data-subset`) on every run."
+          ]
+        },
+        security: {
+          fr: [
+            "Gestion des secrets via Windows DPAPI (`crypt32.dll`, lié au compte Windows) : mot de passe généré fort, transmis à `restic` uniquement via l'environnement du processus enfant (jamais en arguments, config, logs ou rapports), masquage systématique et vidage temporisé du presse-papiers hors historique cloud.",
+            "Audit Claude Security (38 chercheurs, 0 critique / 0 élevé / 0 moyen, 3 constats faibles) entièrement corrigé et prouvé par `SecurityFixesTests` : détection rançongiciel élargie aux renommages (`files_new`) et chutes de volume (`CWE-1023/693`), blocage des symlinks lors de l'écriture de `LISEZMOI-RESTAURATION.txt` (`CWE-59`, `FileMode.CreateNew`), et résolution anti-jonction TOCTOU de la cible de restauration (`CWE-367`).",
+            "Politique anti-perte : refus de passer « Protégé » tant que la fiche de secours (KeePassXC hors PC ou papier) n'est pas confirmée, `forget` toujours protégé par `--keep-last 1` et `--keep-tag archive`, restauration toujours dans un dossier neuf et zéro suppression automatique dans « Archives du disque ».",
+            "373 tests xUnit verts (0 avertissement) couvrant parseur JSON restic, intégration sur vrai `restic.exe`, gestion de quotas Drive, concurrence de branchement USB, ViewModels et correctifs d'audit."
+          ],
+          en: [
+            "Secret management via Windows DPAPI (`crypt32.dll`, user-scoped): strong generated password passed to `restic` exclusively through child-process environment variables (never CLI args, config, logs or reports), output redaction and cloud-excluded timed clipboard clearing.",
+            "Claude Security audit (38 researchers: 0 critical / 0 high / 0 medium, 3 low findings) fully fixed and regression-tested in `SecurityFixesTests`: ransomware detection expanded to renames (`files_new`) and mass deletions (`CWE-1023/693`), symlink guard on `LISEZMOI-RESTAURATION.txt` (`CWE-59`, `FileMode.CreateNew`) and anti-junction TOCTOU restore-target resolution (`CWE-367`).",
+            "Data-safety invariants: never reports “Protected” until the off-PC KeePassXC/paper recovery sheet is confirmed, `forget` always guarded with `--keep-last 1` and `--keep-tag archive`, restore strictly targets a fresh directory and Disk Archives never auto-deletes originals.",
+            "373 passing xUnit tests (0 warnings) covering restic JSON parsing, real `restic.exe` integration, Drive quota guards, USB plug concurrency, ViewModels and security fixes."
+          ]
+        }
+      }
+    },
+    {
       id: "patristats",
       status: "upcoming",
-      version: "Bêta V1.5",
+      version: { fr: "Bêta V1.5", en: "Beta V1.5" },
       year: "2026",
       repoUrl: "",
       demoUrl: "",
@@ -422,34 +562,32 @@ window.PORTFOLIO_DATA = {
         en: "Responsive web SaaS for multi-wrapper wealth tracking & analytics (PEA, Life Ins., PER, REITs, Crypto)"
       },
       summary: {
-        fr: "Application web SaaS full-stack en bêta privée en ligne (Vercel + Supabase, testeurs invités) pour centraliser un patrimoine diversifié sans connexion bancaire fragile. Réunit les trois piliers du patrimoine des épargnants français — bourse (ETF, actions, crypto), assurance-vie et SCPI (prix de part, prix de retrait, loyers perçus) — avec un moteur financier pur (PRU, XIRR, TTWROR, Drawdown), un simulateur fiscal français, partage en lecture seule, cours gratuits et interface Débutant / Expert.",
-        en: "Full-stack web SaaS live in private beta (Vercel + Supabase, invited testers) to track diversified wealth without flaky bank sync. Covers the three pillars of French household wealth — stock market (ETFs, shares, crypto), life insurance and SCPI real-estate funds (share and withdrawal prices, rental income) — with a pure financial engine (ACB, XIRR, TTWROR, Drawdown), French tax & retirement simulators, read-only sharing, free market quotes and a Beginner / Expert UI."
+        fr: "Application web SaaS full-stack en bêta privée en ligne (Vercel + Supabase, testeurs invités) pour centraliser un patrimoine diversifié sans connexion bancaire fragile. Réunit les trois piliers du patrimoine des épargnants français — bourse (ETF, actions, crypto), assurance-vie et SCPI (prix de part, prix de retrait, loyers perçus) — avec moteur financier pur (PRU, XIRR, TTWROR, Drawdown), workflow n8n automatisé pour les actifs non cotés, simulateur fiscal français, partage en lecture seule et interface Débutant / Expert.",
+        en: "Full-stack web SaaS live in private beta (Vercel + Supabase, invited testers) to track diversified wealth without flaky bank sync. Covers the three pillars of French household wealth — stock market (ETFs, shares, crypto), life insurance and SCPI real-estate funds (share and withdrawal prices, rental income) — with a pure financial engine (ACB, XIRR, TTWROR, Drawdown), automated n8n workflow for unlisted assets, French tax & retirement simulators, read-only sharing and a Beginner / Expert UI."
       },
       highlights: {
         fr: [
           "Assurance-vie détaillée : part fonds euros / UC, supports avec plus-values et frais, arbitrages et rachats partiels en une opération",
-          "SCPI suivies en détail : valorisation au prix de retrait, loyers perçus et estimés, taux de distribution, ancienneté fiscale et SCPI logées en assurance-vie",
+          "SCPI & non coté : valorisation au prix de retrait, loyers perçus/estimés, valeur liquidative via ISIN et workflow n8n hebdomadaire mettant à jour 17 actifs non cotés via RPC PostgreSQL",
           "Partage du patrimoine en lecture seule (invitation nominative, jeton haché, vue réduite) et 3 designs dont « Aurore » (verre & halo animé)",
-          "Performance, diagnostic, simulateurs fiscalité & retraite FR, catalogue 2025 (ETF, SCPI, fonds euros, non coté) et cours EUR automatiques",
-          "Profil de risque indicatif (Défensif / Intermédiaire / Offensif), répartition Core / Satellite, DCA ciblé par compte ou famille d'actifs et valeur liquidative automatique des fonds non cotés via l'ISIN",
-          "Sécurité & qualité : 2FA, RLS PostgreSQL testée, API REST fermée, RGPD, accessibilité RGAA, 262 tests (dont 11 parcours Playwright) et 6 audits multi-spécialistes"
+          "Performance, diagnostic, simulateurs fiscalité & retraite FR, profil de risque indicatif, répartition Core / Satellite et DCA ciblé par compte ou famille d'actifs",
+          "Sécurité & exploitation : 2FA fail-closed, cookies httpOnly, RLS PostgreSQL testée, API REST fermée, sauvegardes BDD chiffrées AES-256-GCM, Sentry + UptimeRobot, 262 tests (dont 11 parcours Playwright) et 6 audits multi-spécialistes"
         ],
         en: [
           "Detailed life insurance: euro fund vs unit-linked split, holdings with gains and fees, one-step switches and partial surrenders",
-          "SCPI real-estate funds tracked in depth: valued at withdrawal price, received and estimated rental income, distribution rate, tax seniority and SCPIs held inside life insurance",
+          "SCPI & unlisted assets: withdrawal-price valuation, received/estimated rental income, ISIN-based NAV and a weekly n8n workflow updating 17 unlisted assets via PostgreSQL RPC",
           "Read-only portfolio sharing (named invite, hashed token, reduced view) and 3 UI designs including “Aurora” (glass & animated glow)",
-          "Performance, diagnostics, French tax & retirement simulators, 2025 catalog (ETFs, REITs, euro funds, private markets) and live EUR quotes",
-          "Indicative risk profile (Defensive / Balanced / Aggressive), Core / Satellite split, DCA targeted by account or asset family and automatic NAV for unlisted funds via ISIN",
-          "Security & quality: 2FA, tested PostgreSQL RLS, closed REST API, GDPR, accessibility, 262 tests (incl. 11 Playwright journeys) and 6 multi-specialist audits"
+          "Performance, diagnostics, French tax & retirement simulators, indicative risk profile, Core / Satellite split and DCA targeted by account or asset family",
+          "Security & ops: fail-closed 2FA, httpOnly cookies, tested PostgreSQL RLS, closed REST API, AES-256-GCM encrypted DB backups, Sentry + UptimeRobot, 262 tests (incl. 11 Playwright E2E) and 6 multi-specialist audits"
         ]
       },
       kpis: [
-        { value: "251/251", label: { fr: "Tests Vitest", en: "Vitest tests" } },
+        { value: "262", label: { fr: "Vitest + E2E", en: "Vitest + E2E" } },
         { value: "9", label: { fr: "Enveloppes FR", en: "Tax wrappers" } },
-        { value: "3", label: { fr: "Designs UI", en: "UI themes" } },
+        { value: "17", label: { fr: "Non cotés n8n", en: "n8n unlisted" } },
         { value: "10", label: { fr: "Tables + RLS", en: "Tables + RLS" } }
       ],
-      stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "Prisma ORM", "Supabase", "Zod", "Recharts", "Vitest", "Playwright"],
+      stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "Prisma ORM", "Supabase", "n8n", "Zod", "Recharts", "Vitest", "Playwright"],
       screenshots: [
         {
           src: "assets/patristats/01-situation-aurore-sombre.jpg",
@@ -528,38 +666,61 @@ window.PORTFOLIO_DATA = {
           en: "Tracking a diversified French portfolio (savings, PEA, life insurance, PER, PEE, brokerage, REITs, crypto) usually means fragile spreadsheets or paid aggregators with flaky bank sync and oversimplified tax/fee modeling."
         },
         solution: {
-          fr: "Bêta privée en ligne depuis le 30/11/2026 (Vercel dub1 + Supabase eu-west-1, testeurs invités) : architecture Next.js 15 App Router + Prisma + Supabase PostgreSQL combinant mode Débutant pédagogique (tutoriel, guides, catalogues 1 clic) et mode Expert (Performance/Drawdown/GICS, diagnostic, import CSV, fiscalité/retraite, DCA 1 clic, rapport PDF et espace /profil RGPD).",
-          en: "Private beta live since 30 Nov 2026 (Vercel dub1 + Supabase eu-west-1, invited testers): Next.js 15 App Router + Prisma + Supabase PostgreSQL combining a guided Beginner mode (tutorial, guides, 1-click catalogs) and an Expert mode (Performance/Drawdown/GICS, diagnostics, CSV import, tax/retirement, 1-click DCA, PDF report and GDPR /profil center)."
+          fr: "Bêta privée en ligne depuis le 30/11/2026 (Vercel dub1 + Supabase eu-west-1 + Upstash Redis + Brevo + Sentry, testeurs invités) : architecture Next.js 15 App Router + Prisma + Supabase PostgreSQL combinant mode Débutant pédagogique, mode Expert (Performance/Drawdown/GICS, diagnostic, import CSV, fiscalité/retraite, DCA 1 clic, rapport PDF, espace /profil RGPD) et workflow n8n hebdomadaire pour les actifs non cotés.",
+          en: "Private beta live since 30 Nov 2026 (Vercel dub1 + Supabase eu-west-1 + Upstash Redis + Brevo + Sentry, invited testers): Next.js 15 App Router + Prisma + Supabase PostgreSQL combining a guided Beginner mode, Expert mode (Performance/Drawdown/GICS, diagnostics, CSV import, tax/retirement, 1-click DCA, PDF report, GDPR /profil center) and a weekly n8n workflow for unlisted assets."
         },
         architecture: {
           fr: [
-            "Séparation stricte entre le moteur financier pur (`src/lib/finance/`: `engine.ts`, `performance.ts`, `diagnostics.ts`, `analytics.ts`, `csv.ts`, sans dépendance DOM/BDD) et la couche Next.js Server Actions + Prisma ORM.",
+            "Séparation stricte entre le moteur financier pur (`src/lib/finance/`: `engine.ts`, `performance.ts`, `diagnostics.ts`, `analytics.ts`, `csv.ts`, paramètres légaux versionnés `tax-params.ts`, sans dépendance DOM/BDD) et la couche Next.js Server Actions + Prisma ORM.",
             "Module Performance dédié (`performance.ts`) : fenêtrage calendaire `1S`→`Tout`/Perso, filtrage multi-comptes, courbe de Drawdown, recherche binaire `priceHistory` et décomposition sectorielle GICS / géographique en look-through.",
-            "Schéma PostgreSQL Supabase en 10 tables (comptes, titres, cours, opérations, réglages, consentements, audit, partage…) migré par `dbmate`, avec opérations groupées (`transfer_id` : virements, arbitrages, rachats), DCA atomique et cours gratuits normalisés (cache FX & batch CoinGecko).",
-            "3 designs persistés en BDD (`Or · Mauve · Noir`, `Ardoise · Émeraude`, `Aurore`) avec script anti-FOUC protégé par nonce CSP, `next/dynamic` sur Recharts, toasts/spinners et vues cartes responsives mobile."
+            "Schéma PostgreSQL Supabase en 10 tables migré par `dbmate`, avec opérations groupées (`transfer_id` : virements, arbitrages, rachats), DCA atomique et double alimentation des prix : cours cotés normalisés (Yahoo/CoinGecko) + workflow `n8n` hebdomadaire mettant à jour 17 actifs non cotés via la fonction RPC `record_unlisted_market_price` (sans migration de schéma).",
+            "3 designs persistés en BDD (`Or · Mauve · Noir`, `Ardoise · Émeraude`, `Aurore`) avec script anti-FOUC protégé par nonce CSP, `next/dynamic` sur Recharts, chargement minimal par page et vues cartes responsives mobile."
           ],
           en: [
-            "Strict separation between the pure financial engine (`src/lib/finance/`: `engine.ts`, `performance.ts`, `diagnostics.ts`, `analytics.ts`, `csv.ts`, zero DOM/DB coupling) and Next.js Server Actions + Prisma ORM.",
+            "Strict separation between the pure financial engine (`src/lib/finance/`: `engine.ts`, `performance.ts`, `diagnostics.ts`, `analytics.ts`, `csv.ts`, versioned `tax-params.ts`, zero DOM/DB coupling) and Next.js Server Actions + Prisma ORM.",
             "Dedicated Performance module (`performance.ts`): `1W`–`All`/Custom date windows, multi-account filtering, Drawdown curve, binary-search `priceHistory` and look-through GICS sector & geographic breakdown.",
-            "10-table Supabase PostgreSQL schema migrated with `dbmate`, `transfer_id`-grouped operations (transfers, switches, surrenders), atomic DCA execution and free normalized market quotes (FX cache & batched CoinGecko calls).",
-            "3 DB-persisted UI designs with CSP-nonced anti-FOUC bootstrap script, lazy-loaded Recharts (`next/dynamic`), global toasts/spinners and responsive mobile card views."
+            "10-table Supabase PostgreSQL schema migrated with `dbmate`, `transfer_id`-grouped operations (transfers, switches, surrenders), atomic DCA execution and dual price feeds: normalized live market quotes (Yahoo/CoinGecko) + weekly `n8n` workflow updating 17 unlisted assets via PostgreSQL RPC `record_unlisted_market_price` (no schema migration needed).",
+            "3 DB-persisted UI designs with CSP-nonced anti-FOUC bootstrap script, lazy-loaded Recharts (`next/dynamic`), lean per-page queries and responsive mobile card views."
           ]
         },
         security: {
           fr: [
-            "Sécurité HTTP & Auth : CSP avec nonce cryptographique par requête, HSTS, `poweredByHeader: false`, mots de passe 12 caractères min. + consentement CGU validé Zod, parcours `/forgot-password` & `/update-password`, pages légales et disclaimers AMF/CIF.",
-            "Exemples de corrections issues des revues : normalisation `GBp`/`GBX ÷ 100` (titres cotés en pence à Londres), passage du calculateur DCA en `O(N)` anti-boucle CPU, verrous SQL `pg_advisory_xact_lock` et défense CSV Formula Injection (`escapeCsvCell`).",
-            "Conformité RGPD intégrée dans `/profil` : portabilité JSON/CSV (Art. 20), réinitialisation du portefeuille en 1 clic et droit à l'effacement (Art. 17) avec purge transactionnelle Prisma + suppression Auth.",
-            "251 tests Vitest verts, 11 parcours de bout en bout Playwright (inscription, 2FA, opérations, import CSV, restauration), tests RLS PostgreSQL et exercice de restauration en CI, 2FA (AAL2), API REST Supabase fermée, et 4 audits multi-spécialistes (sécurité, calculs, UX/UI, RGAA) traités avant l'ouverture de la bêta."
+            "Sécurité HTTP & Auth : CSP avec nonce cryptographique par requête, HSTS, cookies session `httpOnly` / `secure` / `sameSite: 'lax'`, 2FA TOTP fail-closed (`AAL2`), API REST Supabase fermée, verrouillage + rate-limit Upstash Redis sur connexion et actions sensibles, et sonde `/api/health/ready` contrôlant BDD + Redis.",
+            "Exemples de corrections issues des revues : normalisation `GBp`/`GBX ÷ 100`, refus explicite CSV hors EUR et détection des `STOCK SPLIT`, calculateur DCA en `O(N)`, verrous SQL `pg_advisory_xact_lock`, défense CSV Formula Injection (`escapeCsvCell`) et purge stricte du mode discret et du `localStorage` à la déconnexion.",
+            "Exploitation & RGPD : sauvegardes hebdomadaires automatisées chiffrées `AES-256-GCM` avec test de restauration et contrôle des privilèges en CI, observabilité Sentry UE, et centre `/profil` RGPD (portabilité Art. 20, réinitialisation, droit à l'effacement Art. 17 transactionnel).",
+            "251 tests Vitest verts, 11 parcours E2E Playwright (inscription, 2FA, opérations, import CSV, restauration) et suite d'isolation RLS PostgreSQL en CI — 6 audits multi-spécialistes traités (sécurité, calculs, UX/UI, accessibilité RGAA, pré-public)."
           ],
           en: [
-            "HTTP & Auth security: per-request cryptographic CSP nonce, HSTS, `poweredByHeader: false`, 12-char password policy + Zod-validated terms consent, `/forgot-password` & `/update-password` flows, legal pages and AMF/CIF non-advice disclaimers.",
-            "Key review fixes: London `GBp`/`GBX ÷ 100` pence normalization, `O(N)` DCA redistribution guard, `pg_advisory_xact_lock` transactional locks and CSV Formula Injection neutralization (`escapeCsvCell`).",
-            "Built-in GDPR `/profil` center: JSON/CSV portability (Art. 20), 1-click portfolio reset and right to erasure (Art. 17) with transactional Prisma purge + Auth deletion.",
-            "251 passing Vitest tests, 11 Playwright end-to-end journeys (sign-up, 2FA, transactions, CSV import, restore), PostgreSQL RLS tests and backup-restore drill in CI, 2FA (AAL2), closed Supabase REST API, and 4 multi-specialist audits (security, finance, UX/UI, accessibility) addressed before the beta."
+            "HTTP & Auth security: per-request cryptographic CSP nonce, HSTS, `httpOnly` / `secure` / `sameSite: 'lax'` session cookies, fail-closed TOTP 2FA (`AAL2`), closed Supabase REST API, Upstash Redis lockout & rate-limiting on login and sensitive actions, and `/api/health/ready` probing both DB and Redis.",
+            "Key review fixes: London `GBp`/`GBX ÷ 100` pence normalization, explicit rejection of non-EUR CSV rows and `STOCK SPLIT` detection, `O(N)` DCA guard, `pg_advisory_xact_lock` locks, CSV Formula Injection neutralization (`escapeCsvCell`) and strict discreet-mode / `localStorage` cleanup on sign-out.",
+            "Operations & GDPR: automated weekly `AES-256-GCM` encrypted DB backups with restore + privilege checks in CI, EU Sentry observability and built-in `/profil` GDPR center (Art. 20 portability, reset, transactional Art. 17 erasure).",
+            "251 passing Vitest tests, 11 Playwright E2E journeys (sign-up, 2FA, transactions, CSV import, restore) and PostgreSQL RLS isolation suite in CI — 6 multi-specialist audits addressed (security, finance, UX/UI, accessibility, pre-public)."
           ]
         }
       }
+    },
+    {
+      id: "agent-mails",
+      status: "upcoming",
+      version: { fr: "Workflow IA · En validation", en: "AI Workflow · In Validation" },
+      year: "2026",
+      repoUrl: "",
+      demoUrl: "",
+      name: {
+        fr: "Agent Mails IA (Human-in-the-Loop)",
+        en: "AI Email Agent (Human-in-the-Loop)"
+      },
+      summary: {
+        fr: "Architecture multi-boîtes (Gmail & Hotmail consolidés) pilotée par Claude via connecteurs Gmail, Google Agenda et Drive : tri quotidien par libellés thématiques et de priorité, résumés priorisés, brouillons de réponse avec choix de l'adresse d'expédition, proposition de créneaux libres et archivage hebdomadaire. Encadré par une validation humaine obligatoire (zéro envoi/suppression autonome) et des garde-fous anti prompt-injection.",
+        en: "Consolidated multi-inbox workflow (Gmail & Hotmail) powered by Claude via Gmail, Google Calendar and Drive connectors: daily priority and category labeling, prioritized summaries, reply drafts with sender-address routing, Calendar free-slot suggestions and conditional weekly archiving. Enforced by strict human-in-the-loop approval (zero autonomous send/delete) and prompt-injection safeguards."
+      },
+      stack: [
+        "Claude",
+        "Gmail / Agenda / Drive",
+        "Human-in-the-Loop",
+        { fr: "Anti Prompt-Injection", en: "Prompt-Injection Guard" },
+        { fr: "Automatisation", en: "Automation" }
+      ]
     }
   ]
 };

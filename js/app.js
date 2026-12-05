@@ -278,7 +278,7 @@
         strip.innerHTML = `
           <div class="upcoming-strip-main">
             <div class="badge-row" style="margin-bottom:0.2rem">
-              <span class="badge badge-dev">${escapeHtml(ui("project.upcomingLabel"))}</span>
+              <span class="badge badge-dev">${escapeHtml(proj.version ? t(proj.version) : ui("project.upcomingLabel"))}</span>
               <span class="badge badge-muted">${escapeHtml(proj.year || "")}</span>
             </div>
             <h3 class="upcoming-strip-title">${escapeHtml(projName)}</h3>
@@ -317,7 +317,7 @@
         <div class="feature-content">
           <span class="feature-eyebrow">${escapeHtml(ui(isUpcoming ? "project.upcomingEyebrow" : "project.featuredLabel"))}</span>
           <div class="badge-row">
-            <span class="badge ${isUpcoming ? "badge-dev" : "badge-green"}">${escapeHtml(proj.version)}</span>
+            <span class="badge ${isUpcoming ? "badge-dev" : "badge-green"}">${escapeHtml(t(proj.version))}</span>
             <span class="badge badge-muted">${escapeHtml(proj.year)}</span>
           </div>
           <h3 class="feature-title">${escapeHtml(projName)}</h3>
@@ -577,7 +577,7 @@
     activeModalTab = tab;
 
     document.getElementById("modal-badges").innerHTML = `
-      <span class="badge ${project.status === "upcoming" ? "badge-dev" : "badge-green"}">${escapeHtml(project.version)}</span>
+      <span class="badge ${project.status === "upcoming" ? "badge-dev" : "badge-green"}">${escapeHtml(t(project.version))}</span>
       ${project.status === "upcoming" ? `<span class="badge badge-muted">${escapeHtml(ui("project.upcomingLabel"))}</span>` : ""}
       <span class="badge badge-muted">${escapeHtml(project.year)}</span>`;
     document.getElementById("modal-title").textContent = t(project.name);
