@@ -42,8 +42,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif à la sauvegarde chiffrée 3-2-1 et au SaaS financier — en combinant développement assisté par IA, architecture modulaire, audits sécurité et 691 tests automatisés.",
-      en: "I build practical end-to-end applications — from native Windows tools and encrypted 3-2-1 backup software to financial SaaS — combining AI-assisted engineering, modular architecture, security audits and 691 automated tests."
+      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif à la sauvegarde chiffrée 3-2-1 et au SaaS financier — en combinant développement assisté par IA, architecture modulaire, audits sécurité et 701 tests automatisés.",
+      en: "I build practical end-to-end applications — from native Windows tools and encrypted 3-2-1 backup software to financial SaaS — combining AI-assisted engineering, modular architecture, security audits and 701 automated tests."
     }
   },
 
@@ -55,7 +55,7 @@ window.PORTFOLIO_DATA = {
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "Reconversion Tech · Formation janvier 2027", en: "Career Changer · Training starting Jan 2027" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Audits sécurité & 691 tests", en: "Guided AI · Security audits & 691 tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Audits sécurité & 701 tests", en: "Guided AI · Security audits & 701 tests" } },
       // Tu peux préciser ta ville / région et le type de contrat recherché ici :
       { label: { fr: "Cap 2027", en: "2027 Focus" }, value: { fr: "Automatisation & Agrégation de données · France", en: "Automation & Data Aggregation · France" } }
     ],
@@ -95,10 +95,10 @@ window.PORTFOLIO_DATA = {
       },
       {
         period: { fr: "2026 — Livré", en: "2026 — Shipped" },
-        title: { fr: "Opti&Clean v2.0.3 — Utilitaire natif Windows 11 (.NET 8)", en: "Opti&Clean v2.0.3 — Native Windows 11 utility (.NET 8)" },
+        title: { fr: "Opti&Clean v3.0.1 — Utilitaire Windows 11 (.NET 10 / WPF Fluent)", en: "Opti&Clean v3.0.1 — Windows 11 utility (.NET 10 / WPF Fluent)" },
         desc: {
-          fr: "Premier logiciel livré de bout en bout : télémétrie matérielle native (Win32, WMI, NVML), durcissement sécurité (CWE-427, NTFS ReparsePoint, zéro TOCTOU) et 56 tests unitaires xUnit.",
-          en: "First end-to-end shipped desktop app: native hardware telemetry (Win32, WMI, NVML), security hardening (CWE-427, NTFS ReparsePoint, zero TOCTOU) and 56 xUnit unit tests."
+          fr: "Premier logiciel livré de bout en bout, migré de WinForms .NET 8 vers WPF Fluent .NET 10 : télémétrie matérielle native (Win32, WMI, NVML), 3 thèmes, durcissement sécurité (CWE-427, NTFS ReparsePoint, zéro TOCTOU) et 66 tests unitaires xUnit.",
+          en: "First end-to-end shipped desktop app, migrated from WinForms .NET 8 to WPF Fluent .NET 10: native hardware telemetry (Win32, WMI, NVML), 3 themes, security hardening (CWE-427, NTFS ReparsePoint, zero TOCTOU) and 66 xUnit unit tests."
         }
       }
     ]
@@ -242,17 +242,17 @@ window.PORTFOLIO_DATA = {
       icon: "cpu",
       title: { fr: "Architecture Découplée & Pragmatisme", en: "Decoupled & Pragmatic Architecture" },
       desc: {
-        fr: "Séparation stricte logique métier / UI / infrastructure : appels natifs Win32/WMI/NVML (1,7 Mo), moteur Core .NET 10 orchestrant restic plutôt que réinventer le chiffrement, moteur financier pur TypeScript isolé de Prisma et automatisations ciblées (n8n).",
-        en: "Strict separation between domain logic, UI and infrastructure: native Win32/WMI/NVML calls (1.7 MB), a .NET 10 Core engine orchestrating restic instead of rolling custom crypto, a pure TypeScript financial engine decoupled from Prisma and focused n8n automations."
+        fr: "Séparation stricte logique métier / UI / infrastructure : appels natifs Win32/WMI/NVML (Opti&Clean), moteur Core .NET 10 orchestrant restic plutôt que réinventer le chiffrement, moteur financier pur TypeScript isolé de Prisma et automatisations ciblées (n8n).",
+        en: "Strict separation between domain logic, UI and infrastructure: native Win32/WMI/NVML calls (Opti&Clean), a .NET 10 Core engine orchestrating restic instead of rolling custom crypto, a pure TypeScript financial engine decoupled from Prisma and focused n8n automations."
       }
     },
     {
       num: "03",
       icon: "check",
-      title: { fr: "691 Tests Automatisés & Audits", en: "691 Automated Tests & Audits" },
+      title: { fr: "701 Tests Automatisés & Audits", en: "701 Automated Tests & Audits" },
       desc: {
-        fr: "429 tests xUnit (56 sur Opti&Clean + 373 unitaires et d'intégration restic sur SauvegardesApp), 251 tests Vitest et 11 parcours Playwright E2E rejoués en CI — couplés à un audit Claude Security (38 chercheurs), 6 audits multi-spécialistes Patristats et des tests RLS PostgreSQL.",
-        en: "429 xUnit tests (56 on Opti&Clean + 373 unit & live restic integration tests on SauvegardesApp), 251 Vitest tests and 11 Playwright E2E journeys in CI — paired with a Claude Security scan (38 researchers), 6 Patristats multi-specialist audits and PostgreSQL RLS tests."
+        fr: "439 tests xUnit (66 sur Opti&Clean + 373 unitaires et d'intégration restic sur SauvegardesApp), 251 tests Vitest et 11 parcours Playwright E2E rejoués en CI — couplés à un audit Claude Security (38 chercheurs), 6 audits multi-spécialistes Patristats et des tests RLS PostgreSQL.",
+        en: "439 xUnit tests (66 on Opti&Clean + 373 unit & live restic integration tests on SauvegardesApp), 251 Vitest tests and 11 Playwright E2E journeys in CI — paired with a Claude Security scan (38 researchers), 6 Patristats multi-specialist audits and PostgreSQL RLS tests."
       }
     },
     {
@@ -305,7 +305,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Automatisation, Qualité & Sécurité", en: "Automation, Quality & Security" },
       items: [
-        "xUnit, Vitest & Playwright (691 tests)",
+        "xUnit, Vitest & Playwright (701 tests)",
         { fr: "Workflows n8n & Agents IA (Human-in-the-Loop)", en: "n8n Workflows & AI Agents (Human-in-the-Loop)" },
         { fr: "Sécurité (DPAPI, CWE-427/59/367, OWASP, CSP, RGPD)", en: "Security (DPAPI, CWE-427/59/367, OWASP, CSP, GDPR)" },
         { fr: "Audits multi-spécialistes & Claude Security", en: "Multi-specialist Audits & Claude Security" },
@@ -320,7 +320,7 @@ window.PORTFOLIO_DATA = {
       id: "opticlean",
       status: "shipped",
       featured: true,
-      version: "v2.0.3",
+      version: "v3.0.1",
       year: "2026",
       repoUrl: "", // Ajoute le lien vers le dépôt GitHub dès que tu le publies
       demoUrl: "",
@@ -330,64 +330,78 @@ window.PORTFOLIO_DATA = {
         en: "Real-time system monitor & safe maintenance suite for Windows 11"
       },
       summary: {
-        fr: "Utilitaire Windows 11 conçu en C# / .NET 8 comme alternative légère (exécutable unique de 1,7 Mo, framework-dependent .NET 8) aux nettoyeurs commerciaux. Combine télémétrie matérielle native et modules d'entretien strictement non destructifs.",
-        en: "Windows 11 utility built in C# / .NET 8 as a lightweight (1.7 MB framework-dependent single-file EXE) alternative to commercial cleaners. Combines native hardware telemetry with strictly non-destructive maintenance tools."
+        fr: "Utilitaire Windows 11 en C# / .NET 10, refondu de WinForms vers une interface WPF Fluent (WPF-UI, effet Mica, thèmes clair / sombre / Matrix) et pensé comme alternative légère aux nettoyeurs commerciaux : exécutable unique de 9 Mo, télémétrie matérielle native et modules d'entretien strictement non destructifs.",
+        en: "Windows 11 utility in C# / .NET 10, rebuilt from WinForms into a WPF Fluent UI (WPF-UI, Mica, light / dark / Matrix themes) as a lightweight alternative to commercial cleaners: 9 MB single-file executable, native hardware telemetry and strictly non-destructive maintenance tools."
       },
       highlights: {
         fr: [
-          "Interface unifiée à pages intégrées (thèmes clair/sombre/Matrix, vue compacte, zone de notification 127 car.)",
+          "Interface WPF Fluent Windows 11 : Mica, 3 thèmes repeints à chaud, vue compacte, rendu net en 125 / 150 % (DPI par écran)",
           "Télémétrie native sans pilote noyau risqué : NVIDIA NVML, WMI MSFT_PhysicalDisk & SMART",
-          "Nettoyage prudent par catégories + Maintenance 1 clic + réparateur de raccourcis cassés (.lnk)",
-          "Analyseur d'espace disque (PriorityQueue Top 60) & détecteur de doublons SHA-256 en 3 étapes"
+          "Mises à jour winget automatiques : une seule autorisation UAC, relance avec l'installeur adapté (32 / 64 bits, EXE / MSI)",
+          "Doublons SHA-256 en 3 étapes avec garde-fou : jamais un fichier utilisé par un raccourci, le démarrage, un logiciel installé ou une app portable"
         ],
         en: [
-          "Unified single-window UI (light/dark/Matrix themes, compact view, 127-char live system tray)",
+          "WPF Fluent Windows 11 UI: Mica, 3 themes repainted live, compact view, crisp at 125 / 150 % (per-monitor DPI)",
           "Native hardware telemetry without risky kernel drivers: NVIDIA NVML, WMI PhysicalDisk & SMART",
-          "Safe categorized cleanup + 1-click maintenance + automatic/manual broken shortcut repair (.lnk)",
-          "Disk space analyzer (PriorityQueue Top 60) & 3-stage SHA-256 duplicate file finder"
+          "Automatic winget updates: a single UAC prompt, retried with the matching installer (32 / 64-bit, EXE / MSI)",
+          "3-stage SHA-256 duplicate finder with a safety guard: never a file used by a shortcut, startup entry, installed software or portable app"
         ]
       },
       kpis: [
-        { value: { fr: "1,7 Mo", en: "1.7 MB" }, label: { fr: "Single-file .NET 8", en: "Single-file .NET 8" } },
-        { value: "56/56", label: { fr: "Tests xUnit", en: "xUnit tests" } },
+        { value: { fr: "9 Mo", en: "9 MB" }, label: { fr: "Single-file .NET 10", en: "Single-file .NET 10" } },
+        { value: "66/66", label: { fr: "Tests xUnit", en: "xUnit tests" } },
         { value: "10", label: { fr: "Modules intégrés", en: "Built-in modules" } },
-        { value: { fr: "100 %", en: "100%" }, label: { fr: "Natifs Win32/WMI", en: "Native Win32/WMI" } }
+        { value: "3", label: { fr: "Thèmes (clair · sombre · Matrix)", en: "Themes (light · dark · Matrix)" } }
       ],
-      stack: ["C#", ".NET 8", "WinForms", "Win32 P/Invoke", "NVIDIA NVML", "WMI", "xUnit"],
+      stack: ["C#", ".NET 10", "WPF", "WPF-UI (Fluent)", "Win32 P/Invoke", "NVIDIA NVML", "WMI", "xUnit"],
       screenshots: [
         {
           src: "assets/opticlean/01-tableau-de-bord.jpg",
           caption: {
-            fr: "Tableau de bord — CPU/RAM/GPU temps réel, bascule Disque | Réseau et suivi des nettoyages",
-            en: "Dashboard — real-time CPU/RAM/GPU curves, Disk | Network switcher and cleanup log"
+            fr: "Tableau de bord (thème sombre) — CPU/RAM/GPU temps réel, bascule Disque | Réseau et suivi des nettoyages",
+            en: "Dashboard (dark theme) — real-time CPU/RAM/GPU curves, Disk | Network switcher and cleanup log"
           }
         },
         {
-          src: "assets/opticlean/02-bilan-de-sante.jpg",
+          src: "assets/opticlean/02-theme-clair.jpg",
           caption: {
-            fr: "Bilan de santé global — score sur 100 à travers 7 contrôles en lecture seule",
-            en: "Global PC Health Check — 0–100 score across 7 read-only checks"
+            fr: "Thème clair — même tableau de bord, boutons et contrastes ajustés au niveau WCAG AA",
+            en: "Light theme — same dashboard, buttons and contrast tuned to WCAG AA"
           }
         },
         {
-          src: "assets/opticlean/03-outils-windows-smart.jpg",
+          src: "assets/opticlean/03-theme-matrix.jpg",
           caption: {
-            fr: "Outils Windows — point de restauration, SFC/DISM et santé SMART WMI native",
-            en: "Windows Tools — restore point, SFC/DISM and native WMI SSD health & SMART"
+            fr: "Thème Matrix — pluie binaire animée en arrière-plan, alertes rouges conservées pour la lisibilité",
+            en: "Matrix theme — animated binary rain backdrop, red alerts kept distinct for readability"
           }
         },
         {
-          src: "assets/opticlean/04-tests-materiel.jpg",
+          src: "assets/opticlean/04-bilan-de-sante.jpg",
           caption: {
-            fr: "Centre de diagnostic matériel — accès centralisé aux outils spécialisés (OCCT, HWiNFO64, DDU…)",
-            en: "Hardware diagnostics hub — centralized launcher for OCCT, HWiNFO64, CrystalDiskMark & DDU"
+            fr: "Bilan de santé global (thème clair) — score sur 100 à travers 7 contrôles en lecture seule",
+            en: "Global PC Health Check (light theme) — 0–100 score across 7 read-only checks"
           }
         },
         {
-          src: "assets/opticlean/05-theme-matrix.jpg",
+          src: "assets/opticlean/05-outils-windows-smart.jpg",
           caption: {
-            fr: "Thème Matrix (v2.0.3) — palette phosphore centralisée, alertes rouges conservées pour la lisibilité",
-            en: "Matrix theme (v2.0.3) — centralized phosphor palette, red alerts kept distinct for readability"
+            fr: "Outils Windows (thème sombre) — point de restauration, SFC/DISM et santé SMART WMI native",
+            en: "Windows Tools (dark theme) — restore point, SFC/DISM and native WMI SSD health & SMART"
+          }
+        },
+        {
+          src: "assets/opticlean/06-tests-materiel.jpg",
+          caption: {
+            fr: "Diagnostic matériel (thème Matrix) — lanceur centralisé pour OCCT, HWiNFO64, CrystalDiskMark, DDU…",
+            en: "Hardware diagnostics (Matrix theme) — centralized launcher for OCCT, HWiNFO64, CrystalDiskMark, DDU…"
+          }
+        },
+        {
+          src: "assets/opticlean/07-vue-compacte-3-themes.jpg",
+          caption: {
+            fr: "Vue compacte dans les 3 thèmes — 4 indicateurs clés et état du système, hauteur ajustée au contenu",
+            en: "Compact view in all 3 themes — 4 key metrics and system status, height fitted to content"
           }
         }
       ],
@@ -397,35 +411,35 @@ window.PORTFOLIO_DATA = {
           en: "Consumer Windows cleaners often bundle ads, telemetry, risky Registry tweaks or vulnerable kernel drivers (WinRing0). The goal was to build a fast, readable, strictly safe native Windows 11 utility."
         },
         solution: {
-          fr: "Application C# / .NET 8 publiée en exécutable unique de 1,7 Mo (framework-dependent .NET 8). Chaque suppression exige confirmation, les navigateurs ouverts sont protégés contre la corruption de cache, et doublons/raccourcis cassés passent uniquement par la Corbeille.",
-          en: "A C# / .NET 8 desktop app published as a 1.7 MB framework-dependent single-file executable. Deletions require explicit confirmation, running browsers are protected from cache corruption, and duplicates/broken shortcuts go strictly to the Recycle Bin."
+          fr: "Application C# / .NET 10 (WPF Fluent) publiée en exécutable unique de 9 Mo (framework-dependent). Chaque suppression exige confirmation, les navigateurs ouverts sont protégés contre la corruption de cache, et doublons/raccourcis cassés passent uniquement par la Corbeille, avec un avertissement explicite sur clé USB ou lecteur réseau, où il n'y a pas de Corbeille.",
+          en: "A C# / .NET 10 (WPF Fluent) desktop app published as a 9 MB framework-dependent single-file executable. Deletions require explicit confirmation, running browsers are protected from cache corruption, and duplicates/broken shortcuts go strictly to the Recycle Bin, with an explicit warning on USB or network drives, which have no Recycle Bin."
         },
         architecture: {
           fr: [
-            "Architecture modulaire séparant UI, Services et Models (`CleanupService`, `CacheDiscoveryService`, `ShortcutRepairService`, `ShellFileOperations`, `MainForm` découpé en classes partielles).",
+            "Architecture modulaire séparant UI, Services et Models (`CleanupService`, `DuplicateSafetyService`, `SoftwareUpdateService`, `ShellFileOperations`) ; `MainWindow` WPF avec cache de pages persistantes : changer d'onglet n'interrompt jamais une tâche, signalée par un point animé dans la barre latérale.",
             "Télémétrie native directe sans PowerShell dans les boucles chaudes : `nvml.dll` (GPU NVIDIA sans admin), WMI `MSFT_PhysicalDisk` & `MSFT_StorageReliabilityCounter`, `GlobalMemoryStatusEx`, `GetProcessIoCounters`, filtrage des cartes VPN/Hyper-V/WSL.",
-            "Détection de doublons en 3 passes : regroupement par taille → pré-hash partiel début/fin 64 Ko → SHA-256 intégral.",
+            "Mises à jour winget en 3 passes : silencieuse, puis une seule élévation UAC qui relance avec l'installeur correspondant à l'installation existante (architecture et famille EXE/MSI lues dans le registre), puis vérification des versions réellement installées.",
             "Gestion du démarrage réversible synchronisée avec les octets binaires `StartupApproved` du Gestionnaire des tâches Windows 11, avec auto-réparation de l'entrée de démarrage si l'application est déplacée."
           ],
           en: [
-            "Modular separation across UI, Services and Models (`CleanupService`, `CacheDiscoveryService`, `ShortcutRepairService`, `ShellFileOperations`, partial `MainForm`).",
+            "Modular separation across UI, Services and Models (`CleanupService`, `DuplicateSafetyService`, `SoftwareUpdateService`, `ShellFileOperations`); a WPF `MainWindow` with a persistent page cache: switching tabs never interrupts a running task, flagged by an animated dot in the sidebar.",
             "Direct native telemetry avoiding PowerShell overhead: `nvml.dll` (NVIDIA GPU without admin), WMI `MSFT_PhysicalDisk` & `MSFT_StorageReliabilityCounter`, `GlobalMemoryStatusEx`, `GetProcessIoCounters`, and virtual/VPN NIC filtering.",
-            "3-stage duplicate detection pipeline: file size grouping → 64 KB head/tail partial hash → full SHA-256 verification.",
+            "3-pass winget updates: silent first, then a single UAC elevation that retries with the installer matching the existing install (architecture and EXE/MSI family read from the registry), then verification of the versions actually installed.",
             "Reversible startup management synced natively with Windows 11 Task Manager `StartupApproved` binary keys, with self-repair of the startup entry when the app folder is moved."
           ]
         },
         security: {
           fr: [
             "Durcissement anti DLL Sideloading (`CWE-427`) : `[DefaultDllImportSearchPaths(DllImportSearchPath.System32)]` sur tous les P/Invoke (`nvml.dll`, `dwmapi.dll`, `shell32.dll`, `kernel32.dll`) et chemins absolus pour chaque processus lancé (`powershell`, `ipconfig`, `explorer`, `winget`).",
-            "Exemple de bug détecté en revue : alignement P/Invoke x64 corrigé sur `SHQUERYRBINFO` (24 octets en x64 vs 20 en x86) et verrouillage thread-safe autour de `nvml.dll`.",
-            "Protection NTFS : blocage des `ReparsePoint` (jonctions/symlinks) dès le dossier racine, double contrôle `CreationTime` + `LastWriteTime`, interdiction de `C:\\`, `Windows`, `Program Files` et `AppData`.",
-            "Export SMART élevé sans TOCTOU (`FileMode.CreateNew` strictement dans `%TEMP%`), liste blanche regex sur les IDs `winget`, écritures atomiques `.tmp` et 56 tests unitaires xUnit."
+            "Exemples de bugs détectés en revue : alignement P/Invoke x64 sur `SHQUERYRBINFO` (24 octets en x64 vs 20 en x86), verrouillage thread-safe autour de `nvml.dll`, et un caractère de contrôle invisible dans un chemin PowerShell qui désactivait silencieusement le nettoyage Windows Update.",
+            "Garde-fou avant suppression des doublons : écarte tout fichier modifié depuis l'analyse, devenu la dernière copie, cible d'un raccourci, utilisé au démarrage ou situé dans un logiciel installé / une application portable ; blocage des `ReparsePoint` et des dossiers système.",
+            "Export SMART élevé sans TOCTOU (`FileMode.CreateNew` strictement dans `%TEMP%`), liste blanche regex sur les IDs `winget`, écritures atomiques `.tmp` et 66 tests unitaires xUnit."
           ],
           en: [
             "Anti DLL Sideloading (`CWE-427`): `[DefaultDllImportSearchPaths(DllImportSearchPath.System32)]` enforced on all P/Invoke declarations (`nvml.dll`, `dwmapi.dll`, `shell32.dll`, `kernel32.dll`), plus absolute paths for every launched process (`powershell`, `ipconfig`, `explorer`, `winget`).",
-            "Example review catch: fixed x64/x86 P/Invoke struct layout on `SHQUERYRBINFO` (24 bytes on x64 vs 20 on x86) and added thread-safe locking around `nvml.dll`.",
-            "NTFS traversal guards: `ReparsePoint` (junction/symlink) blocking including root folders, dual `CreationTime` + `LastWriteTime` age checks, and hard blocks on drive roots, `Windows`, `Program Files` and `AppData`.",
-            "Zero-TOCTOU elevated SMART export (`FileMode.CreateNew` restricted to `%TEMP%`), strict regex whitelist on `winget` IDs, atomic `.tmp` writes and 56 xUnit tests."
+            "Review catches: x64/x86 P/Invoke struct layout on `SHQUERYRBINFO` (24 vs 20 bytes), thread-safe locking around `nvml.dll`, and an invisible control character in a PowerShell path that silently disabled the Windows Update cleanup.",
+            "Duplicate deletion safety guard: skips any file modified since the scan, left as the last copy, targeted by a shortcut, used at startup or located inside installed software / a portable app; `ReparsePoint` and system folders are blocked.",
+            "Zero-TOCTOU elevated SMART export (`FileMode.CreateNew` restricted to `%TEMP%`), strict regex whitelist on `winget` IDs, atomic `.tmp` writes and 66 xUnit tests."
           ]
         }
       }
