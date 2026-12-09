@@ -218,8 +218,8 @@
     document.getElementById("emblem-code").textContent = `<${p.initials}/>`;
     document.getElementById("orbit-core-initials").textContent = p.initials;
     document.title = currentLang === "fr"
-      ? `${p.name} — Développeur Logiciel & Web Full-Stack`
-      : `${p.name} — Desktop & Full-Stack Web Developer`;
+      ? `${p.name} — Développeur junior .NET, web & automatisation`
+      : `${p.name} — Junior .NET, Web & Automation Developer`;
 
     // Construction DOM sûre sans innerHTML brut
     const helloEl = document.getElementById("hero-hello");

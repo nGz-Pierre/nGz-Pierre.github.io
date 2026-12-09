@@ -3,13 +3,16 @@
 Site portfolio personnel hébergé sur **GitHub Pages** : [https://ngz-pierre.github.io](https://ngz-pierre.github.io)
 
 ## Contenu
-- **Présentation & parcours** : reconversion vers le développement logiciel (Desktop, Web Full-Stack & Automatisation), développement assisté par IA encadré par audits sécurité et **701 tests automatisés**, entrée en formation prévue en janvier 2027.
-- **Projet #1 — Opti&Clean (`v3.0.1`, livré)** : surveillance temps réel et utilitaire d'entretien prudent Windows 11 en C# / .NET 10 avec interface WPF Fluent (thèmes clair, sombre, Matrix ; Win32, WMI, NVML, durcissement sécurité, 66 tests xUnit).
-- **Projet #2 — SauvegardesApp (`v1.0.1`, livré)** : application desktop Windows 11 de sauvegarde chiffrée et automatisée 3-2-1 en C# / .NET 10 LTS + WPF-UI pilotant `restic` 0.20.0 (DPAPI, mode veille USB `--watch`, garde-fou anti-rançongiciel, audit Claude Security et 373 tests xUnit).
-- **Projet #3 — Patristats (`Bêta V1.5`, bêta privée)** : SaaS web full-stack de suivi et d'analyse patrimoniale (Next.js 15, TypeScript strict, Prisma, Supabase PostgreSQL + 2FA/RLS, workflow n8n pour 17 actifs non cotés, sauvegardes AES-256-GCM, 6 audits et 262 tests : 251 Vitest + 11 parcours Playwright E2E).
-- **Workflow en validation — Agent Mails IA** : consolidation multi-boîtes (Gmail & Hotmail) connectée aux connecteurs Claude (Gmail, Agenda, Drive) avec tri par libellés, brouillons validés humainement (*human-in-the-loop*) et garde-fous anti *prompt injection*.
+- **Présentation & parcours** : 20 ans dans l'automobile (technique, métiers de l'artisanat, dont ~5 ans responsable d'atelier carrosserie), développeur junior en reconversion (logiciels Windows, web et automatisation), formation intensive de 3 mois à partir de janvier 2027, **736 tests automatisés**. Recherche un poste junior dès avril 2027, Nantes (40 km), télétravail 1 jour/semaine.
+- **Projet #1 — Opti&Clean (`v3.0.1`, livré)** : utilitaire Windows 11 de surveillance et d'entretien prudent en C# / .NET 10 (WPF, 3 thèmes, 67 tests xUnit).
+- **Projet #2 — SauvegardesApp (`v1.0.1`, livré)** : sauvegarde chiffrée et automatisée 3-2-1 pour Windows 11 en C# / .NET 10 avec `restic` (veille USB, protection anti-rançongiciel, 375 tests xUnit).
+- **Projet #3 — Patristats (`Bêta V1.5`, bêta privée)** : application web de suivi de patrimoine (Next.js, TypeScript, Prisma, Supabase PostgreSQL, workflow n8n pour 17 actifs non cotés, 294 tests : 283 Vitest + 11 parcours Playwright).
+- **Suite d'agents IA** : agent e-mails actif (tri, résumés, brouillons) toujours sous validation humaine, orchestrateur en préparation.
+
+Les audits de sécurité cités sur le site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.
 
 ## Stack technique du site
 - HTML5 / CSS3 / JavaScript Vanilla (zéro dépendance, architecture pilotée par `data/portfolio-data.js`)
+- Polices hébergées sur le site (`fonts/`, licences OFL), aucun appel à Google Fonts
 - Bilingue **FR / EN** & thème **Sombre / Clair** calibré **WCAG AA**
 - Accessible clavier (`Tab` focus trap, `tablist` ARIA, `prefers-reduced-motion`)
