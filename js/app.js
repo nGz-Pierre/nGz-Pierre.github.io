@@ -282,6 +282,7 @@
               <span class="badge badge-muted">${escapeHtml(proj.year || "")}</span>
             </div>
             <h3 class="upcoming-strip-title">${escapeHtml(projName)}</h3>
+            ${proj.why ? `<div class="project-why"><strong>${escapeHtml(ui("card.why"))}</strong><p>${escapeHtml(t(proj.why))}</p></div>` : ""}
             <p class="upcoming-strip-desc">${escapeHtml(t(proj.summary))}</p>
           </div>
           <div class="stack-tags" style="margin-bottom:0">
@@ -322,6 +323,11 @@
           </div>
           <h3 class="feature-title">${escapeHtml(projName)}</h3>
 
+          ${
+            proj.why
+              ? `<div class="project-why"><strong>${escapeHtml(ui("card.why"))}</strong><p>${escapeHtml(t(proj.why))}</p></div>`
+              : ""
+          }
           <div class="feature-glass-box">
             <p>${escapeHtml(t(proj.summary))}</p>
             ${

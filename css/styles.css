@@ -1527,3 +1527,21 @@ button:focus-visible,
     text-align: left;
   }
 }
+
+/* « Pourquoi ce projet ? » : la motivation personnelle, avant la description technique */
+.project-why {
+  margin: 0 0 1rem;
+  padding: 0.85rem 1rem;
+  border-left: 3px solid var(--accent, #6366f1);
+  border-radius: 0.5rem;
+  background: color-mix(in srgb, var(--accent, #6366f1) 8%, transparent);
+}
+.project-why strong {
+  display: block;
+  margin-bottom: 0.25rem;
+  font-size: 0.85rem;
+}
+.project-why p {
+  margin: 0;
+  line-height: 1.55;
+}

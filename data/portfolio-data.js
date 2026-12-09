@@ -42,8 +42,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif à la sauvegarde chiffrée 3-2-1 et au SaaS financier — en combinant développement assisté par IA, architecture modulaire, audits sécurité et 704 tests automatisés.",
-      en: "I build practical end-to-end applications — from native Windows tools and encrypted 3-2-1 backup software to financial SaaS — combining AI-assisted engineering, modular architecture, security audits and 704 automated tests."
+      fr: "Je conçois des applications utiles de bout en bout — de l'utilitaire Windows natif à la sauvegarde chiffrée 3-2-1 et au SaaS financier — en combinant développement assisté par IA, architecture modulaire, audits sécurité et 736 tests automatisés.",
+      en: "I build practical end-to-end applications — from native Windows tools and encrypted 3-2-1 backup software to financial SaaS — combining AI-assisted engineering, modular architecture, security audits and 736 automated tests."
     }
   },
 
@@ -55,12 +55,20 @@ window.PORTFOLIO_DATA = {
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "Reconversion Tech · Formation janvier 2027", en: "Career Changer · Training starting Jan 2027" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Audits sécurité & 704 tests", en: "Guided AI · Security audits & 704 tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Audits sécurité & 736 tests", en: "Guided AI · Security audits & 736 tests" } },
       // Tu peux préciser ta ville / région et le type de contrat recherché ici :
       { label: { fr: "Cap 2027", en: "2027 Focus" }, value: { fr: "Automatisation & Agrégation de données · France", en: "Automation & Data Aggregation · France" } }
     ],
     // Tu pourras ajouter 1 à 2 expériences antérieures (compétences transférables) dès que ton CV sera finalisé :
     timeline: [
+      {
+        period: { fr: "2027 — Prochaine étape", en: "2027 — Next step" },
+        title: { fr: "Orchestrateur Hermes sur VPS", en: "Hermes orchestrator on a VPS" },
+        desc: {
+          fr: "Un agent principal auto-hébergé et des sous-agents spécialisés, reliés à n8n et Notion, toujours sous validation humaine.",
+          en: "A self-hosted main agent with specialized sub-agents, connected to n8n and Notion, always under human approval."
+        }
+      },
       {
         period: { fr: "Janvier 2027", en: "January 2027" },
         title: { fr: "Entrée en formation + Cap Automatisation & Agrégation", en: "Formal Tech Training + Automation & Data Aggregation" },
@@ -89,8 +97,8 @@ window.PORTFOLIO_DATA = {
         period: { fr: "2026 — Bêta privée", en: "2026 — Private Beta" },
         title: { fr: "Patristats V1.5 — SaaS de suivi & analyse patrimoniale", en: "Patristats V1.5 — Personal Wealth & Investment SaaS" },
         desc: {
-          fr: "SaaS full-stack en bêta privée en ligne (Next.js 15, TypeScript strict, Prisma, Supabase PostgreSQL, Auth 2FA & RLS) : 9 enveloppes françaises, bourse, assurance-vie détaillée, SCPI, workflow n8n pour 17 actifs non cotés, sauvegardes AES-256-GCM, 6 audits et 262 tests (251 Vitest + 11 Playwright E2E).",
-          en: "Full-stack SaaS live in private beta (Next.js 15, strict TypeScript, Prisma, Supabase PostgreSQL, 2FA Auth & RLS): 9 French tax wrappers, stock market, detailed life insurance, SCPI funds, n8n workflow for 17 unlisted assets, AES-256-GCM encrypted backups, 6 audits and 262 tests (251 Vitest + 11 Playwright E2E)."
+          fr: "SaaS full-stack en bêta privée en ligne (Next.js 15, TypeScript strict, Prisma, Supabase PostgreSQL, Auth 2FA & RLS) : 9 enveloppes françaises, bourse, assurance-vie détaillée, SCPI, workflow n8n pour 17 actifs non cotés, sauvegardes AES-256-GCM, 6 audits et 294 tests (283 Vitest + 11 Playwright E2E).",
+          en: "Full-stack SaaS live in private beta (Next.js 15, strict TypeScript, Prisma, Supabase PostgreSQL, 2FA Auth & RLS): 9 French tax wrappers, stock market, detailed life insurance, SCPI funds, n8n workflow for 17 unlisted assets, AES-256-GCM encrypted backups, 6 audits and 294 tests (283 Vitest + 11 Playwright E2E)."
         }
       },
       {
@@ -134,6 +142,7 @@ window.PORTFOLIO_DATA = {
       "contact.desc": "Recruteur, responsable technique ou équipe produit ? Contactez-moi directement par email ou via LinkedIn et GitHub.",
       "footer.backTop": "Haut de page ↑",
       "btn.caseStudy": "Étude de cas complète →",
+      "card.why": "Pourquoi ce projet ?",
       "btn.gallery": "Captures",
       "btn.source": "Code source",
       "btn.demo": "Démo en ligne ↗",
@@ -194,6 +203,7 @@ window.PORTFOLIO_DATA = {
       "contact.desc": "Recruiter, engineering manager or product team? Reach out directly by email, LinkedIn or GitHub.",
       "footer.backTop": "Back to top ↑",
       "btn.caseStudy": "Read full case study →",
+      "card.why": "Why I built it",
       "btn.gallery": "Screenshots",
       "btn.source": "Source code",
       "btn.demo": "Live demo ↗",
@@ -249,10 +259,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "704 Tests Automatisés & Audits", en: "704 Automated Tests & Audits" },
+      title: { fr: "736 Tests Automatisés & Audits", en: "736 Automated Tests & Audits" },
       desc: {
-        fr: "442 tests xUnit (67 sur Opti&Clean + 375 unitaires et d'intégration restic sur SauvegardesApp), 251 tests Vitest et 11 parcours Playwright E2E rejoués en CI — couplés à un audit Claude Security (38 chercheurs), 6 audits multi-spécialistes Patristats et des tests RLS PostgreSQL.",
-        en: "442 xUnit tests (67 on Opti&Clean + 375 unit & live restic integration tests on SauvegardesApp), 251 Vitest tests and 11 Playwright E2E journeys in CI — paired with a Claude Security scan (38 researchers), 6 Patristats multi-specialist audits and PostgreSQL RLS tests."
+        fr: "442 tests xUnit (67 sur Opti&Clean + 375 unitaires et d'intégration restic sur SauvegardesApp), 283 tests Vitest et 11 parcours Playwright E2E rejoués en CI — couplés à un audit Claude Security (38 chercheurs), 6 audits multi-spécialistes Patristats et des tests RLS PostgreSQL.",
+        en: "442 xUnit tests (67 on Opti&Clean + 375 unit & live restic integration tests on SauvegardesApp), 283 Vitest tests and 11 Playwright E2E journeys in CI — paired with a Claude Security scan (38 researchers), 6 Patristats multi-specialist audits and PostgreSQL RLS tests."
       }
     },
     {
@@ -305,7 +315,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Automatisation, Qualité & Sécurité", en: "Automation, Quality & Security" },
       items: [
-        "xUnit, Vitest & Playwright (704 tests)",
+        "xUnit, Vitest & Playwright (736 tests)",
         { fr: "Workflows n8n & Agents IA (Human-in-the-Loop)", en: "n8n Workflows & AI Agents (Human-in-the-Loop)" },
         { fr: "Sécurité (DPAPI, CWE-427/59/367, OWASP, CSP, RGPD)", en: "Security (DPAPI, CWE-427/59/367, OWASP, CSP, GDPR)" },
         { fr: "Audits multi-spécialistes & Claude Security", en: "Multi-specialist Audits & Claude Security" },
@@ -318,6 +328,10 @@ window.PORTFOLIO_DATA = {
   projects: [
     {
       id: "opticlean",
+      why: {
+        fr: "Mon PC portable sous Windows 11 ramait en permanence, faute d’être nettoyé et trié régulièrement. Plutôt qu’un nettoyeur commercial chargé de publicités, j’ai conçu mon propre outil : un tableau de bord pour voir ce qui consomme, et un entretien prudent qui ne supprime jamais rien d’important.",
+        en: "My Windows 11 laptop was constantly slow because it was never cleaned or sorted. Instead of an ad-laden commercial cleaner, I built my own tool: a dashboard to see what uses resources, and careful maintenance that never deletes anything important."
+      },
       status: "shipped",
       featured: true,
       version: "v3.0.1",
@@ -448,6 +462,10 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: "sauvegardes",
+      why: {
+        fr: "Depuis ma reconversion dans le numérique, mes dossiers importants ne sont plus seulement des papiers que je pourrais re-scanner (pièce d’identité, RIB) : ce sont des projets et des créations qui me prendraient des semaines à refaire. Il me fallait une sauvegarde automatique, chiffrée et à l’abri d’un rançongiciel, sur disque externe et dans le cloud.",
+        en: "Since moving into tech, my important files are no longer just paperwork I could rescan (ID card, bank details): they are projects and creative work that would take weeks to rebuild. I needed automatic, encrypted, ransomware-safe backups to an external drive and the cloud."
+      },
       status: "shipped",
       featured: true,
       version: "v1.0.1",
@@ -564,6 +582,10 @@ window.PORTFOLIO_DATA = {
     },
     {
       id: "patristats",
+      why: {
+        fr: "Je voulais suivre tout mon patrimoine au même endroit, y compris ce que les applis oublient souvent : SCPI, assurance-vie détaillée. Sans relier mes comptes bancaires à un service tiers, par choix de sécurité : tout se saisit ou s’importe soi-même. Et en français, car en dehors de Finary, l’offre est très limitée en France.",
+        en: "I wanted to track my whole wealth in one place, including what apps often miss: SCPI real-estate funds and detailed life insurance. Without linking my bank accounts to a third-party service, for security reasons: everything is entered or imported by hand. And in French, since apart from Finary there are very few options in France."
+      },
       status: "upcoming",
       version: { fr: "Bêta V1.5", en: "Beta V1.5" },
       year: "2026",
@@ -587,18 +609,20 @@ window.PORTFOLIO_DATA = {
           "SCPI & non coté : valorisation au prix de retrait, loyers perçus/estimés, valeur liquidative via ISIN et workflow n8n hebdomadaire mettant à jour 17 actifs non cotés via RPC PostgreSQL",
           "Partage du patrimoine en lecture seule (invitation nominative, jeton haché, vue réduite) et 3 designs dont « Aurore » (verre & halo animé)",
           "Performance, diagnostic, simulateurs fiscalité & retraite FR, profil de risque indicatif, répartition Core / Satellite et DCA ciblé par compte ou famille d'actifs",
-          "Sécurité & exploitation : 2FA fail-closed, cookies httpOnly, RLS PostgreSQL testée, API REST fermée, sauvegardes BDD chiffrées AES-256-GCM, Sentry + UptimeRobot, 262 tests (dont 11 parcours Playwright) et 6 audits multi-spécialistes"
+          "Sécurité & exploitation : 2FA fail-closed, cookies httpOnly, RLS PostgreSQL testée, API REST fermée, sauvegardes BDD chiffrées AES-256-GCM, Sentry + UptimeRobot, 294 tests (dont 11 parcours Playwright) et 6 audits multi-spécialistes",
+          "Mode Débutant pour qui n’a jamais investi : parcours en 5 étapes, chiffres expliqués en phrases, 8 fiches pédagogiques et simulateur d’épargne avec inflation, sans jamais donner de conseil financier ; ergonomie mobile repensée au doigt (bouton ＋, formulaires plein écran, pages repliables)"
         ],
         en: [
           "Detailed life insurance: euro fund vs unit-linked split, holdings with gains and fees, one-step switches and partial surrenders",
           "SCPI & unlisted assets: withdrawal-price valuation, received/estimated rental income, ISIN-based NAV and a weekly n8n workflow updating 17 unlisted assets via PostgreSQL RPC",
           "Read-only portfolio sharing (named invite, hashed token, reduced view) and 3 UI designs including “Aurora” (glass & animated glow)",
           "Performance, diagnostics, French tax & retirement simulators, indicative risk profile, Core / Satellite split and DCA targeted by account or asset family",
-          "Security & ops: fail-closed 2FA, httpOnly cookies, tested PostgreSQL RLS, closed REST API, AES-256-GCM encrypted DB backups, Sentry + UptimeRobot, 262 tests (incl. 11 Playwright E2E) and 6 multi-specialist audits"
+          "Security & ops: fail-closed 2FA, httpOnly cookies, tested PostgreSQL RLS, closed REST API, AES-256-GCM encrypted DB backups, Sentry + UptimeRobot, 294 tests (incl. 11 Playwright E2E) and 6 multi-specialist audits",
+          "Beginner mode for first-time investors: 5-step guided journey, figures explained in plain sentences, 8 learning sheets and a savings simulator with inflation, never giving financial advice; mobile UX redesigned for touch (＋ button, full-screen forms, collapsible pages)"
         ]
       },
       kpis: [
-        { value: "262", label: { fr: "Vitest + E2E", en: "Vitest + E2E" } },
+        { value: "294", label: { fr: "Vitest + E2E", en: "Vitest + E2E" } },
         { value: "9", label: { fr: "Enveloppes FR", en: "Tax wrappers" } },
         { value: "17", label: { fr: "Non cotés n8n", en: "n8n unlisted" } },
         { value: "10", label: { fr: "Tables + RLS", en: "Tables + RLS" } }
@@ -704,21 +728,25 @@ window.PORTFOLIO_DATA = {
             "Sécurité HTTP & Auth : CSP avec nonce cryptographique par requête, HSTS, cookies session `httpOnly` / `secure` / `sameSite: 'lax'`, 2FA TOTP fail-closed (`AAL2`), API REST Supabase fermée, verrouillage + rate-limit Upstash Redis sur connexion et actions sensibles, et sonde `/api/health/ready` contrôlant BDD + Redis.",
             "Exemples de corrections issues des revues : normalisation `GBp`/`GBX ÷ 100`, refus explicite CSV hors EUR et détection des `STOCK SPLIT`, calculateur DCA en `O(N)`, verrous SQL `pg_advisory_xact_lock`, défense CSV Formula Injection (`escapeCsvCell`) et purge stricte du mode discret et du `localStorage` à la déconnexion.",
             "Exploitation & RGPD : sauvegardes hebdomadaires automatisées chiffrées `AES-256-GCM` avec test de restauration et contrôle des privilèges en CI, observabilité Sentry UE, et centre `/profil` RGPD (portabilité Art. 20, réinitialisation, droit à l'effacement Art. 17 transactionnel).",
-            "251 tests Vitest verts, 11 parcours E2E Playwright (inscription, 2FA, opérations, import CSV, restauration) et suite d'isolation RLS PostgreSQL en CI — 6 audits multi-spécialistes traités (sécurité, calculs, UX/UI, accessibilité RGAA, pré-public)."
+            "283 tests Vitest verts, 11 parcours E2E Playwright (inscription, 2FA, opérations, import CSV, restauration) et suite d'isolation RLS PostgreSQL en CI — 6 audits multi-spécialistes traités (sécurité, calculs, UX/UI, accessibilité RGAA, pré-public)."
           ],
           en: [
             "HTTP & Auth security: per-request cryptographic CSP nonce, HSTS, `httpOnly` / `secure` / `sameSite: 'lax'` session cookies, fail-closed TOTP 2FA (`AAL2`), closed Supabase REST API, Upstash Redis lockout & rate-limiting on login and sensitive actions, and `/api/health/ready` probing both DB and Redis.",
             "Key review fixes: London `GBp`/`GBX ÷ 100` pence normalization, explicit rejection of non-EUR CSV rows and `STOCK SPLIT` detection, `O(N)` DCA guard, `pg_advisory_xact_lock` locks, CSV Formula Injection neutralization (`escapeCsvCell`) and strict discreet-mode / `localStorage` cleanup on sign-out.",
             "Operations & GDPR: automated weekly `AES-256-GCM` encrypted DB backups with restore + privilege checks in CI, EU Sentry observability and built-in `/profil` GDPR center (Art. 20 portability, reset, transactional Art. 17 erasure).",
-            "251 passing Vitest tests, 11 Playwright E2E journeys (sign-up, 2FA, transactions, CSV import, restore) and PostgreSQL RLS isolation suite in CI — 6 multi-specialist audits addressed (security, finance, UX/UI, accessibility, pre-public)."
+            "283 passing Vitest tests, 11 Playwright E2E journeys (sign-up, 2FA, transactions, CSV import, restore) and PostgreSQL RLS isolation suite in CI — 6 multi-specialist audits addressed (security, finance, UX/UI, accessibility, pre-public)."
           ]
         }
       }
     },
     {
       id: "agent-mails",
+      why: {
+        fr: "Entre plusieurs boîtes mail, un agenda et des projets en parallèle, je perdais du temps sur des tâches répétitives. Je construis pas à pas des agents IA qui reprennent ce travail, en gardant toujours la décision finale : aucun envoi, transfert ou suppression sans mon accord.",
+        en: "Between several inboxes, a calendar and parallel projects, I was losing time on repetitive tasks. I am building AI agents step by step to take that work over, while always keeping the final say: nothing is sent, forwarded or deleted without my approval."
+      },
       status: "upcoming",
-      version: { fr: "Suite Agents IA · En validation", en: "AI Agents Suite · In Validation" },
+      version: { fr: "Agent Mails actif · Orchestrateur en préparation", en: "Email Agent live · Orchestrator in progress" },
       year: "2026",
       repoUrl: "",
       demoUrl: "",
@@ -727,14 +755,17 @@ window.PORTFOLIO_DATA = {
         en: "AI Agents Suite (Human-in-the-Loop)"
       },
       summary: {
-        fr: "Écosystème d'agents IA encadrés par une validation humaine obligatoire (zéro action externe autonome) et des garde-fous anti prompt-injection : Agent Mails IA actif (consolidation Gmail & Hotmail via Claude, tri par libellés, résumés, brouillons et créneaux Agenda) complété par deux nouveaux agents en préparation : Prospection IA (ciblage prospects, e-mail/LinkedIn, suivi CRM/Notion) et Pub, Réseaux & SEO IA (déclinaison multi-formats Instagram, Meta, LinkedIn, SEO Google & fiche d'établissement).",
-        en: "Ecosystem of AI agents governed by mandatory human approval (zero autonomous external actions) and prompt-injection safeguards: active AI Email Agent (consolidated Gmail & Hotmail via Claude with labeling, summaries, reply drafts and Calendar slots) expanded with two upcoming agents: AI Prospecting (targeting, email/LinkedIn outreach, CRM/Notion tracking) and Social, Ads & SEO AI (multi-format publishing for Instagram, Meta, LinkedIn, Google SEO & Business Profile)."
+        fr: "Aujourd'hui : un Agent Mails actif qui regroupe mes boîtes Gmail et Hotmail, trie par libellés, résume, prépare des brouillons de réponse et propose des créneaux dans l'agenda, toujours sous validation humaine et avec des garde-fous contre les instructions cachées dans les e-mails (prompt-injection). Prochaine étape : un agent principal Hermes, auto-hébergé sur un VPS, qui coordonne des sous-agents spécialisés (e-mails, prospection, réseaux sociaux et SEO), développe de nouvelles compétences au fil de l'usage et travaille avec mes outils : n8n pour les automatisations, Notion pour la mémoire et le suivi des tâches.",
+        en: "Today: a live Email Agent that consolidates my Gmail and Hotmail inboxes, sorts by labels, summarizes, drafts replies and suggests calendar slots, always under human approval and with safeguards against instructions hidden in emails (prompt injection). Next step: a main Hermes agent, self-hosted on a VPS, coordinating specialized sub-agents (email, prospecting, social media and SEO), learning new skills through use and working with my tools: n8n for automations, Notion for memory and task tracking."
       },
       stack: [
         "Claude",
+        "Hermes Agent",
+        { fr: "VPS auto-hébergé", en: "Self-hosted VPS" },
+        "n8n",
+        "Notion",
         "Gmail / Agenda / Drive",
-        "Human-in-the-Loop",
-        { fr: "Prospection & SEO / Réseaux", en: "Prospecting & Social / SEO" },
+        { fr: "Validation humaine", en: "Human-in-the-Loop" },
         { fr: "Anti Prompt-Injection", en: "Prompt-Injection Guard" }
       ]
     }
