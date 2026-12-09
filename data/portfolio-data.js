@@ -13,9 +13,8 @@ window.PORTFOLIO_DATA = {
       en: "Hello, I am"
     },
     availability: {
-      // Pense à préciser ta ville/mobilité et le contrat visé (alternance / stage / poste junior) :
-      fr: "Reconversion Tech · Entrée en formation janvier 2027 — Desktop, Web Full-Stack & Automatisation",
-      en: "Career Changer in Tech · Training starting January 2027 — Desktop, Full-Stack Web & Automation"
+      fr: "Alternance ou poste junior dès avril 2027 · Nantes (40 km max) · Télétravail privilégié",
+      en: "Seeking a work-study or junior role from April 2027 · Nantes area (up to 40 km) · Remote-friendly"
     },
     heroTitle: {
       fr: {
@@ -56,8 +55,7 @@ window.PORTFOLIO_DATA = {
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "Reconversion Tech · Formation janvier 2027", en: "Career Changer · Training starting Jan 2027" } },
       { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · Audits sécurité & 736 tests", en: "Guided AI · Security audits & 736 tests" } },
-      // Tu peux préciser ta ville / région et le type de contrat recherché ici :
-      { label: { fr: "Cap 2027", en: "2027 Focus" }, value: { fr: "Automatisation & Agrégation de données · France", en: "Automation & Data Aggregation · France" } }
+      { label: { fr: "Recherche", en: "Looking for" }, value: { fr: "Alternance ou junior dès avril 2027 · Nantes 40 km · Télétravail privilégié", en: "Work-study or junior role from April 2027 · Nantes area · Remote-friendly" } }
     ],
     // Tu pourras ajouter 1 à 2 expériences antérieures (compétences transférables) dès que ton CV sera finalisé :
     timeline: [
@@ -71,42 +69,42 @@ window.PORTFOLIO_DATA = {
       },
       {
         period: { fr: "Janvier 2027", en: "January 2027" },
-        title: { fr: "Entrée en formation + Cap Automatisation & Agrégation", en: "Formal Tech Training + Automation & Data Aggregation" },
+        title: { fr: "Entrée en formation", en: "Formal tech training" },
         desc: {
-          fr: "Consolidation des fondamentaux en ingénierie logicielle et montée en compétence sur l'automatisation de flux et l'agrégation de données (connecteurs, synchronisation, tâches planifiées).",
-          en: "Strengthening core software engineering fundamentals while building skills in workflow automation and data aggregation (connectors, synchronization, scheduled jobs)."
+          fr: "Consolider les fondamentaux, puis cap sur l'automatisation et l'agrégation de données. Disponible dès avril 2027.",
+          en: "Strengthening the fundamentals, then focusing on automation and data aggregation. Available from April 2027."
         }
       },
       {
-        period: { fr: "Déc. 2026 — En validation", en: "Dec 2026 — In Validation" },
-        title: { fr: "Suite Agents IA — E-mails (actif), Prospection & Pub/Réseaux/SEO", en: "AI Agents Suite — Email (active), Prospecting & Social/SEO" },
+        period: { fr: "Déc. 2026 — Actif", en: "Dec 2026 — Live" },
+        title: { fr: "Agent IA e-mails", en: "AI email agent" },
         desc: {
-          fr: "Consolidation multi-boîtes (Gmail & Hotmail) connectée à Claude (Gmail, Agenda, Drive) avec tri par libellés, résumés, brouillons encadrés et garde-fous anti prompt-injection — étendue à deux nouveaux agents en préparation (Prospection IA et Pub, Réseaux & SEO IA), toujours sous validation humaine obligatoire.",
-          en: "Multi-inbox consolidation (Gmail & Hotmail) connected to Claude (Gmail, Calendar, Drive) with label triage, daily summaries, human-approved drafts and prompt-injection safeguards — expanded with two upcoming agents (AI Prospecting and Social/Ads/SEO), all strictly human-in-the-loop."
+          fr: "Trie, résume et prépare mes réponses e-mail, toujours sous ma validation. Deux autres agents en préparation.",
+          en: "Sorts, summarizes and drafts my email replies, always under my approval. Two more agents in progress."
         }
       },
       {
         period: { fr: "Déc. 2026 — Livré", en: "Dec 2026 — Shipped" },
-        title: { fr: "SauvegardesApp v1.0.1 — Sauvegarde chiffrée 3-2-1 Windows 11 (.NET 10)", en: "SauvegardesApp v1.0.1 — Encrypted 3-2-1 Backup for Windows 11 (.NET 10)" },
+        title: { fr: "SauvegardesApp — sauvegarde chiffrée pour Windows 11", en: "SauvegardesApp — encrypted backup for Windows 11" },
         desc: {
-          fr: "Application desktop WPF / WPF-UI pilotant restic 0.20.0 vers disque externe USB (détection physique au branchement) et Google Drive : secrets DPAPI, garde-fou anti-rançongiciel, restauration guidée, module Journaux intégré, audit Claude Security (38 chercheurs) et 375 tests xUnit.",
-          en: "WPF / WPF-UI desktop application orchestrating restic 0.20.0 to an external USB drive (physical plug detection) and Google Drive: Windows DPAPI secrets, anti-ransomware hold, guided restore, built-in Logs viewer, Claude Security audit (38 researchers) and 375 xUnit tests."
+          fr: "Sauvegarde automatique vers disque externe et Google Drive, protégée contre les rançongiciels. 375 tests.",
+          en: "Automatic backups to an external drive and Google Drive, protected against ransomware. 375 tests."
         }
       },
       {
         period: { fr: "2026 — Bêta privée", en: "2026 — Private Beta" },
-        title: { fr: "Patristats V1.5 — SaaS de suivi & analyse patrimoniale", en: "Patristats V1.5 — Personal Wealth & Investment SaaS" },
+        title: { fr: "Patristats — suivi de patrimoine en ligne", en: "Patristats — online wealth tracker" },
         desc: {
-          fr: "SaaS full-stack en bêta privée en ligne (Next.js 15, TypeScript strict, Prisma, Supabase PostgreSQL, Auth 2FA & RLS) : 9 enveloppes françaises, bourse, assurance-vie détaillée, SCPI, workflow n8n pour 17 actifs non cotés, sauvegardes AES-256-GCM, 6 audits et 294 tests (283 Vitest + 11 Playwright E2E).",
-          en: "Full-stack SaaS live in private beta (Next.js 15, strict TypeScript, Prisma, Supabase PostgreSQL, 2FA Auth & RLS): 9 French tax wrappers, stock market, detailed life insurance, SCPI funds, n8n workflow for 17 unlisted assets, AES-256-GCM encrypted backups, 6 audits and 294 tests (283 Vitest + 11 Playwright E2E)."
+          fr: "Application web en bêta privée, avec un mode Débutant pour qui n'a jamais investi. 294 tests.",
+          en: "Web app in private beta, with a Beginner mode for first-time investors. 294 tests."
         }
       },
       {
         period: { fr: "2026 — Livré", en: "2026 — Shipped" },
-        title: { fr: "Opti&Clean v3.0.1 — Utilitaire Windows 11 (.NET 10 / WPF Fluent)", en: "Opti&Clean v3.0.1 — Windows 11 utility (.NET 10 / WPF Fluent)" },
+        title: { fr: "Opti&Clean — utilitaire Windows 11", en: "Opti&Clean — Windows 11 utility" },
         desc: {
-          fr: "Premier logiciel livré de bout en bout, migré de WinForms .NET 8 vers WPF Fluent .NET 10 : télémétrie matérielle native (Win32, WMI, NVML), 3 thèmes, module Journaux intégré, durcissement sécurité (CWE-427, NTFS ReparsePoint, zéro TOCTOU) et 67 tests unitaires xUnit.",
-          en: "First end-to-end shipped desktop app, migrated from WinForms .NET 8 to WPF Fluent .NET 10: native hardware telemetry (Win32, WMI, NVML), 3 themes, built-in Logs viewer, security hardening (CWE-427, NTFS ReparsePoint, zero TOCTOU) and 67 xUnit unit tests."
+          fr: "Premier logiciel livré de bout en bout : surveillance du PC et entretien sans risque. 67 tests.",
+          en: "First app shipped end to end: PC monitoring and risk-free maintenance. 67 tests."
         }
       }
     ]
@@ -143,6 +141,7 @@ window.PORTFOLIO_DATA = {
       "footer.backTop": "Haut de page ↑",
       "btn.caseStudy": "Étude de cas complète →",
       "card.why": "Pourquoi ce projet ?",
+      "card.highlights": "Points forts",
       "btn.gallery": "Captures",
       "btn.source": "Code source",
       "btn.demo": "Démo en ligne ↗",
@@ -204,6 +203,7 @@ window.PORTFOLIO_DATA = {
       "footer.backTop": "Back to top ↑",
       "btn.caseStudy": "Read full case study →",
       "card.why": "Why I built it",
+      "card.highlights": "Key highlights",
       "btn.gallery": "Screenshots",
       "btn.source": "Source code",
       "btn.demo": "Live demo ↗",
@@ -243,8 +243,8 @@ window.PORTFOLIO_DATA = {
       icon: "shield",
       title: { fr: "Sécurité & Isolation by Design", en: "Security & Isolation by Design" },
       desc: {
-        fr: "Côté système : DPAPI Windows, garde-fou anti-rançongiciel, durcissement P/Invoke (CWE-427), blocage symlinks/jonctions NTFS (CWE-59, CWE-367) et zéro TOCTOU. Côté web & IA : Auth 2FA fail-closed, cookies httpOnly, CSP nonce, RLS PostgreSQL, sauvegardes AES-256-GCM et validation humaine anti prompt-injection.",
-        en: "Systems side: Windows DPAPI, anti-ransomware hold, P/Invoke hardening (CWE-427), NTFS symlink/junction guards (CWE-59, CWE-367) and zero TOCTOU. Web & AI side: fail-closed 2FA, httpOnly cookies, CSP nonce, PostgreSQL RLS, AES-256-GCM backups and human-in-the-loop prompt-injection defenses."
+        fr: "Logiciels Windows : mots de passe protégés par Windows, garde-fou anti-rançongiciel, aucune suppression risquée. Web : double authentification, données de chaque utilisateur isolées en base (PostgreSQL), sauvegardes chiffrées. IA : aucune action sans validation humaine.",
+        en: "Windows apps: passwords protected by Windows, anti-ransomware guard, no risky deletion. Web: two-factor authentication, each user's data isolated in the database (PostgreSQL), encrypted backups. AI: no action without human approval."
       }
     },
     {
@@ -252,8 +252,8 @@ window.PORTFOLIO_DATA = {
       icon: "cpu",
       title: { fr: "Architecture Découplée & Pragmatisme", en: "Decoupled & Pragmatic Architecture" },
       desc: {
-        fr: "Séparation stricte logique métier / UI / infrastructure : appels natifs Win32/WMI/NVML (Opti&Clean), moteur Core .NET 10 orchestrant restic plutôt que réinventer le chiffrement, moteur financier pur TypeScript isolé de Prisma et automatisations ciblées (n8n).",
-        en: "Strict separation between domain logic, UI and infrastructure: native Win32/WMI/NVML calls (Opti&Clean), a .NET 10 Core engine orchestrating restic instead of rolling custom crypto, a pure TypeScript financial engine decoupled from Prisma and focused n8n automations."
+        fr: "Chaque projet sépare la logique métier, l'interface et le stockage. Je m'appuie sur des briques éprouvées plutôt que de tout réinventer (le chiffrement des sauvegardes est confié à restic), et j'automatise là où ça fait vraiment gagner du temps (n8n).",
+        en: "Every project keeps business logic, interface and storage apart. I rely on proven building blocks instead of reinventing them (backup encryption is handled by restic), and I automate where it truly saves time (n8n)."
       }
     },
     {
@@ -261,8 +261,8 @@ window.PORTFOLIO_DATA = {
       icon: "check",
       title: { fr: "736 Tests Automatisés & Audits", en: "736 Automated Tests & Audits" },
       desc: {
-        fr: "442 tests xUnit (67 sur Opti&Clean + 375 unitaires et d'intégration restic sur SauvegardesApp), 283 tests Vitest et 11 parcours Playwright E2E rejoués en CI — couplés à un audit Claude Security (38 chercheurs), 6 audits multi-spécialistes Patristats et des tests RLS PostgreSQL.",
-        en: "442 xUnit tests (67 on Opti&Clean + 375 unit & live restic integration tests on SauvegardesApp), 283 Vitest tests and 11 Playwright E2E journeys in CI — paired with a Claude Security scan (38 researchers), 6 Patristats multi-specialist audits and PostgreSQL RLS tests."
+        fr: "736 tests relancés à chaque modification : 442 sur les logiciels Windows (xUnit) et 294 sur Patristats (Vitest et Playwright, dont 11 parcours utilisateur complets). S'y ajoutent un audit de sécurité indépendant et 6 revues critiques de Patristats.",
+        en: "736 tests rerun on every change: 442 on the Windows apps (xUnit) and 294 on Patristats (Vitest and Playwright, including 11 full user journeys). Plus an independent security audit and 6 critical reviews of Patristats."
       }
     },
     {
@@ -344,8 +344,8 @@ window.PORTFOLIO_DATA = {
         en: "Real-time system monitor & safe maintenance suite for Windows 11"
       },
       summary: {
-        fr: "Utilitaire Windows 11 en C# / .NET 10, refondu de WinForms vers une interface WPF Fluent (WPF-UI, effet Mica, thèmes clair / sombre / Matrix) et pensé comme alternative légère aux nettoyeurs commerciaux : exécutable unique de 9 Mo, télémétrie matérielle native et modules d'entretien strictement non destructifs.",
-        en: "Windows 11 utility in C# / .NET 10, rebuilt from WinForms into a WPF Fluent UI (WPF-UI, Mica, light / dark / Matrix themes) as a lightweight alternative to commercial cleaners: 9 MB single-file executable, native hardware telemetry and strictly non-destructive maintenance tools."
+        fr: "Utilitaire Windows 11 en C# / .NET 10 (interface WPF Fluent) : exécutable unique de 9 Mo, surveillance matérielle en temps réel et entretien strictement non destructif.",
+        en: "Windows 11 utility in C# / .NET 10 (WPF Fluent UI): 9 MB single executable, real-time hardware monitoring and strictly non-destructive maintenance."
       },
       highlights: {
         fr: [
@@ -478,8 +478,8 @@ window.PORTFOLIO_DATA = {
         en: "Encrypted, automated 3-2-1 backup application for Windows 11 (WPF / .NET 10 + restic)"
       },
       summary: {
-        fr: "Application desktop Windows 11 conçue en C# / .NET 10 LTS + WPF-UI pour automatiser une stratégie de sauvegarde 3-2-1 chiffrée et dédupliquée (moteur restic 0.20.0 épinglé) vers un disque externe débranché hors sauvegarde et Google Drive, sans aucun échec silencieux.",
-        en: "Windows 11 desktop app built in C# / .NET 10 LTS + WPF-UI to automate an encrypted, deduplicated 3-2-1 backup strategy (pinned restic 0.20.0 engine) to an offline-by-default external USB drive and Google Drive, with zero silent failures."
+        fr: "Application Windows 11 en C# / .NET 10 qui automatise une sauvegarde 3-2-1 chiffrée (moteur restic) vers un disque externe et Google Drive, sans échec silencieux.",
+        en: "Windows 11 app in C# / .NET 10 automating encrypted 3-2-1 backups (restic engine) to an external drive and Google Drive, with no silent failure."
       },
       highlights: {
         fr: [
@@ -600,8 +600,8 @@ window.PORTFOLIO_DATA = {
         en: "Responsive web SaaS for multi-wrapper wealth tracking & analytics (PEA, Life Ins., PER, REITs, Crypto)"
       },
       summary: {
-        fr: "Application web SaaS full-stack en bêta privée en ligne (Vercel + Supabase, testeurs invités) pour centraliser un patrimoine diversifié sans connexion bancaire fragile. Réunit les trois piliers du patrimoine des épargnants français — bourse (ETF, actions, crypto), assurance-vie et SCPI (prix de part, prix de retrait, loyers perçus) — avec moteur financier pur (PRU, XIRR, TTWROR, Drawdown), workflow n8n automatisé pour les actifs non cotés, simulateur fiscal français, partage en lecture seule et interface Débutant / Expert.",
-        en: "Full-stack web SaaS live in private beta (Vercel + Supabase, invited testers) to track diversified wealth without flaky bank sync. Covers the three pillars of French household wealth — stock market (ETFs, shares, crypto), life insurance and SCPI real-estate funds (share and withdrawal prices, rental income) — with a pure financial engine (ACB, XIRR, TTWROR, Drawdown), automated n8n workflow for unlisted assets, French tax & retirement simulators, read-only sharing and a Beginner / Expert UI."
+        fr: "SaaS full-stack (Next.js, TypeScript, Supabase) en bêta privée : bourse, assurance-vie, SCPI et 9 enveloppes françaises réunies, sans connexion bancaire, avec un mode Débutant pédagogique.",
+        en: "Full-stack SaaS (Next.js, TypeScript, Supabase) in private beta: stocks, life insurance, SCPI and 9 French tax wrappers in one place, no bank connection, with an educational Beginner mode."
       },
       highlights: {
         fr: [

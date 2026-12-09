@@ -345,9 +345,16 @@
                   </div>`
                 : ""
             }
-            <ul class="project-highlights">
-              ${(proj.highlights?.[currentLang] || []).map((h) => `<li>${escapeHtml(h)}</li>`).join("")}
-            </ul>
+            ${
+              proj.highlights?.[currentLang]?.length
+                ? `<details class="project-details">
+                    <summary>${escapeHtml(ui("card.highlights"))} (${proj.highlights[currentLang].length})</summary>
+                    <ul class="project-highlights">
+                      ${proj.highlights[currentLang].map((h) => `<li>${escapeHtml(h)}</li>`).join("")}
+                    </ul>
+                  </details>`
+                : ""
+            }
           </div>
 
           <div class="stack-tags">

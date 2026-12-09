@@ -1545,3 +1545,21 @@ button:focus-visible,
   margin: 0;
   line-height: 1.55;
 }
+
+/* Points forts repliés sur la carte (détail complet dans l'étude de cas) */
+.project-details { margin-top: 0.9rem; }
+.project-details > summary {
+  cursor: pointer;
+  min-height: 44px;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-weight: 600;
+  color: var(--accent);
+  list-style: none;
+}
+.project-details > summary::-webkit-details-marker { display: none; }
+.project-details > summary::after { content: "▾"; transition: transform 0.2s; }
+.project-details[open] > summary::after { transform: rotate(180deg); }
+.project-details > summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 4px; }
+.project-details .project-highlights { margin-top: 0.5rem; }
