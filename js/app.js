@@ -911,7 +911,57 @@
     }
   });
 
+  function initScrollReveal() {
+    if (!("IntersectionObserver" in window) || prefersReducedMotion()) return;
+
+    const cleanupReveal = (el) => {
+      el.classList.remove("reveal", "is-visible");
+      el.style.transitionDelay = "";
+    };
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          const el = entry.target;
+          observer.unobserve(el);
+          el.classList.add("is-visible");
+
+          const delayMs = parseFloat(el.style.transitionDelay) || 0;
+          let cleaned = false;
+          const finish = () => {
+            if (cleaned) return;
+            cleaned = true;
+            cleanupReveal(el);
+          };
+
+          // Une fois l'apparition terminée, on rend la case à son CSS d'origine
+          el.addEventListener("transitionend", function nettoyer(e) {
+            if (e.target !== el || e.propertyName !== "transform") return;
+            el.removeEventListener("transitionend", nettoyer);
+            finish();
+          });
+
+          // Filet de sécurité si transitionend ne se déclenche pas (onglet inactif, ancre rapide…)
+          window.setTimeout(finish, 900 + delayMs);
+        });
+      },
+      { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
+    );
+
+    document
+      .querySelectorAll(
+        ".feature-project, .upcoming-strip, .pillar-card, .skill-group, .timeline-item, .contact-card"
+      )
+      .forEach((el, i) => {
+        el.classList.add("reveal");
+        el.style.transitionDelay = `${(i % 4) * 90}ms`;
+        observer.observe(el);
+      });
+  }
+
   applyTheme(currentTheme);
   applyLang(currentLang);
   initScrollSpy();
+  initScrollReveal();
 })();
