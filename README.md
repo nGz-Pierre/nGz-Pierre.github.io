@@ -3,8 +3,8 @@
 Site portfolio personnel hébergé sur **GitHub Pages** : [https://ngz-pierre.github.io](https://ngz-pierre.github.io)
 
 ## Contenu
-- **Présentation & parcours** : 20 ans dans l'automobile (technique, métiers de l'artisanat, dont ~5 ans responsable d'atelier carrosserie), développeur junior en reconversion (logiciels Windows, web et automatisation), formation intensive de 3 mois à partir de janvier 2027, **736 tests automatisés**. Recherche un poste junior dès avril 2027, Nantes (40 km), télétravail 1 jour/semaine.
-- **Projet #1 — Opti&Clean (`v3.0.1`, livré)** : utilitaire Windows 11 de surveillance et d'entretien prudent en C# / .NET 10 (WPF, 3 thèmes, 67 tests xUnit).
+- **Présentation & parcours** : 20 ans dans l'automobile (technique, métiers de l'artisanat, dont ~5 ans responsable d'atelier carrosserie), développeur junior en reconversion (logiciels Windows, web et automatisation), formation intensive de 3 mois à partir de janvier 2027, **761 tests automatisés**. Recherche un poste junior dès avril 2027, Nantes (40 km), télétravail 1 jour/semaine.
+- **Projet #1 — Opti&Clean (`v3.1.0`, livré)** : utilitaire Windows 11 de surveillance et d'entretien prudent en C# / .NET 10 (WPF, 3 thèmes, services allégés en sécurité, 92 tests xUnit).
 - **Projet #2 — SauvegardesApp (`v1.0.1`, livré)** : sauvegarde chiffrée et automatisée 3-2-1 pour Windows 11 en C# / .NET 10 avec `restic` (veille USB, protection anti-rançongiciel, 375 tests xUnit).
 - **Projet #3 — Patristats (`Bêta V1.5`, bêta privée)** : application web de suivi de patrimoine (Next.js, TypeScript, Prisma, Supabase PostgreSQL, workflow n8n pour 17 actifs non cotés, 294 tests : 283 Vitest + 11 parcours Playwright).
 - **Suite d'agents IA** : agent e-mails actif (tri, résumés, brouillons) toujours sous validation humaine, orchestrateur en préparation.

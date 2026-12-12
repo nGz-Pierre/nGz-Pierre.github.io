@@ -40,8 +40,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — un utilitaire Windows, un logiciel de sauvegarde chiffrée et une application web de suivi de patrimoine — avec une architecture claire, une attention constante à la sécurité et 736 tests automatisés.",
-      en: "I build practical end-to-end applications — a Windows utility, an encrypted backup tool and a wealth-tracking web app — with a clear architecture, a constant focus on security and 736 automated tests."
+      fr: "Je conçois des applications utiles de bout en bout — un utilitaire Windows, un logiciel de sauvegarde chiffrée et une application web de suivi de patrimoine — avec une architecture claire, une attention constante à la sécurité et 761 tests automatisés.",
+      en: "I build practical end-to-end applications — a Windows utility, an encrypted backup tool and a wealth-tracking web app — with a clear architecture, a constant focus on security and 761 automated tests."
     }
   },
 
@@ -53,7 +53,7 @@ window.PORTFOLIO_DATA = {
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "20 ans automobile (dont ~5 ans resp. carrosserie) · Formation intensive de 3 mois (janv. 2027)", en: "20 yrs automotive (~5 yrs bodyshop manager) · 3-month intensive training (Jan 2027)" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 736 tests automatisés", en: "Guided AI · 736 automated tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 761 tests automatisés", en: "Guided AI · 761 automated tests" } },
       { label: { fr: "Recherche", en: "Looking for" }, value: { fr: "Poste junior dès avril 2027 · Nantes 40 km · Télétravail 1 jour/semaine", en: "Junior role from April 2027 · Nantes area · Remote 1 day/week" } }
     ],
     timeline: [
@@ -69,8 +69,8 @@ window.PORTFOLIO_DATA = {
         period: { fr: "2026 — Livré", en: "2026 — Shipped" },
         title: { fr: "Opti&Clean — utilitaire Windows 11", en: "Opti&Clean — Windows 11 utility" },
         desc: {
-          fr: "Premier logiciel livré de bout en bout : surveillance du PC et entretien sans risque. 67 tests.",
-          en: "First app shipped end to end: PC monitoring and risk-free maintenance. 67 tests."
+          fr: "Premier logiciel livré de bout en bout : surveillance du PC et entretien sans risque. 92 tests.",
+          en: "First app shipped end to end: PC monitoring and risk-free maintenance. 92 tests."
         }
       },
       {
@@ -265,10 +265,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "736 tests automatisés et transparence", en: "736 Automated Tests & Transparency" },
+      title: { fr: "761 tests automatisés et transparence", en: "761 Automated Tests & Transparency" },
       desc: {
-        fr: "736 tests relancés à chaque modification : 442 sur les logiciels Windows (xUnit) et 294 sur Patristats (Vitest et Playwright, dont 11 parcours utilisateur complets). En toute transparence : les audits de sécurité cités sur ce site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.",
-        en: "736 tests rerun on every change: 442 on the Windows apps (xUnit) and 294 on Patristats (Vitest and Playwright, including 11 full user journeys). To be transparent: the security audits mentioned on this site were carried out with AI (Anthropic's Claude Security skill), with no external human audit yet."
+        fr: "761 tests relancés à chaque modification : 467 sur les logiciels Windows (xUnit) et 294 sur Patristats (Vitest et Playwright, dont 11 parcours utilisateur complets). En toute transparence : les audits de sécurité cités sur ce site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.",
+        en: "761 tests rerun on every change: 467 on the Windows apps (xUnit) and 294 on Patristats (Vitest and Playwright, including 11 full user journeys). To be transparent: the security audits mentioned on this site were carried out with AI (Anthropic's Claude Security skill), with no external human audit yet."
       }
     },
     {
@@ -321,7 +321,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Automatisation, qualité et sécurité", en: "Automation, Quality & Security" },
       items: [
-        { fr: "Tests automatisés : xUnit, Vitest, Playwright (736 tests)", en: "Automated tests: xUnit, Vitest, Playwright (736 tests)" },
+        { fr: "Tests automatisés : xUnit, Vitest, Playwright (761 tests)", en: "Automated tests: xUnit, Vitest, Playwright (761 tests)" },
         { fr: "Automatisations n8n et agents IA sous validation humaine", en: "n8n workflows & human-approved AI agents" },
         { fr: "Bonnes pratiques de sécurité web (OWASP) et RGPD", en: "Web security basics (OWASP) & GDPR" },
         { fr: "Git et intégration continue GitHub", en: "Git & GitHub CI" },
@@ -340,7 +340,7 @@ window.PORTFOLIO_DATA = {
       },
       status: "shipped",
       featured: true,
-      version: "v3.0.1",
+      version: "v3.1.0",
       year: "2026",
       repoUrl: "", // Ajoute le lien vers le dépôt GitHub dès que tu le publies
       demoUrl: "",
@@ -358,6 +358,7 @@ window.PORTFOLIO_DATA = {
           "Interface moderne Windows 11 : 3 thèmes (clair, sombre, Matrix), vue compacte, affichage net sur tous les écrans",
           "Surveillance du matériel sans pilote risqué : processeur, mémoire, carte graphique NVIDIA et santé des disques (SMART)",
           "Mises à jour des logiciels via winget, avec une seule demande d'autorisation administrateur",
+          "Services Windows allégés en toute sécurité : liste fermée, mode « Manuel » uniquement, sauvegarde et point de restauration avant chaque changement",
           "Recherche de doublons avec garde-fou : jamais un fichier utilisé par un raccourci, le démarrage ou un logiciel installé",
           "Journaux intégrés : erreurs, historique de maintenance et recherche dans le texte"
         ],
@@ -365,14 +366,15 @@ window.PORTFOLIO_DATA = {
           "Modern Windows 11 UI: 3 themes (light, dark, Matrix), compact view, crisp on every screen",
           "Hardware monitoring without risky drivers: CPU, memory, NVIDIA graphics card and disk health (SMART)",
           "Software updates through winget, with a single administrator prompt",
+          "Safely lighter Windows services: closed list, Manual mode only, backup and restore point before every change",
           "Duplicate finder with a safety guard: never a file used by a shortcut, startup entry or installed software",
           "Built-in logs: errors, maintenance history and text search"
         ]
       },
       kpis: [
         { value: { fr: "9 Mo", en: "9 MB" }, label: { fr: "Exécutable unique .NET 10", en: "Single-file .NET 10" } },
-        { value: "67/67", label: { fr: "Tests xUnit", en: "xUnit tests" } },
-        { value: "11", label: { fr: "Modules intégrés", en: "Built-in modules" } },
+        { value: "92/92", label: { fr: "Tests xUnit", en: "xUnit tests" } },
+        { value: "12", label: { fr: "Modules intégrés", en: "Built-in modules" } },
         { value: "3", label: { fr: "Thèmes (clair · sombre · Matrix)", en: "Themes (light · dark · Matrix)" } }
       ],
       stack: ["C#", ".NET 10", "WPF", "Win32", "WMI", "NVIDIA", "xUnit"],
@@ -380,50 +382,57 @@ window.PORTFOLIO_DATA = {
         {
           src: "assets/opticlean/01-tableau-de-bord.jpg",
           caption: {
-            fr: "Tableau de bord (thème sombre) — CPU/RAM/GPU temps réel, bascule Disque | Réseau et suivi des nettoyages",
-            en: "Dashboard (dark theme) — real-time CPU/RAM/GPU curves, Disk | Network switcher and cleanup log"
+            fr: "Tableau de bord (thème sombre) — processeur, mémoire et carte graphique en temps réel, bascule Disque | Réseau",
+            en: "Dashboard (dark theme) — real-time CPU, memory and graphics card, Disk | Network switcher"
           }
         },
         {
           src: "assets/opticlean/02-theme-clair.jpg",
           caption: {
-            fr: "Thème clair — même tableau de bord, boutons et contrastes ajustés au niveau WCAG AA",
-            en: "Light theme — same dashboard, buttons and contrast tuned to WCAG AA"
+            fr: "Thème clair — même tableau de bord, boutons et contrastes ajustés pour rester lisibles",
+            en: "Light theme — same dashboard, buttons and contrast tuned to stay readable"
           }
         },
         {
           src: "assets/opticlean/03-theme-matrix.jpg",
           caption: {
-            fr: "Thème Matrix — pluie binaire animée en arrière-plan, alertes rouges conservées pour la lisibilité",
-            en: "Matrix theme — animated binary rain backdrop, red alerts kept distinct for readability"
+            fr: "Thème Matrix — pluie de 0 et de 1 en fond, optimisée pour consommer 3 à 4 fois moins de processeur",
+            en: "Matrix theme — falling 0s and 1s in the background, optimised to use 3 to 4 times less CPU"
           }
         },
         {
-          src: "assets/opticlean/04-bilan-de-sante.jpg",
+          src: "assets/opticlean/04-services-alleges.jpg",
           caption: {
-            fr: "Bilan de santé global (thème clair) — score sur 100 à travers 7 contrôles en lecture seule",
-            en: "Global PC Health Check (light theme) — 0–100 score across 7 read-only checks"
+            fr: "Services Windows allégés (thème clair) — liste fermée de services sûrs, passés en « Manuel » seulement, avec sauvegarde et restauration en un clic",
+            en: "Lighter Windows services (light theme) — closed list of safe services, switched to Manual only, with backup and one-click restore"
           }
         },
         {
-          src: "assets/opticlean/05-outils-windows-smart.jpg",
+          src: "assets/opticlean/05-demarrage-taches.jpg",
           caption: {
-            fr: "Outils Windows (thème sombre) — point de restauration, réparation du système (SFC/DISM) et santé des disques (SMART)",
-            en: "Windows Tools (dark theme) — restore point, system repair (SFC/DISM) and disk health (SMART)"
+            fr: "Programmes au démarrage (thème sombre) — Registre, dossier Démarrage et tâches planifiées, activables et désactivables sans rien supprimer",
+            en: "Startup apps (dark theme) — Registry, Startup folder and scheduled tasks, switched on or off without deleting anything"
           }
         },
         {
-          src: "assets/opticlean/06-tests-materiel.jpg",
+          src: "assets/opticlean/06-bilan-de-sante.jpg",
           caption: {
-            fr: "Diagnostic matériel (thème Matrix) — lanceur centralisé pour OCCT, HWiNFO64, CrystalDiskMark, DDU…",
-            en: "Hardware diagnostics (Matrix theme) — centralized launcher for OCCT, HWiNFO64, CrystalDiskMark, DDU…"
+            fr: "Bilan de santé (thème Matrix) — note sur 100 à partir de 7 contrôles en lecture seule",
+            en: "Health check (Matrix theme) — score out of 100 from 7 read-only checks"
           }
         },
         {
-          src: "assets/opticlean/07-vue-compacte-3-themes.jpg",
+          src: "assets/opticlean/07-outils-windows-smart.jpg",
           caption: {
-            fr: "Vue compacte dans les 3 thèmes — 4 indicateurs clés et état du système, hauteur ajustée au contenu",
-            en: "Compact view in all 3 themes — 4 key metrics and system status, height fitted to content"
+            fr: "Outils Windows (thème clair) — point de restauration, réparation du système (SFC/DISM) et santé des disques (SMART)",
+            en: "Windows Tools (light theme) — restore point, system repair (SFC/DISM) and disk health (SMART)"
+          }
+        },
+        {
+          src: "assets/opticlean/08-vue-compacte-3-themes.jpg",
+          caption: {
+            fr: "Vue compacte dans les 3 thèmes — 4 indicateurs clés et état du système",
+            en: "Compact view in all 3 themes — 4 key metrics and system status"
           }
         }
       ],
@@ -441,13 +450,13 @@ window.PORTFOLIO_DATA = {
             "Code organisé en trois parties : interface, services (nettoyage, doublons, mises à jour) et données. Changer d'onglet n'interrompt jamais une tâche en cours, signalée par un point animé dans le menu.",
             "Lecture directe des informations du matériel (carte graphique NVIDIA, disques, mémoire, réseau) sans scripts lents, en ignorant les cartes réseau virtuelles (VPN, machines virtuelles).",
             "Mises à jour winget en 3 étapes : d'abord en silence, puis une seule demande administrateur si besoin, puis vérification des versions réellement installées.",
-            "Gestion réversible des programmes au démarrage, synchronisée avec le Gestionnaire des tâches de Windows 11."
+            "Gestion réversible des programmes au démarrage (Registre, dossier Démarrage et tâches planifiées hors Windows), synchronisée avec le Gestionnaire des tâches de Windows 11."
           ],
           en: [
             "Code split into three parts: interface, services (cleanup, duplicates, updates) and data. Switching tabs never interrupts a running task, flagged by an animated dot in the menu.",
             "Direct reading of hardware data (NVIDIA graphics card, disks, memory, network) without slow scripts, ignoring virtual network adapters (VPN, virtual machines).",
             "3-step winget updates: silent first, then a single administrator prompt if needed, then a check of the versions actually installed.",
-            "Reversible startup app management, kept in sync with the Windows 11 Task Manager."
+            "Reversible startup app management (Registry, Startup folder and non-Windows scheduled tasks), kept in sync with the Windows 11 Task Manager."
           ]
         },
         security: {
@@ -455,13 +464,15 @@ window.PORTFOLIO_DATA = {
             "Protection contre le détournement de DLL : l'application ne charge que les DLL du dossier système de Windows et lance chaque programme par son chemin complet.",
             "Exemples de bugs trouvés en relecture : une structure mal alignée en 64 bits, un accès simultané à la bibliothèque NVIDIA et un caractère invisible qui désactivait en silence le nettoyage de Windows Update.",
             "Garde-fou avant suppression des doublons : écarte tout fichier modifié depuis l'analyse, devenu la dernière copie, ou utilisé par un raccourci, le démarrage ou un logiciel installé ; dossiers système bloqués.",
-            "Écriture des fichiers sans risque de corruption (fichier temporaire puis remplacement) et 67 tests unitaires."
+            "Services Windows : seuls 22 services connus peuvent être modifiés, plus de 80 services vitaux (mises à jour, sécurité, réseau, Bluetooth, son) sont protégés, jamais de mode « Désactivé », et l'état d'origine est sauvegardé avant tout changement.",
+            "Écriture des fichiers sans risque de corruption (fichier temporaire puis remplacement) et 92 tests unitaires."
           ],
           en: [
             "Protection against DLL hijacking: the app only loads DLLs from the Windows system folder and starts every program by its full path.",
             "Bugs caught in review: a misaligned 64-bit structure, concurrent access to the NVIDIA library and an invisible character that silently disabled the Windows Update cleanup.",
             "Duplicate deletion safety guard: skips any file modified since the scan, left as the last copy, or used by a shortcut, startup entry or installed software; system folders are blocked.",
-            "Corruption-safe file writes (temporary file, then swap) and 67 unit tests."
+            "Windows services: only 22 known services can be changed, 80+ vital services (updates, security, network, Bluetooth, audio) are protected, never Disabled, and the original state is saved before any change.",
+            "Corruption-safe file writes (temporary file, then swap) and 92 unit tests."
           ]
         }
       }
