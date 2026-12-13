@@ -653,71 +653,71 @@ window.PORTFOLIO_DATA = {
         {
           src: "assets/patristats/01-situation-aurore-sombre.jpg",
           caption: {
-            fr: "Tableau de bord Situation (design Aurore, sombre) — patrimoine total, gain, patrimoine net, TRI, loyers SCPI et répartitions",
-            en: "Overview dashboard (Aurora design, dark) — total wealth, gain, net worth, IRR, REIT income and allocations"
+            fr: "Tableau de bord Situation (design Aurore, sombre) — barre unique, recherche Ctrl K, patrimoine total, gain, patrimoine net, TRI, loyers SCPI et répartitions",
+            en: "Overview dashboard (Aurora design, dark) — single-bar header, Ctrl K search, total wealth, gain, net worth, IRR, REIT income and allocations"
           }
         },
         {
           src: "assets/patristats/02-situation-or-mauve.jpg",
           caption: {
-            fr: "Même tableau de bord dans le design Or · Mauve · Noir (barre latérale)",
-            en: "Same dashboard in the Gold · Purple · Black design (sidebar)"
+            fr: "Même tableau de bord dans le design Or · Mauve · Noir (barre latérale avec ajout rapide, bascule Débutant/Expert, avis/bugs et sauvegarde)",
+            en: "Same dashboard in the Gold · Purple · Black design (sidebar with quick add, Beginner/Expert switch, feedback/bugs and backup menu)"
           }
         },
         {
-          src: "assets/patristats/03-situation-emeraude-clair.jpg",
+          src: "assets/patristats/03-debutant-emeraude-clair.jpg",
           caption: {
-            fr: "Même tableau de bord dans le design Ardoise · Émeraude, mode clair",
-            en: "Same dashboard in the Slate · Emerald design, light mode"
+            fr: "Accueil du mode Débutant (design Émeraude, clair) — menu réduit à 5 entrées, 4 chiffres clés avec bulles d’aide, courbe et « Vos chiffres expliqués »",
+            en: "Beginner mode home (Emerald design, light) — 5-item navigation, 4 key metrics with help tooltips, chart and plain-language explanations"
           }
         },
         {
-          src: "assets/patristats/04-assurance-vie-detaillee.jpg",
+          src: "assets/patristats/04-mobile-accueil.jpg",
           caption: {
-            fr: "Fiche d’une assurance-vie — part fonds euros / UC, répartition par classe, supports détenus et frais estimés",
-            en: "Life insurance account page — euro fund vs unit-linked split, asset classes, holdings and estimated fees"
+            fr: "Expérience mobile — accueil immersif Aurore (gros chiffre, actions rapides, pilule), mode Débutant Or · Mauve (3 tuiles compactes) et style sobre Émeraude (barre fixe)",
+            en: "Mobile experience — immersive Aurora home (hero figure, quick actions, floating pill), Gold · Purple Beginner mode (3 compact tiles) and clean Emerald fixed top bar"
           }
         },
         {
-          src: "assets/patristats/05-titres-catalogue-2025.jpg",
+          src: "assets/patristats/05-mobile-parcours.jpg",
           caption: {
-            fr: "Ajout de titres — recherche Yahoo Finance / CoinGecko et catalogue compact 2025 (ETF, crypto, SCPI, fonds euros, non coté)",
-            en: "Add securities — Yahoo Finance / CoinGecko lookup and compact 2025 catalog (ETFs, crypto, REITs, euro funds, private markets)"
+            fr: "Parcours tactile mobile — recherche globale instantanée, opérations groupées par mois (duplication et filtres) et fiche d’assurance-vie",
+            en: "Mobile touch workflows — instant global search, monthly grouped transactions (duplicate and filters) and life insurance detail view"
           }
         },
         {
-          src: "assets/patristats/06-performance.jpg",
+          src: "assets/patristats/06-assurance-vie-detaillee.jpg",
           caption: {
-            fr: "Onglet Performance — périodes, filtre multi-comptes, performance réelle hors versements, versé vs valeur et graphiques lisibles aussi en tableau",
-            en: "Performance tab — periods, multi-account filter, time-weighted return, invested vs value and charts also readable as tables"
+            fr: "Fiche d’une assurance-vie — part fonds euros / UC, supports détenus (dont SCPI en AV), frais annuels estimés et ajout d’opération direct",
+            en: "Life insurance account page — euro fund vs unit-linked split, holdings (including SCPI), estimated annual fees and direct add-operation button"
           }
         },
         {
-          src: "assets/patristats/07-fiscalite-retraite.jpg",
+          src: "assets/patristats/07-titres-catalogue-filtre.jpg",
           caption: {
-            fr: "Fiscalité & Retraite — impôt sur le revenu 2026 et simulateur de retrait par enveloppe (PEA 5 ans, AV 8 ans)",
-            en: "Tax & Retirement — 2026 income tax and per-wrapper withdrawal simulator (PEA 5 years, life insurance 8 years)"
+            fr: "Titres & suivi SCPI — filtre instantané, actualisation auto (Yahoo/CoinGecko) ou manuelle rapide, distinction SCPI en direct / assurance-vie",
+            en: "Securities & SCPI tracking — instant filter, automatic (Yahoo/CoinGecko) or quick manual price updates, direct vs life-insurance SCPI breakdown"
           }
         },
         {
-          src: "assets/patristats/08-operations-ajout-rapide.jpg",
+          src: "assets/patristats/08-dca-panier-personnalise.jpg",
           caption: {
-            fr: "Opérations — ajout rapide d’une position existante et dépôt automatique limité à la part manquante",
-            en: "Transactions — quick add of an existing holding and auto-deposit limited to the missing cash"
+            fr: "Calculateur d’achats mensuels (DCA) — panier personnalisé multi-comptes à montants fixes et calcul automatique des parts à acheter",
+            en: "Monthly investing calculator (DCA) — custom multi-account fixed-amount basket with automatic share calculation"
           }
         },
         {
-          src: "assets/patristats/09-partage-lecture-seule.jpg",
+          src: "assets/patristats/09-credits-patrimoine-net.jpg",
           caption: {
-            fr: "Partage en lecture seule — invitation nominative par lien, accès révocable, vue réduite pour l’invité",
-            en: "Read-only sharing — named invite link, revocable access, reduced view for the guest"
+            fr: "Patrimoine net global & crédits — capital restant dû recalculé automatiquement à la date du jour, mensualités payées et frais courants",
+            en: "Global net worth & loans — outstanding loan balance recalculated daily, installments paid and ongoing portfolio fees"
           }
         },
         {
-          src: "assets/patristats/10-diagnostic-patrimoine.jpg",
+          src: "assets/patristats/10-debutant-comprendre.jpg",
           caption: {
-            fr: "Diagnostic patrimonial automatisé — épargne de précaution, dérive d’allocation, endettement et ancienneté fiscale",
-            en: "Automated wealth diagnostics — emergency fund, allocation drift, debt ratio and tax seniority"
+            fr: "Page Comprendre (mode Débutant) — 8 fiches pédagogiques sans jargon et simulateur d’épargne mensuelle corrigé de l’inflation",
+            en: "Learn page (Beginner mode) — 8 jargon-free educational guides and an inflation-adjusted monthly savings simulator"
           }
         }
       ],
