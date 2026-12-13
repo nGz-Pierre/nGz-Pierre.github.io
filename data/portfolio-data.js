@@ -40,8 +40,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — un utilitaire Windows, un logiciel de sauvegarde chiffrée et une application web de suivi de patrimoine — avec une architecture claire, une attention constante à la sécurité et 761 tests automatisés.",
-      en: "I build practical end-to-end applications — a Windows utility, an encrypted backup tool and a wealth-tracking web app — with a clear architecture, a constant focus on security and 761 automated tests."
+      fr: "Je conçois des applications utiles de bout en bout — un utilitaire Windows, un logiciel de sauvegarde chiffrée et une application web de suivi de patrimoine — avec une architecture claire, une attention constante à la sécurité et 816 tests automatisés.",
+      en: "I build practical end-to-end applications — a Windows utility, an encrypted backup tool and a wealth-tracking web app — with a clear architecture, a constant focus on security and 816 automated tests."
     }
   },
 
@@ -53,7 +53,7 @@ window.PORTFOLIO_DATA = {
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "20 ans automobile (dont ~5 ans resp. carrosserie) · Formation intensive de 3 mois (janv. 2027)", en: "20 yrs automotive (~5 yrs bodyshop manager) · 3-month intensive training (Jan 2027)" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 761 tests automatisés", en: "Guided AI · 761 automated tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 816 tests automatisés", en: "Guided AI · 816 automated tests" } },
       { label: { fr: "Recherche", en: "Looking for" }, value: { fr: "Poste junior dès avril 2027 · Nantes 40 km · Télétravail 1 jour/semaine", en: "Junior role from April 2027 · Nantes area · Remote 1 day/week" } }
     ],
     timeline: [
@@ -69,16 +69,16 @@ window.PORTFOLIO_DATA = {
         period: { fr: "2026 — Livré", en: "2026 — Shipped" },
         title: { fr: "Opti&Clean — utilitaire Windows 11", en: "Opti&Clean — Windows 11 utility" },
         desc: {
-          fr: "Premier logiciel livré de bout en bout : surveillance du PC et entretien sans risque. 92 tests.",
-          en: "First app shipped end to end: PC monitoring and risk-free maintenance. 92 tests."
+          fr: "Premier logiciel livré de bout en bout : surveillance du PC et entretien sans risque. 97 tests.",
+          en: "First app shipped end to end: PC monitoring and risk-free maintenance. 97 tests."
         }
       },
       {
         period: { fr: "2026 — Bêta privée", en: "2026 — Private Beta" },
         title: { fr: "Patristats — suivi de patrimoine en ligne", en: "Patristats — online wealth tracker" },
         desc: {
-          fr: "Application web en bêta privée, avec un mode Débutant pour qui n'a jamais investi. 294 tests.",
-          en: "Web app in private beta, with a Beginner mode for first-time investors. 294 tests."
+          fr: "Application web en bêta privée, avec un mode Débutant pour qui n'a jamais investi. 344 tests.",
+          en: "Web app in private beta, with a Beginner mode for first-time investors. 344 tests."
         }
       },
       {
@@ -265,10 +265,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "761 tests automatisés et transparence", en: "761 Automated Tests & Transparency" },
+      title: { fr: "816 tests automatisés et transparence", en: "816 Automated Tests & Transparency" },
       desc: {
-        fr: "761 tests relancés à chaque modification : 467 sur les logiciels Windows (xUnit) et 294 sur Patristats (Vitest et Playwright, dont 11 parcours utilisateur complets). En toute transparence : les audits de sécurité cités sur ce site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.",
-        en: "761 tests rerun on every change: 467 on the Windows apps (xUnit) and 294 on Patristats (Vitest and Playwright, including 11 full user journeys). To be transparent: the security audits mentioned on this site were carried out with AI (Anthropic's Claude Security skill), with no external human audit yet."
+        fr: "816 tests relancés à chaque modification : 472 sur les logiciels Windows (xUnit) et 344 sur Patristats (Vitest et Playwright, dont 14 parcours utilisateur complets). En toute transparence : les audits de sécurité cités sur ce site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.",
+        en: "816 tests rerun on every change: 472 on the Windows apps (xUnit) and 344 on Patristats (Vitest and Playwright, including 14 full user journeys). To be transparent: the security audits mentioned on this site were carried out with AI (Anthropic's Claude Security skill), with no external human audit yet."
       }
     },
     {
@@ -321,7 +321,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Automatisation, qualité et sécurité", en: "Automation, Quality & Security" },
       items: [
-        { fr: "Tests automatisés : xUnit, Vitest, Playwright (761 tests)", en: "Automated tests: xUnit, Vitest, Playwright (761 tests)" },
+        { fr: "Tests automatisés : xUnit, Vitest, Playwright (816 tests)", en: "Automated tests: xUnit, Vitest, Playwright (816 tests)" },
         { fr: "Automatisations n8n et agents IA sous validation humaine", en: "n8n workflows & human-approved AI agents" },
         { fr: "Bonnes pratiques de sécurité web (OWASP) et RGPD", en: "Web security basics (OWASP) & GDPR" },
         { fr: "Git et intégration continue GitHub", en: "Git & GitHub CI" },
@@ -340,7 +340,7 @@ window.PORTFOLIO_DATA = {
       },
       status: "shipped",
       featured: true,
-      version: "v3.1.0",
+      version: "v3.2.0",
       year: "2026",
       repoUrl: "", // Ajoute le lien vers le dépôt GitHub dès que tu le publies
       demoUrl: "",
@@ -359,6 +359,7 @@ window.PORTFOLIO_DATA = {
           "Surveillance du matériel sans pilote risqué : processeur, mémoire, carte graphique NVIDIA et santé des disques (SMART)",
           "Mises à jour des logiciels via winget, avec une seule demande d'autorisation administrateur",
           "Services Windows allégés en toute sécurité : liste fermée, mode « Manuel » uniquement, sauvegarde et point de restauration avant chaque changement",
+          "Bilan de santé noté sur 100, avec un bouton « Résoudre » pour les problèmes que l'application sait corriger, toujours après confirmation",
           "Recherche de doublons avec garde-fou : jamais un fichier utilisé par un raccourci, le démarrage ou un logiciel installé",
           "Journaux intégrés : erreurs, historique de maintenance et recherche dans le texte"
         ],
@@ -367,13 +368,14 @@ window.PORTFOLIO_DATA = {
           "Hardware monitoring without risky drivers: CPU, memory, NVIDIA graphics card and disk health (SMART)",
           "Software updates through winget, with a single administrator prompt",
           "Safely lighter Windows services: closed list, Manual mode only, backup and restore point before every change",
+          "Health check scored out of 100, with a “Fix” button for the issues the app can solve, always after confirmation",
           "Duplicate finder with a safety guard: never a file used by a shortcut, startup entry or installed software",
           "Built-in logs: errors, maintenance history and text search"
         ]
       },
       kpis: [
         { value: { fr: "9 Mo", en: "9 MB" }, label: { fr: "Exécutable unique .NET 10", en: "Single-file .NET 10" } },
-        { value: "92/92", label: { fr: "Tests xUnit", en: "xUnit tests" } },
+        { value: "97/97", label: { fr: "Tests xUnit", en: "xUnit tests" } },
         { value: "12", label: { fr: "Modules intégrés", en: "Built-in modules" } },
         { value: "3", label: { fr: "Thèmes (clair · sombre · Matrix)", en: "Themes (light · dark · Matrix)" } }
       ],
@@ -417,8 +419,8 @@ window.PORTFOLIO_DATA = {
         {
           src: "assets/opticlean/06-bilan-de-sante.jpg",
           caption: {
-            fr: "Bilan de santé (thème Matrix) — note sur 100 à partir de 7 contrôles en lecture seule",
-            en: "Health check (Matrix theme) — score out of 100 from 7 read-only checks"
+            fr: "Bilan de santé (thème Matrix) — note sur 100 à partir de 7 contrôles, et bouton « Résoudre » qui demande toujours confirmation",
+            en: "Health check (Matrix theme) — score out of 100 from 7 checks, with a “Fix” button that always asks for confirmation"
           }
         },
         {
@@ -450,29 +452,29 @@ window.PORTFOLIO_DATA = {
             "Code organisé en trois parties : interface, services (nettoyage, doublons, mises à jour) et données. Changer d'onglet n'interrompt jamais une tâche en cours, signalée par un point animé dans le menu.",
             "Lecture directe des informations du matériel (carte graphique NVIDIA, disques, mémoire, réseau) sans scripts lents, en ignorant les cartes réseau virtuelles (VPN, machines virtuelles).",
             "Mises à jour winget en 3 étapes : d'abord en silence, puis une seule demande administrateur si besoin, puis vérification des versions réellement installées.",
-            "Gestion réversible des programmes au démarrage (Registre, dossier Démarrage et tâches planifiées hors Windows), synchronisée avec le Gestionnaire des tâches de Windows 11."
+            "Gestion réversible des programmes au démarrage (Registre, dossier Démarrage et tâches planifiées hors Windows), synchronisée avec le Gestionnaire des tâches de Windows 11 ; une entrée dont le programme n'existe plus est signalée « Introuvable »."
           ],
           en: [
             "Code split into three parts: interface, services (cleanup, duplicates, updates) and data. Switching tabs never interrupts a running task, flagged by an animated dot in the menu.",
             "Direct reading of hardware data (NVIDIA graphics card, disks, memory, network) without slow scripts, ignoring virtual network adapters (VPN, virtual machines).",
             "3-step winget updates: silent first, then a single administrator prompt if needed, then a check of the versions actually installed.",
-            "Reversible startup app management (Registry, Startup folder and non-Windows scheduled tasks), kept in sync with the Windows 11 Task Manager."
+            "Reversible startup app management (Registry, Startup folder and non-Windows scheduled tasks), kept in sync with the Windows 11 Task Manager; entries whose program no longer exists are flagged as missing."
           ]
         },
         security: {
           fr: [
             "Protection contre le détournement de DLL : l'application ne charge que les DLL du dossier système de Windows et lance chaque programme par son chemin complet.",
-            "Exemples de bugs trouvés en relecture : une structure mal alignée en 64 bits, un accès simultané à la bibliothèque NVIDIA et un caractère invisible qui désactivait en silence le nettoyage de Windows Update.",
+            "Exemples de bugs trouvés en relecture : une structure mal alignée en 64 bits, un accès simultané à la bibliothèque NVIDIA, un caractère invisible qui désactivait en silence le nettoyage de Windows Update et un disque défaillant affiché « Sain ».",
             "Garde-fou avant suppression des doublons : écarte tout fichier modifié depuis l'analyse, devenu la dernière copie, ou utilisé par un raccourci, le démarrage ou un logiciel installé ; dossiers système bloqués.",
             "Services Windows : seuls 22 services connus peuvent être modifiés, plus de 80 services vitaux (mises à jour, sécurité, réseau, Bluetooth, son) sont protégés, jamais de mode « Désactivé », et l'état d'origine est sauvegardé avant tout changement.",
-            "Écriture des fichiers sans risque de corruption (fichier temporaire puis remplacement) et 92 tests unitaires."
+            "Écriture des fichiers sans risque de corruption (fichier temporaire puis remplacement) et 97 tests unitaires."
           ],
           en: [
             "Protection against DLL hijacking: the app only loads DLLs from the Windows system folder and starts every program by its full path.",
-            "Bugs caught in review: a misaligned 64-bit structure, concurrent access to the NVIDIA library and an invisible character that silently disabled the Windows Update cleanup.",
+            "Bugs caught in review: a misaligned 64-bit structure, concurrent access to the NVIDIA library, an invisible character that silently disabled the Windows Update cleanup and a failing disk shown as “Healthy”.",
             "Duplicate deletion safety guard: skips any file modified since the scan, left as the last copy, or used by a shortcut, startup entry or installed software; system folders are blocked.",
             "Windows services: only 22 known services can be changed, 80+ vital services (updates, security, network, Bluetooth, audio) are protected, never Disabled, and the original state is saved before any change.",
-            "Corruption-safe file writes (temporary file, then swap) and 92 unit tests."
+            "Corruption-safe file writes (temporary file, then swap) and 97 unit tests."
           ]
         }
       }
@@ -624,22 +626,24 @@ window.PORTFOLIO_DATA = {
         fr: [
           "Assurance-vie détaillée : part fonds euros / UC, supports avec plus-values et frais, arbitrages et rachats partiels en une opération",
           "SCPI et non coté : valorisation au prix de retrait, loyers perçus ou estimés, et mise à jour automatique chaque semaine de 17 actifs non cotés par un workflow n8n",
+          "Crédits et SCPI au plus juste : capital restant dû recalculé chaque jour, délai de jouissance des parts et pénalité de sortie indicative",
           "Partage du patrimoine en lecture seule (invitation nominative, accès révocable) et 3 designs dont « Aurore » (effet verre et halo animé)",
           "Performance, diagnostic, simulateurs fiscalité et retraite, profil de risque indicatif, répartition cœur / satellite et investissement programmé par compte ou famille d'actifs",
-          "Sécurité : double authentification obligatoire, données de chaque utilisateur isolées en base, sauvegardes chiffrées, suivi des erreurs et 294 tests, dont 11 parcours complets",
+          "Sécurité : double authentification obligatoire, données de chaque utilisateur isolées en base, sauvegardes chiffrées, suivi des erreurs et 344 tests, dont 14 parcours complets",
           "Mode Débutant pour qui n’a jamais investi : parcours en 5 étapes, chiffres expliqués en phrases, 8 fiches pédagogiques et simulateur d’épargne avec inflation, sans jamais donner de conseil financier ; ergonomie mobile repensée au doigt (bouton ＋, formulaires plein écran, pages repliables)"
         ],
         en: [
           "Detailed life insurance: euro fund vs unit-linked split, holdings with gains and fees, one-step switches and partial surrenders",
           "SCPI & unlisted assets: withdrawal-price valuation, received or estimated rental income, and a weekly n8n workflow updating 17 unlisted assets",
+          "Accurate loans and SCPI: outstanding balance recalculated daily, waiting period before new shares earn income and indicative exit penalty",
           "Read-only portfolio sharing (named invite, revocable access) and 3 designs including “Aurora” (glass effect and animated glow)",
           "Performance, diagnostics, French tax & retirement simulators, indicative risk profile, core / satellite split and scheduled investing by account or asset family",
-          "Security: mandatory two-factor authentication, per-user data isolation in the database, encrypted backups, error tracking and 294 tests, including 11 full user journeys",
+          "Security: mandatory two-factor authentication, per-user data isolation in the database, encrypted backups, error tracking and 344 tests, including 14 full user journeys",
           "Beginner mode for first-time investors: 5-step guided journey, figures explained in plain sentences, 8 learning sheets and a savings simulator with inflation, never giving financial advice; mobile UX redesigned for touch (＋ button, full-screen forms, collapsible pages)"
         ]
       },
       kpis: [
-        { value: "294", label: { fr: "Tests automatisés", en: "Automated tests" } },
+        { value: "344", label: { fr: "Tests automatisés", en: "Automated tests" } },
         { value: "9", label: { fr: "Enveloppes FR", en: "Tax wrappers" } },
         { value: "17", label: { fr: "Non cotés n8n", en: "n8n unlisted" } },
         { value: "10", label: { fr: "Tables + RLS", en: "Tables + RLS" } }
@@ -745,13 +749,13 @@ window.PORTFOLIO_DATA = {
             "Connexion protégée : double authentification obligatoire, cookies de session sécurisés, blocage après trop de tentatives et en-têtes de sécurité du navigateur.",
             "Exemples de corrections après relecture : prix en pence de la Bourse de Londres bien convertis, lignes CSV en devise étrangère refusées, protection contre les formules piégées dans les exports CSV, effacement des données locales à la déconnexion.",
             "Exploitation et RGPD : sauvegardes chiffrées chaque semaine avec test de restauration, suivi des erreurs hébergé en Europe et espace /profil pour exporter ou supprimer ses données.",
-            "283 tests unitaires, 11 parcours complets automatisés (inscription, double authentification, opérations, import CSV, restauration) et tests d'isolation des données entre utilisateurs. 6 audits : sécurité, calculs, ergonomie, accessibilité et ouverture au public."
+            "330 tests unitaires, 14 parcours complets automatisés (inscription, double authentification, opérations, import CSV, restauration) et tests d'isolation des données entre utilisateurs, plus une recherche automatique de secrets et de failles dans le code (Gitleaks, Semgrep). 6 audits : sécurité, calculs, ergonomie, accessibilité et ouverture au public."
           ],
           en: [
             "Protected sign-in: mandatory two-factor authentication, secure session cookies, lockout after too many attempts and browser security headers.",
             "Fixes found in review: London Stock Exchange pence prices converted correctly, foreign-currency CSV rows rejected, protection against formula injection in CSV exports, local data wiped on sign-out.",
             "Operations & GDPR: weekly encrypted backups with a restore test, error tracking hosted in Europe and a /profil area to export or delete your data.",
-            "283 unit tests, 11 automated full journeys (sign-up, two-factor authentication, transactions, CSV import, restore) and data-isolation tests between users. 6 audits: security, calculations, UX, accessibility and public launch."
+            "330 unit tests, 14 automated full journeys (sign-up, two-factor authentication, transactions, CSV import, restore) and data-isolation tests between users, plus automatic scans for secrets and vulnerabilities in the code (Gitleaks, Semgrep). 6 audits: security, calculations, UX, accessibility and public launch."
           ]
         }
       }
