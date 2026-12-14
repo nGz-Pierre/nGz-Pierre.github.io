@@ -40,8 +40,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — un utilitaire Windows, un logiciel de sauvegarde chiffrée et une application web de suivi de patrimoine — avec une architecture claire, une attention constante à la sécurité et 816 tests automatisés.",
-      en: "I build practical end-to-end applications — a Windows utility, an encrypted backup tool and a wealth-tracking web app — with a clear architecture, a constant focus on security and 816 automated tests."
+      fr: "Je conçois des applications utiles de bout en bout — un utilitaire Windows, un logiciel de sauvegarde chiffrée et une application web de suivi de patrimoine — avec une architecture claire, une attention constante à la sécurité et 930 tests automatisés.",
+      en: "I build practical end-to-end applications — a Windows utility, an encrypted backup tool and a wealth-tracking web app — with a clear architecture, a constant focus on security and 930 automated tests."
     }
   },
 
@@ -53,7 +53,7 @@ window.PORTFOLIO_DATA = {
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "20 ans automobile (dont ~5 ans resp. carrosserie) · Formation intensive de 3 mois (janv. 2027)", en: "20 yrs automotive (~5 yrs bodyshop manager) · 3-month intensive training (Jan 2027)" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 816 tests automatisés", en: "Guided AI · 816 automated tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 930 tests automatisés", en: "Guided AI · 930 automated tests" } },
       { label: { fr: "Recherche", en: "Looking for" }, value: { fr: "Poste junior dès avril 2027 · Nantes 40 km · Télétravail 1 jour/semaine", en: "Junior role from April 2027 · Nantes area · Remote 1 day/week" } }
     ],
     timeline: [
@@ -77,8 +77,8 @@ window.PORTFOLIO_DATA = {
         period: { fr: "2026 — Bêta privée", en: "2026 — Private Beta" },
         title: { fr: "Patristats — suivi de patrimoine en ligne", en: "Patristats — online wealth tracker" },
         desc: {
-          fr: "Application web en bêta privée, avec un mode Débutant pour qui n'a jamais investi. 344 tests.",
-          en: "Web app in private beta, with a Beginner mode for first-time investors. 344 tests."
+          fr: "Application web en bêta privée, avec un mode Débutant pour qui n'a jamais investi. 458 tests.",
+          en: "Web app in private beta, with a Beginner mode for first-time investors. 458 tests."
         }
       },
       {
@@ -265,10 +265,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "816 tests automatisés et transparence", en: "816 Automated Tests & Transparency" },
+      title: { fr: "930 tests automatisés et transparence", en: "930 Automated Tests & Transparency" },
       desc: {
-        fr: "816 tests relancés à chaque modification : 472 sur les logiciels Windows (xUnit) et 344 sur Patristats (Vitest et Playwright, dont 14 parcours utilisateur complets). En toute transparence : les audits de sécurité cités sur ce site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.",
-        en: "816 tests rerun on every change: 472 on the Windows apps (xUnit) and 344 on Patristats (Vitest and Playwright, including 14 full user journeys). To be transparent: the security audits mentioned on this site were carried out with AI (Anthropic's Claude Security skill), with no external human audit yet."
+        fr: "930 tests relancés à chaque modification : 472 sur les logiciels Windows (xUnit) et 458 sur Patristats (Vitest et Playwright, dont 17 parcours utilisateur complets). En toute transparence : les audits de sécurité cités sur ce site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.",
+        en: "930 tests rerun on every change: 472 on the Windows apps (xUnit) and 458 on Patristats (Vitest and Playwright, including 17 full user journeys). To be transparent: the security audits mentioned on this site were carried out with AI (Anthropic's Claude Security skill), with no external human audit yet."
       }
     },
     {
@@ -310,7 +310,7 @@ window.PORTFOLIO_DATA = {
       category: { fr: "Application web et données (Patristats)", en: "Full-Stack Web & Data (Patristats)" },
       items: [
         "TypeScript",
-        "Next.js 15 / React",
+        "Next.js 16 / React",
         "Tailwind CSS",
         "Prisma / PostgreSQL",
         { fr: "Supabase (double authentification, données isolées par utilisateur)", en: "Supabase (2FA, per-user data isolation)" },
@@ -321,7 +321,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Automatisation, qualité et sécurité", en: "Automation, Quality & Security" },
       items: [
-        { fr: "Tests automatisés : xUnit, Vitest, Playwright (816 tests)", en: "Automated tests: xUnit, Vitest, Playwright (816 tests)" },
+        { fr: "Tests automatisés : xUnit, Vitest, Playwright (930 tests)", en: "Automated tests: xUnit, Vitest, Playwright (930 tests)" },
         { fr: "Automatisations n8n et agents IA sous validation humaine", en: "n8n workflows & human-approved AI agents" },
         { fr: "Bonnes pratiques de sécurité web (OWASP) et RGPD", en: "Web security basics (OWASP) & GDPR" },
         { fr: "Git et intégration continue GitHub", en: "Git & GitHub CI" },
@@ -629,7 +629,7 @@ window.PORTFOLIO_DATA = {
           "Crédits et SCPI au plus juste : capital restant dû recalculé chaque jour, délai de jouissance des parts et pénalité de sortie indicative",
           "Partage du patrimoine en lecture seule (invitation nominative, accès révocable) et 3 designs dont « Aurore » (effet verre et halo animé)",
           "Performance, diagnostic, simulateurs fiscalité et retraite, profil de risque indicatif, répartition cœur / satellite et investissement programmé par compte ou famille d'actifs",
-          "Sécurité : double authentification obligatoire, données de chaque utilisateur isolées en base, sauvegardes chiffrées, suivi des erreurs et 344 tests, dont 14 parcours complets",
+          "Sécurité : double authentification, données de chaque utilisateur isolées en base, sauvegardes chiffrées, suivi des erreurs et 458 tests, dont 17 parcours complets",
           "Mode Débutant pour qui n’a jamais investi : parcours en 5 étapes, chiffres expliqués en phrases, 8 fiches pédagogiques et simulateur d’épargne avec inflation, sans jamais donner de conseil financier ; ergonomie mobile repensée au doigt (bouton ＋, formulaires plein écran, pages repliables)"
         ],
         en: [
@@ -638,17 +638,17 @@ window.PORTFOLIO_DATA = {
           "Accurate loans and SCPI: outstanding balance recalculated daily, waiting period before new shares earn income and indicative exit penalty",
           "Read-only portfolio sharing (named invite, revocable access) and 3 designs including “Aurora” (glass effect and animated glow)",
           "Performance, diagnostics, French tax & retirement simulators, indicative risk profile, core / satellite split and scheduled investing by account or asset family",
-          "Security: mandatory two-factor authentication, per-user data isolation in the database, encrypted backups, error tracking and 344 tests, including 14 full user journeys",
+          "Security: two-factor authentication, per-user data isolation in the database, encrypted backups, error tracking and 458 tests, including 17 full user journeys",
           "Beginner mode for first-time investors: 5-step guided journey, figures explained in plain sentences, 8 learning sheets and a savings simulator with inflation, never giving financial advice; mobile UX redesigned for touch (＋ button, full-screen forms, collapsible pages)"
         ]
       },
       kpis: [
-        { value: "344", label: { fr: "Tests automatisés", en: "Automated tests" } },
+        { value: "458", label: { fr: "Tests automatisés", en: "Automated tests" } },
         { value: "9", label: { fr: "Enveloppes FR", en: "Tax wrappers" } },
         { value: "17", label: { fr: "Non cotés n8n", en: "n8n unlisted" } },
         { value: "10", label: { fr: "Tables + RLS", en: "Tables + RLS" } }
       ],
-      stack: ["Next.js 15", "TypeScript", "Tailwind CSS", "Prisma ORM", "Supabase", "n8n", "Zod", "Recharts", "Vitest", "Playwright"],
+      stack: ["Next.js 16", "TypeScript", "Tailwind CSS", "Prisma ORM", "Supabase", "n8n", "Zod", "Recharts", "Vitest", "Playwright"],
       screenshots: [
         {
           src: "assets/patristats/01-situation-aurore-sombre.jpg",
@@ -695,8 +695,8 @@ window.PORTFOLIO_DATA = {
         {
           src: "assets/patristats/07-titres-catalogue-filtre.jpg",
           caption: {
-            fr: "Titres & suivi SCPI — filtre instantané, actualisation auto (Yahoo/CoinGecko) ou manuelle rapide, distinction SCPI en direct / assurance-vie",
-            en: "Securities & SCPI tracking — instant filter, automatic (Yahoo/CoinGecko) or quick manual price updates, direct vs life-insurance SCPI breakdown"
+            fr: "Titres & suivi SCPI — filtre instantané, actualisation auto (Yahoo/CoinMarketCap) ou manuelle rapide, distinction SCPI en direct / assurance-vie",
+            en: "Securities & SCPI tracking — instant filter, automatic (Yahoo/CoinMarketCap) or quick manual price updates, direct vs life-insurance SCPI breakdown"
           }
         },
         {
@@ -734,28 +734,28 @@ window.PORTFOLIO_DATA = {
           fr: [
             "Le moteur de calcul financier est séparé du reste : du code pur, sans base de données ni interface, facile à tester. Les taux et plafonds légaux sont rangés dans un seul fichier daté.",
             "Module Performance : périodes d'une semaine à « Tout », filtre multi-comptes, courbe des baisses et répartition par secteur et par pays.",
-            "Base PostgreSQL de 10 tables avec historique des migrations ; les opérations liées (virements, arbitrages, rachats) sont groupées, et les prix viennent de deux sources : cours de bourse (Yahoo, CoinGecko) et workflow n8n hebdomadaire pour 17 actifs non cotés.",
+            "Base PostgreSQL de 10 tables avec historique des migrations ; les opérations liées (virements, arbitrages, rachats) sont groupées, et les prix viennent de deux sources : cours de bourse (Yahoo, CoinMarketCap) et workflow n8n hebdomadaire pour 17 actifs non cotés.",
             "3 designs au choix, enregistrés dans le compte, graphiques chargés seulement quand on en a besoin, et vues en cartes sur mobile."
           ],
           en: [
             "The financial engine is kept apart: pure code with no database or UI, easy to test. Legal rates and caps live in a single dated file.",
             "Performance module: periods from one week to “All”, multi-account filter, drawdown curve and breakdown by sector and country.",
-            "10-table PostgreSQL database with migration history; linked operations (transfers, switches, surrenders) are grouped, and prices come from two sources: market quotes (Yahoo, CoinGecko) and a weekly n8n workflow for 17 unlisted assets.",
+            "10-table PostgreSQL database with migration history; linked operations (transfers, switches, surrenders) are grouped, and prices come from two sources: market quotes (Yahoo, CoinMarketCap) and a weekly n8n workflow for 17 unlisted assets.",
             "3 designs to choose from, saved in the account, charts loaded only when needed, and card views on mobile."
           ]
         },
         security: {
           fr: [
-            "Connexion protégée : double authentification obligatoire, cookies de session sécurisés, blocage après trop de tentatives et en-têtes de sécurité du navigateur.",
+            "Connexion protégée : double authentification (code exigé dès qu'elle est activée), contrôle anti-robot à l'inscription, cookies de session sécurisés, blocage après trop de tentatives et en-têtes de sécurité du navigateur.",
             "Exemples de corrections après relecture : prix en pence de la Bourse de Londres bien convertis, lignes CSV en devise étrangère refusées, protection contre les formules piégées dans les exports CSV, effacement des données locales à la déconnexion.",
-            "Exploitation et RGPD : sauvegardes chiffrées chaque semaine avec test de restauration, suivi des erreurs hébergé en Europe et espace /profil pour exporter ou supprimer ses données.",
-            "330 tests unitaires, 14 parcours complets automatisés (inscription, double authentification, opérations, import CSV, restauration) et tests d'isolation des données entre utilisateurs, plus une recherche automatique de secrets et de failles dans le code (Gitleaks, Semgrep). 6 audits : sécurité, calculs, ergonomie, accessibilité et ouverture au public."
+            "Exploitation et RGPD : sauvegardes chiffrées chaque semaine avec alerte en cas d'échec, restauration complète essayée (connexion et double authentification comprises), suivi des erreurs hébergé en Europe et espace /profil pour exporter ou supprimer ses données.",
+            "441 tests unitaires, 17 parcours complets automatisés (inscription, double authentification, opérations, import CSV, restauration) et tests d'isolation des données entre utilisateurs, plus une recherche automatique de secrets et de failles dans le code (Gitleaks, Semgrep). 6 audits : sécurité, calculs, ergonomie, accessibilité et ouverture au public."
           ],
           en: [
-            "Protected sign-in: mandatory two-factor authentication, secure session cookies, lockout after too many attempts and browser security headers.",
+            "Protected sign-in: two-factor authentication (code required once enabled), anti-bot check at sign-up, secure session cookies, lockout after too many attempts and browser security headers.",
             "Fixes found in review: London Stock Exchange pence prices converted correctly, foreign-currency CSV rows rejected, protection against formula injection in CSV exports, local data wiped on sign-out.",
-            "Operations & GDPR: weekly encrypted backups with a restore test, error tracking hosted in Europe and a /profil area to export or delete your data.",
-            "330 unit tests, 14 automated full journeys (sign-up, two-factor authentication, transactions, CSV import, restore) and data-isolation tests between users, plus automatic scans for secrets and vulnerabilities in the code (Gitleaks, Semgrep). 6 audits: security, calculations, UX, accessibility and public launch."
+            "Operations & GDPR: weekly encrypted backups with failure alerts, full restore tested (sign-in and two-factor included), error tracking hosted in Europe and a /profil area to export or delete your data.",
+            "441 unit tests, 17 automated full journeys (sign-up, two-factor authentication, transactions, CSV import, restore) and data-isolation tests between users, plus automatic scans for secrets and vulnerabilities in the code (Gitleaks, Semgrep). 6 audits: security, calculations, UX, accessibility and public launch."
           ]
         }
       }
