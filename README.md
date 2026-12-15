@@ -3,9 +3,9 @@
 Site portfolio personnel hébergé sur **GitHub Pages** : [https://ngz-pierre.github.io](https://ngz-pierre.github.io)
 
 ## Contenu
-- **Présentation & parcours** : 20 ans dans l'automobile (technique, métiers de l'artisanat, dont ~5 ans responsable d'atelier carrosserie), développeur junior en reconversion (logiciels Windows, web et automatisation), formation intensive de 3 mois à partir de janvier 2027, **930 tests automatisés**. Recherche un poste junior dès avril 2027, Nantes (40 km), télétravail 1 jour/semaine.
-- **Projet #1 — Opti&Clean (`v3.2.0`, livré)** : utilitaire Windows 11 de surveillance et d'entretien prudent en C# / .NET 10 (WPF, 3 thèmes, services allégés en sécurité, bilan de santé avec bouton « Résoudre », 97 tests xUnit).
-- **Projet #2 — SauvegardesApp (`v1.0.1`, livré)** : sauvegarde chiffrée et automatisée 3-2-1 pour Windows 11 en C# / .NET 10 avec `restic` (veille USB, protection anti-rançongiciel, 375 tests xUnit).
+- **Présentation & parcours** : 20 ans dans l'automobile (technique, métiers de l'artisanat, dont ~5 ans responsable d'atelier carrosserie), développeur junior en reconversion (logiciels Windows, web et automatisation), formation intensive de 3 mois à partir de janvier 2027, **1 241 tests automatisés**. Recherche un poste junior dès avril 2027, Nantes (40 km), télétravail 1 jour/semaine.
+- **Projet #1 — Opti&Clean (`v3.2.0`, livré)** : utilitaire Windows 11 de surveillance et d'entretien prudent en C# / .NET 10 (WPF, 3 thèmes, services allégés en sécurité, bilan de santé avec bouton « Résoudre », 109 tests xUnit).
+- **Projet #2 — SauvegardesApp (`v1.0.1`, livré)** : sauvegarde chiffrée et automatisée 3-2-1 pour Windows 11 en C# / .NET 10 avec `restic` (veille USB, protection anti-rançongiciel, 674 tests xUnit).
 - **Projet #3 — Patristats (`Bêta V1.5`, bêta privée)** : application web de suivi de patrimoine (Next.js, TypeScript, Prisma, Supabase PostgreSQL, workflow n8n pour 17 actifs non cotés, 458 tests : 441 Vitest + 17 parcours Playwright).
 - **Suite d'agents IA** : agent e-mails actif (tri, résumés, brouillons) toujours sous validation humaine, orchestrateur en préparation.
 

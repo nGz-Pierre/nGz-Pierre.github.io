@@ -40,8 +40,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — un utilitaire Windows, un logiciel de sauvegarde chiffrée et une application web de suivi de patrimoine — avec une architecture claire, une attention constante à la sécurité et 930 tests automatisés.",
-      en: "I build practical end-to-end applications — a Windows utility, an encrypted backup tool and a wealth-tracking web app — with a clear architecture, a constant focus on security and 930 automated tests."
+      fr: "Je conçois des applications utiles de bout en bout — un utilitaire Windows, un logiciel de sauvegarde chiffrée et une application web de suivi de patrimoine — avec une architecture claire, une attention constante à la sécurité et 1 241 tests automatisés.",
+      en: "I build practical end-to-end applications — a Windows utility, an encrypted backup tool and a wealth-tracking web app — with a clear architecture, a constant focus on security and 1,241 automated tests."
     }
   },
 
@@ -53,7 +53,7 @@ window.PORTFOLIO_DATA = {
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "20 ans automobile (dont ~5 ans resp. carrosserie) · Formation intensive de 3 mois (janv. 2027)", en: "20 yrs automotive (~5 yrs bodyshop manager) · 3-month intensive training (Jan 2027)" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 930 tests automatisés", en: "Guided AI · 930 automated tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 1 241 tests automatisés", en: "Guided AI · 1,241 automated tests" } },
       { label: { fr: "Recherche", en: "Looking for" }, value: { fr: "Poste junior dès avril 2027 · Nantes 40 km · Télétravail 1 jour/semaine", en: "Junior role from April 2027 · Nantes area · Remote 1 day/week" } }
     ],
     timeline: [
@@ -69,8 +69,8 @@ window.PORTFOLIO_DATA = {
         period: { fr: "2026 — Livré", en: "2026 — Shipped" },
         title: { fr: "Opti&Clean — utilitaire Windows 11", en: "Opti&Clean — Windows 11 utility" },
         desc: {
-          fr: "Premier logiciel livré de bout en bout : surveillance du PC et entretien sans risque. 97 tests.",
-          en: "First app shipped end to end: PC monitoring and risk-free maintenance. 97 tests."
+          fr: "Premier logiciel livré de bout en bout : surveillance du PC et entretien sans risque. 109 tests.",
+          en: "First app shipped end to end: PC monitoring and risk-free maintenance. 109 tests."
         }
       },
       {
@@ -85,8 +85,8 @@ window.PORTFOLIO_DATA = {
         period: { fr: "Déc. 2026 — Livré", en: "Dec 2026 — Shipped" },
         title: { fr: "SauvegardesApp — sauvegarde chiffrée pour Windows 11", en: "SauvegardesApp — encrypted backup for Windows 11" },
         desc: {
-          fr: "Sauvegarde automatique vers disque externe et Google Drive, protégée contre les rançongiciels. 375 tests.",
-          en: "Automatic backups to an external drive and Google Drive, protected against ransomware. 375 tests."
+          fr: "Sauvegarde automatique vers disque externe et Google Drive, protégée contre les rançongiciels. 674 tests.",
+          en: "Automatic backups to an external drive and Google Drive, protected against ransomware. 674 tests."
         }
       },
       {
@@ -265,10 +265,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "930 tests automatisés et transparence", en: "930 Automated Tests & Transparency" },
+      title: { fr: "1 241 tests automatisés et transparence", en: "1,241 Automated Tests & Transparency" },
       desc: {
-        fr: "930 tests relancés à chaque modification : 472 sur les logiciels Windows (xUnit) et 458 sur Patristats (Vitest et Playwright, dont 17 parcours utilisateur complets). En toute transparence : les audits de sécurité cités sur ce site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.",
-        en: "930 tests rerun on every change: 472 on the Windows apps (xUnit) and 458 on Patristats (Vitest and Playwright, including 17 full user journeys). To be transparent: the security audits mentioned on this site were carried out with AI (Anthropic's Claude Security skill), with no external human audit yet."
+        fr: "1 241 tests relancés à chaque modification : 783 sur les logiciels Windows (xUnit) et 458 sur Patristats (Vitest et Playwright, dont 17 parcours utilisateur complets). En toute transparence : les audits de sécurité cités sur ce site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.",
+        en: "1,241 tests rerun on every change: 783 on the Windows apps (xUnit) and 458 on Patristats (Vitest and Playwright, including 17 full user journeys). To be transparent: the security audits mentioned on this site were carried out with AI (Anthropic's Claude Security skill), with no external human audit yet."
       }
     },
     {
@@ -321,7 +321,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Automatisation, qualité et sécurité", en: "Automation, Quality & Security" },
       items: [
-        { fr: "Tests automatisés : xUnit, Vitest, Playwright (930 tests)", en: "Automated tests: xUnit, Vitest, Playwright (930 tests)" },
+        { fr: "Tests automatisés : xUnit, Vitest, Playwright (1 241 tests)", en: "Automated tests: xUnit, Vitest, Playwright (1,241 tests)" },
         { fr: "Automatisations n8n et agents IA sous validation humaine", en: "n8n workflows & human-approved AI agents" },
         { fr: "Bonnes pratiques de sécurité web (OWASP) et RGPD", en: "Web security basics (OWASP) & GDPR" },
         { fr: "Git et intégration continue GitHub", en: "Git & GitHub CI" },
@@ -375,7 +375,7 @@ window.PORTFOLIO_DATA = {
       },
       kpis: [
         { value: { fr: "9 Mo", en: "9 MB" }, label: { fr: "Exécutable unique .NET 10", en: "Single-file .NET 10" } },
-        { value: "97/97", label: { fr: "Tests xUnit", en: "xUnit tests" } },
+        { value: "109/109", label: { fr: "Tests xUnit", en: "xUnit tests" } },
         { value: "12", label: { fr: "Modules intégrés", en: "Built-in modules" } },
         { value: "3", label: { fr: "Thèmes (clair · sombre · Matrix)", en: "Themes (light · dark · Matrix)" } }
       ],
@@ -467,14 +467,14 @@ window.PORTFOLIO_DATA = {
             "Exemples de bugs trouvés en relecture : une structure mal alignée en 64 bits, un accès simultané à la bibliothèque NVIDIA, un caractère invisible qui désactivait en silence le nettoyage de Windows Update et un disque défaillant affiché « Sain ».",
             "Garde-fou avant suppression des doublons : écarte tout fichier modifié depuis l'analyse, devenu la dernière copie, ou utilisé par un raccourci, le démarrage ou un logiciel installé ; dossiers système bloqués.",
             "Services Windows : seuls 22 services connus peuvent être modifiés, plus de 80 services vitaux (mises à jour, sécurité, réseau, Bluetooth, son) sont protégés, jamais de mode « Désactivé », et l'état d'origine est sauvegardé avant tout changement.",
-            "Écriture des fichiers sans risque de corruption (fichier temporaire puis remplacement) et 97 tests unitaires."
+            "Écriture des fichiers sans risque de corruption (fichier temporaire puis remplacement) et 109 tests unitaires."
           ],
           en: [
             "Protection against DLL hijacking: the app only loads DLLs from the Windows system folder and starts every program by its full path.",
             "Bugs caught in review: a misaligned 64-bit structure, concurrent access to the NVIDIA library, an invisible character that silently disabled the Windows Update cleanup and a failing disk shown as “Healthy”.",
             "Duplicate deletion safety guard: skips any file modified since the scan, left as the last copy, or used by a shortcut, startup entry or installed software; system folders are blocked.",
             "Windows services: only 22 known services can be changed, 80+ vital services (updates, security, network, Bluetooth, audio) are protected, never Disabled, and the original state is saved before any change.",
-            "Corruption-safe file writes (temporary file, then swap) and 97 unit tests."
+            "Corruption-safe file writes (temporary file, then swap) and 109 unit tests."
           ]
         }
       }
@@ -506,18 +506,18 @@ window.PORTFOLIO_DATA = {
           "Sauvegarde quotidienne vers Google Drive (20 h, rattrapée au démarrage si le PC était éteint), avec un plafond d'espace pour ne jamais bloquer Gmail",
           "Protection anti-rançongiciel : si beaucoup de fichiers sont renommés, chiffrés ou supprimés d'un coup, le nettoyage des anciennes sauvegardes est suspendu",
           "Restauration guidée vers un dossier neuf, archives du disque vérifiées et journaux intégrés",
-          "Audit de sécurité : aucune faille critique, élevée ou moyenne ; 3 points faibles corrigés et testés ; 375 tests"
+          "Audit de sécurité : aucune faille critique, élevée ou moyenne ; 3 points faibles corrigés et testés ; 674 tests"
         ],
         en: [
           "Silent watch mode: detects when the external drive is plugged in and backs up if the last backup is over 3 days old (reminder at 7 days)",
           "Daily Google Drive backup (8 PM, caught up at startup if the PC was off), with a space cap so Gmail is never blocked",
           "Ransomware protection: if many files are renamed, encrypted or deleted at once, cleanup of old backups is paused",
           "Guided restore to a fresh folder, verified disk archives and built-in logs",
-          "Security audit: no critical, high or medium issue; 3 low findings fixed and tested; 375 tests"
+          "Security audit: no critical, high or medium issue; 3 low findings fixed and tested; 674 tests"
         ]
       },
       kpis: [
-        { value: "375/375", label: { fr: "Tests xUnit", en: "xUnit tests" } },
+        { value: "674/674", label: { fr: "Tests xUnit", en: "xUnit tests" } },
         { value: ".NET 10", label: { fr: "LTS · WPF-UI", en: "LTS · WPF-UI" } },
         { value: "3-2-1", label: { fr: "Chiffré restic", en: "Encrypted restic" } },
         { value: "0", label: { fr: "Faille grave", en: "Crit/High/Med" } }
@@ -527,8 +527,8 @@ window.PORTFOLIO_DATA = {
         {
           src: "assets/sauvegardes/01-tableau-de-bord.png",
           caption: {
-            fr: "Écran principal (mode bac à sable) — bandeau de sécurité actif tant que la fiche de secours KeePassXC/papier n'est pas confirmée",
-            en: "Main window (sandbox mode) — safety banner stays active until the KeePassXC/paper recovery sheet is confirmed"
+            fr: "Écran principal (données de démonstration) — état de la protection en un coup d'œil et dernière sauvegarde de chaque destination",
+            en: "Main window (demo data) — protection status at a glance and latest backup for each destination"
           }
         },
         {
@@ -588,13 +588,13 @@ window.PORTFOLIO_DATA = {
             "Mot de passe de sauvegarde généré automatiquement, protégé par Windows (DPAPI) et jamais écrit dans les fichiers de configuration, les journaux ou les rapports.",
             "Audit de sécurité : aucune faille critique, élevée ou moyenne, 3 points faibles, tous corrigés et couverts par des tests (meilleure détection des rançongiciels, protection contre les raccourcis piégés lors de la restauration).",
             "Règles anti-perte : l'application n'affiche « Protégé » qu'une fois la fiche de secours confirmée (KeePassXC ou papier), la dernière sauvegarde n'est jamais supprimée et la restauration se fait toujours dans un dossier neuf.",
-            "375 tests verts couvrant la lecture des résultats de restic, l'intégration avec le vrai restic, le quota Google Drive, le branchement USB et les correctifs d'audit."
+            "674 tests verts couvrant la lecture des résultats de restic, l'intégration avec le vrai restic, le quota Google Drive, le branchement USB et les correctifs d'audit."
           ],
           en: [
             "Backup password generated automatically, protected by Windows (DPAPI) and never written to config files, logs or reports.",
             "Security audit: no critical, high or medium issue, 3 low findings, all fixed and covered by tests (better ransomware detection, protection against booby-trapped shortcuts during restore).",
             "Anti-loss rules: the app only shows “Protected” once the recovery sheet is confirmed (KeePassXC or paper), the latest backup is never deleted and restores always go to a fresh folder.",
-            "375 passing tests covering restic output parsing, integration with the real restic, Google Drive quota, USB plug-in and audit fixes."
+            "674 passing tests covering restic output parsing, integration with the real restic, Google Drive quota, USB plug-in and audit fixes."
           ]
         }
       }
