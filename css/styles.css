@@ -1079,6 +1079,12 @@ button:focus-visible,
   gap: 1.35rem;
 }
 
+.about-column {
+  display: grid;
+  gap: 1.35rem;
+  align-content: start;
+}
+
 .about-summary-card,
 .timeline-card {
   background: var(--surface);
@@ -1101,6 +1107,8 @@ button:focus-visible,
   color: var(--ink-soft);
   font-size: 0.94rem;
 }
+
+#about-bio { white-space: pre-line; }
 
 .about-meta {
   display: grid;

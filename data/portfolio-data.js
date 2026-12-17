@@ -47,24 +47,31 @@ window.PORTFOLIO_DATA = {
 
   about: {
     bio: {
-      fr: "Développeur junior en reconversion après 20 ans dans l'automobile, dont plus de 5 ans comme responsable d'atelier carrosserie. Je définis le besoin, je développe avec l'aide de l'IA et je vérifie tout par des tests : 2 logiciels Windows livrés, une application web en bêta privée, un agent IA actif et 1 257 tests automatisés. Formation intensive de 3 mois à partir de janvier 2027.",
-      en: "Junior developer changing careers after 20 years in the automotive industry, including more than 5 years as a bodyshop manager. I define the need, build with the help of AI and check everything with tests: 2 Windows apps shipped, a web app in private beta, a live AI agent and 1,257 automated tests. 3-month intensive training course from January 2027."
+      fr: "J'ai passé 20 ans dans l'automobile, dont plus de 5 comme responsable d'atelier carrosserie. J'y ai appris à gérer une équipe et à comprendre ce que veut vraiment un client. Et à garder mon calme quand il faut finir à temps.\n\nAujourd'hui, je me reconvertis dans le développement, parce que j'adore créer des choses utiles et aller jusqu'au bout. J'ai déjà livré deux logiciels Windows, et mon application web est en bêta privée. Je travaille avec l'aide de l'IA, et je teste tout. En janvier 2027, j'entre au Wagon pour trois mois de formation intensive.",
+      en: "I spent 20 years in the automotive industry, more than 5 of them as a bodyshop manager. I learned how to run a team and how to work out what a customer really wants. And how to stay calm when a job has to be finished on time.\n\nNow I'm moving into software development, because I love making useful things and seeing them through. I've already shipped two Windows apps, and my web app is in private beta. I work with the help of AI, and I test everything. In January 2027, I start a three-month intensive course at Le Wagon."
     },
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "20 ans automobile, dont plus de 5 ans responsable d'atelier carrosserie", en: "20 years in automotive, including 5+ years as bodyshop manager" } },
-      { label: { fr: "Formation", en: "Training" }, value: { fr: "Software et IA, niveau 6 — Le Wagon (janv. – mars 2027)", en: "Software & AI, level 6 — Le Wagon (Jan – Mar 2027)" } },
       { label: { fr: "Langues", en: "Languages" }, value: { fr: "Français : langue maternelle · Anglais : B2", en: "French: native · English: B2" } },
       { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 1 257 tests automatisés", en: "Guided AI · 1,257 automated tests" } },
       { label: { fr: "Recherche", en: "Looking for" }, value: { fr: "Poste junior dès avril 2027 · Nantes 40 km · Télétravail 1 jour/semaine", en: "Junior role from April 2027 · Nantes area · Remote 1 day/week" } }
     ],
-    timeline: [
+    diplomas: [
       {
-        period: { fr: "Une quinzaine d'années", en: "About 15 years" },
-        title: { fr: "Carrossier-peintre", en: "Car body repairer and painter" },
+        period: { fr: "Janv. – mars 2027", en: "Jan – Mar 2027" },
+        title: { fr: "Formation Software et IA, niveau 6 — Le Wagon", en: "Software & AI training, level 6 — Le Wagon" },
         desc: {
-          fr: "Plusieurs postes en carrosserie et peinture, dont 1 à 2 ans comme réceptionnaire SAV automobile.",
-          en: "Several body repair and paint positions, including 1 to 2 years as an automotive service advisor."
+          fr: "Trois mois intensifs pour consolider les fondamentaux, avec l'automatisation en ligne de mire. Disponible dès avril 2027.",
+          en: "Three intensive months to strengthen the fundamentals, with a focus on automation. Available from April 2027."
+        }
+      },
+      {
+        period: { fr: "2014", en: "2014" },
+        title: { fr: "Certificat général en marketing, communication, vente et relations publiques — SAWI", en: "General certificate in marketing, communication, sales and public relations — SAWI" },
+        desc: {
+          fr: "École suisse.",
+          en: "Swiss school."
         }
       },
       {
@@ -73,6 +80,16 @@ window.PORTFOLIO_DATA = {
         desc: {
           fr: "Diplôme obtenu au Cercap, à Dinan.",
           en: "French trade diploma, earned at Cercap in Dinan."
+        }
+      }
+    ],
+    timeline: [
+      {
+        period: { fr: "Une quinzaine d'années", en: "About 15 years" },
+        title: { fr: "Carrossier-peintre", en: "Car body repairer and painter" },
+        desc: {
+          fr: "Plusieurs postes en carrosserie et peinture, dont 1 à 2 ans comme réceptionnaire SAV automobile.",
+          en: "Several body repair and paint positions, including 1 to 2 years as an automotive service advisor."
         }
       },
       {
@@ -116,14 +133,6 @@ window.PORTFOLIO_DATA = {
         }
       },
       {
-        period: { fr: "Janv. – mars 2027", en: "Jan – Mar 2027" },
-        title: { fr: "Formation Software et IA, niveau 6 — Le Wagon", en: "Software & AI training, level 6 — Le Wagon" },
-        desc: {
-          fr: "Trois mois intensifs pour consolider les fondamentaux, avec l'automatisation en ligne de mire. Disponible dès avril 2027.",
-          en: "Three intensive months to strengthen the fundamentals, with a focus on automation. Available from April 2027."
-        }
-      },
-      {
         period: { fr: "2027 — Prochaine étape", en: "2027 — Next step" },
         title: { fr: "Hermes, agent IA local sur mon NAS", en: "Hermes, a local AI agent on my NAS" },
         desc: {
@@ -158,6 +167,7 @@ window.PORTFOLIO_DATA = {
       "about.title": "À propos & parcours",
       "about.desc": "Présentation synthétique, repères clés et accès au CV PDF.",
       "about.profileTitle": "Profil",
+      "about.diplomasTitle": "Diplômes & formations",
       "about.timelineTitle": "Repères & réalisations",
       "contact.eyebrow": "CONTACT",
       "contact.title": "Vous recrutez un développeur junior ?",
@@ -221,6 +231,7 @@ window.PORTFOLIO_DATA = {
       "about.title": "About & background",
       "about.desc": "Quick overview, key milestones and PDF resume access.",
       "about.profileTitle": "Profile",
+      "about.diplomasTitle": "Degrees & training",
       "about.timelineTitle": "Milestones & builds",
       "contact.eyebrow": "CONTACT",
       "contact.title": "Hiring a junior developer?",
@@ -678,6 +689,13 @@ window.PORTFOLIO_DATA = {
           caption: {
             fr: "Tableau de bord Situation (design Aurore, sombre) — barre unique, recherche Ctrl K, patrimoine total, gain, patrimoine net, TRI, loyers SCPI et répartitions",
             en: "Overview dashboard (Aurora design, dark) — single-bar header, Ctrl K search, total wealth, gain, net worth, IRR, REIT income and allocations"
+          }
+        },
+        {
+          src: "assets/patristats/11-demo-retrait.jpg",
+          caption: {
+            fr: "Démo publique sans compte (données fictives) — « Et si je retire 1 000 € ? » : impôt estimé et somme reçue, compte par compte",
+            en: "Public demo, no account needed (fictional data) — “What if I withdraw €1,000?”: estimated tax and amount received, account by account"
           }
         },
         {

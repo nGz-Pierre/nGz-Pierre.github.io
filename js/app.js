@@ -494,7 +494,7 @@
       .join("");
     document.getElementById("about-cv-slot").innerHTML = renderCvButtonHtml("btn-primary", true);
 
-    document.getElementById("timeline-list").innerHTML = (ab.timeline || [])
+    const timelineHtml = (items) => (items || [])
       .map(
         (item) => `
       <li class="timeline-item">
@@ -504,6 +504,8 @@
       </li>`
       )
       .join("");
+    document.getElementById("diplomas-list").innerHTML = timelineHtml(ab.diplomas);
+    document.getElementById("timeline-list").innerHTML = timelineHtml(ab.timeline);
   }
 
   function renderContact() {
