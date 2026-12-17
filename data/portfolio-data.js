@@ -5,8 +5,8 @@ window.PORTFOLIO_DATA = {
     email: "pierre.centermail@gmail.com",
     githubUrl: "https://github.com/nGz-Pierre",
     linkedinUrl: "https://www.linkedin.com/in/pierre-esnee-90884497/",
-    // Dépose ton CV dans assets/CV-Pierre-Esnee.pdf puis renseigne "assets/CV-Pierre-Esnee.pdf" ici :
-    cvUrl: "",
+    // Laisser vide pour masquer le bouton de téléchargement :
+    cvUrl: "assets/CV-Pierre-Esnee.pdf",
     helloPrefix: {
       fr: "Bonjour",
       en: "Hello"
@@ -96,8 +96,8 @@ window.PORTFOLIO_DATA = {
         period: { fr: "Plus de 5 ans", en: "More than 5 years" },
         title: { fr: "Responsable d'atelier carrosserie — plusieurs entreprises", en: "Bodyshop manager — several companies" },
         desc: {
-          fr: "Gestion d'équipe, dossiers complexes (sinistres, assurances, experts), qualité et délais.",
-          en: "Team management, complex cases (claims, insurers, appraisers), quality and deadlines."
+          fr: "Je gérais l'équipe, les clients et le planning, avec des dossiers parfois complexes entre sinistres, assurances et experts. Il fallait tenir la qualité et les délais. Logiciels utilisés : Alpha2A et Citroën Service Box (DMS), Alpha2C (facturation), DIVA et Qapter (chiffrage), Alphapix et Phototel.",
+          en: "I managed the team, the customers and the schedule, with sometimes complex cases involving claims, insurers and appraisers. Quality and deadlines both had to be met. Software used: Alpha2A and Citroën Service Box (DMS), Alpha2C (invoicing), DIVA and Qapter (repair estimates), Alphapix and Phototel."
         }
       },
       {
