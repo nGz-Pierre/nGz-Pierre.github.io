@@ -8,8 +8,8 @@ window.PORTFOLIO_DATA = {
     // Dépose ton CV dans assets/CV-Pierre-Esnee.pdf puis renseigne "assets/CV-Pierre-Esnee.pdf" ici :
     cvUrl: "",
     helloPrefix: {
-      fr: "Bonjour, je suis",
-      en: "Hello, I am"
+      fr: "Bonjour",
+      en: "Hello"
     },
     availability: {
       fr: "Poste junior dès avril 2027 · Nantes (40 km max) · Télétravail 1 jour/semaine",
@@ -40,29 +40,47 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — un utilitaire Windows, un logiciel de sauvegarde chiffrée et une application web de suivi de patrimoine — avec une architecture claire, une attention constante à la sécurité et 1 241 tests automatisés.",
-      en: "I build practical end-to-end applications — a Windows utility, an encrypted backup tool and a wealth-tracking web app — with a clear architecture, a constant focus on security and 1,241 automated tests."
+      fr: "Je conçois des applications utiles de bout en bout — un utilitaire Windows, un logiciel de sauvegarde chiffrée et une application web de suivi de patrimoine — avec une architecture claire, une attention constante à la sécurité et 1 257 tests automatisés.",
+      en: "I build practical end-to-end applications — a Windows utility, an encrypted backup tool and a wealth-tracking web app — with a clear architecture, a constant focus on security and 1,257 automated tests."
     }
   },
 
   about: {
     bio: {
-      fr: "Issu de l'automobile depuis 20 ans, la technique et les métiers de l'artisanat, ça me connaît — dont environ 5 ans comme responsable d'atelier carrosserie (management d'équipe, dossiers complexes, relation clients/experts/assurances). En reconversion, j'apporte cette rigueur au logiciel : je définis le besoin, je développe avec l'aide de l'IA et je vérifie tout par des tests. Après deux logiciels Windows livrés, une application web en bêta privée et mes premières automatisations n8n, je suis une formation intensive de 3 mois à partir de janvier 2027 pour consolider mes bases.",
-      en: "With 20 years in the automotive industry, hands-on technical work and skilled trades are second nature to me — including ~5 years managing a bodyshop workshop (team leadership, complex claims, customer/insurer/appraiser relations). Now changing careers, I bring that rigor to software: I define the need, build with the help of AI and check everything with tests. After shipping two Windows apps, a web app in private beta and my first n8n automations, I start a 3-month intensive training course in January 2027 to strengthen my fundamentals."
+      fr: "Développeur junior en reconversion après 20 ans dans l'automobile, dont plus de 5 ans comme responsable d'atelier carrosserie. Je définis le besoin, je développe avec l'aide de l'IA et je vérifie tout par des tests : 2 logiciels Windows livrés, une application web en bêta privée, un agent IA actif et 1 257 tests automatisés. Formation intensive de 3 mois à partir de janvier 2027.",
+      en: "Junior developer changing careers after 20 years in the automotive industry, including more than 5 years as a bodyshop manager. I define the need, build with the help of AI and check everything with tests: 2 Windows apps shipped, a web app in private beta, a live AI agent and 1,257 automated tests. 3-month intensive training course from January 2027."
     },
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
-      { label: { fr: "Parcours", en: "Background" }, value: { fr: "20 ans automobile (dont ~5 ans resp. carrosserie) · Formation intensive de 3 mois (janv. 2027)", en: "20 yrs automotive (~5 yrs bodyshop manager) · 3-month intensive training (Jan 2027)" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 1 241 tests automatisés", en: "Guided AI · 1,241 automated tests" } },
+      { label: { fr: "Parcours", en: "Background" }, value: { fr: "20 ans automobile, dont plus de 5 ans responsable d'atelier carrosserie", en: "20 years in automotive, including 5+ years as bodyshop manager" } },
+      { label: { fr: "Formation", en: "Training" }, value: { fr: "Software et IA, niveau 6 — Le Wagon (janv. – mars 2027)", en: "Software & AI, level 6 — Le Wagon (Jan – Mar 2027)" } },
+      { label: { fr: "Langues", en: "Languages" }, value: { fr: "Français : langue maternelle · Anglais : B2", en: "French: native · English: B2" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 1 257 tests automatisés", en: "Guided AI · 1,257 automated tests" } },
       { label: { fr: "Recherche", en: "Looking for" }, value: { fr: "Poste junior dès avril 2027 · Nantes 40 km · Télétravail 1 jour/semaine", en: "Junior role from April 2027 · Nantes area · Remote 1 day/week" } }
     ],
     timeline: [
       {
-        period: { fr: "20 ans dans l'automobile", en: "20 years in automotive" },
-        title: { fr: "Technique, artisanat et ~5 ans responsable carrosserie", en: "Technical trades & ~5 years as Bodyshop Manager" },
+        period: { fr: "Une quinzaine d'années", en: "About 15 years" },
+        title: { fr: "Carrossier-peintre", en: "Car body repairer and painter" },
         desc: {
-          fr: "20 ans d'expérience terrain dans la technique et les métiers de l'artisanat, dont ~5 ans en management d'atelier carrosserie : gestion d'équipe, dossiers complexes (sinistres, assurances, experts), qualité et délais.",
-          en: "20 years of hands-on technical and skilled-trade experience, including ~5 years running a bodyshop workshop: team management, complex cases (claims, insurers, appraisers), quality and deadlines."
+          fr: "Plusieurs postes en carrosserie et peinture, dont 1 à 2 ans comme réceptionnaire SAV automobile.",
+          en: "Several body repair and paint positions, including 1 to 2 years as an automotive service advisor."
+        }
+      },
+      {
+        period: { fr: "2009", en: "2009" },
+        title: { fr: "BMS Carrosserie-peinture, option gestion d'entreprise", en: "BMS in body repair and painting, business management option" },
+        desc: {
+          fr: "Diplôme obtenu au Cercap, à Dinan.",
+          en: "French trade diploma, earned at Cercap in Dinan."
+        }
+      },
+      {
+        period: { fr: "Plus de 5 ans", en: "More than 5 years" },
+        title: { fr: "Responsable d'atelier carrosserie — plusieurs entreprises", en: "Bodyshop manager — several companies" },
+        desc: {
+          fr: "Gestion d'équipe, dossiers complexes (sinistres, assurances, experts), qualité et délais.",
+          en: "Team management, complex cases (claims, insurers, appraisers), quality and deadlines."
         }
       },
       {
@@ -74,11 +92,11 @@ window.PORTFOLIO_DATA = {
         }
       },
       {
-        period: { fr: "2026 — Bêta privée", en: "2026 — Private Beta" },
+        period: { fr: "Depuis le 30/11/2026 — Bêta privée", en: "Since 30 Nov 2026 — Private beta" },
         title: { fr: "Patristats — suivi de patrimoine en ligne", en: "Patristats — online wealth tracker" },
         desc: {
-          fr: "Application web en bêta privée, avec un mode Débutant pour qui n'a jamais investi. 458 tests.",
-          en: "Web app in private beta, with a Beginner mode for first-time investors. 458 tests."
+          fr: "Application web en bêta privée, avec un mode Débutant pour qui n'a jamais investi. 474 tests.",
+          en: "Web app in private beta, with a Beginner mode for first-time investors. 474 tests."
         }
       },
       {
@@ -98,8 +116,8 @@ window.PORTFOLIO_DATA = {
         }
       },
       {
-        period: { fr: "Janvier 2027", en: "January 2027" },
-        title: { fr: "Formation intensive de 3 mois", en: "3-month intensive training" },
+        period: { fr: "Janv. – mars 2027", en: "Jan – Mar 2027" },
+        title: { fr: "Formation Software et IA, niveau 6 — Le Wagon", en: "Software & AI training, level 6 — Le Wagon" },
         desc: {
           fr: "Trois mois intensifs pour consolider les fondamentaux, avec l'automatisation en ligne de mire. Disponible dès avril 2027.",
           en: "Three intensive months to strengthen the fundamentals, with a focus on automation. Available from April 2027."
@@ -107,10 +125,10 @@ window.PORTFOLIO_DATA = {
       },
       {
         period: { fr: "2027 — Prochaine étape", en: "2027 — Next step" },
-        title: { fr: "Orchestrateur Hermes sur VPS", en: "Hermes orchestrator on a VPS" },
+        title: { fr: "Hermes, agent IA local sur mon NAS", en: "Hermes, a local AI agent on my NAS" },
         desc: {
-          fr: "Un agent principal auto-hébergé et des sous-agents spécialisés, reliés à n8n et Notion, toujours sous validation humaine.",
-          en: "A self-hosted main agent with specialized sub-agents, connected to n8n and Notion, always under human approval."
+          fr: "Un agent 100 % local pour mes documents confidentiels, à commencer par leur classement, toujours sous ma validation.",
+          en: "A fully local agent for my confidential documents, starting with filing them, always under my approval."
         }
       }
     ]
@@ -151,6 +169,7 @@ window.PORTFOLIO_DATA = {
       "btn.gallery": "Captures",
       "btn.source": "Code source",
       "btn.demo": "Démo en ligne ↗",
+      "btn.demoSoon": "Démo — bientôt en ligne",
       "btn.cvDownload": "Télécharger le CV (PDF)",
       "btn.cvSoon": "CV PDF — sur demande / bientôt en ligne",
       "btn.copyEmail": "Copier l'adresse e-mail",
@@ -213,6 +232,7 @@ window.PORTFOLIO_DATA = {
       "btn.gallery": "Screenshots",
       "btn.source": "Source code",
       "btn.demo": "Live demo ↗",
+      "btn.demoSoon": "Demo — coming soon",
       "btn.cvDownload": "Download Resume (PDF)",
       "btn.cvSoon": "PDF Resume — on request / coming soon",
       "btn.copyEmail": "Copy email",
@@ -265,10 +285,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "1 241 tests automatisés et transparence", en: "1,241 Automated Tests & Transparency" },
+      title: { fr: "1 257 tests automatisés et transparence", en: "1,257 Automated Tests & Transparency" },
       desc: {
-        fr: "1 241 tests relancés à chaque modification : 783 sur les logiciels Windows (xUnit) et 458 sur Patristats (Vitest et Playwright, dont 17 parcours utilisateur complets). En toute transparence : les audits de sécurité cités sur ce site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.",
-        en: "1,241 tests rerun on every change: 783 on the Windows apps (xUnit) and 458 on Patristats (Vitest and Playwright, including 17 full user journeys). To be transparent: the security audits mentioned on this site were carried out with AI (Anthropic's Claude Security skill), with no external human audit yet."
+        fr: "1 257 tests relancés à chaque modification : 783 sur les logiciels Windows (xUnit) et 474 sur Patristats (Vitest et Playwright, dont 19 parcours utilisateur complets). En toute transparence : les audits de sécurité cités sur ce site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.",
+        en: "1,257 tests rerun on every change: 783 on the Windows apps (xUnit) and 474 on Patristats (Vitest and Playwright, including 19 full user journeys). To be transparent: the security audits mentioned on this site were carried out with AI (Anthropic's Claude Security skill), with no external human audit yet."
       }
     },
     {
@@ -321,7 +341,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Automatisation, qualité et sécurité", en: "Automation, Quality & Security" },
       items: [
-        { fr: "Tests automatisés : xUnit, Vitest, Playwright (1 241 tests)", en: "Automated tests: xUnit, Vitest, Playwright (1,241 tests)" },
+        { fr: "Tests automatisés : xUnit, Vitest, Playwright (1 257 tests)", en: "Automated tests: xUnit, Vitest, Playwright (1,257 tests)" },
         { fr: "Automatisations n8n et agents IA sous validation humaine", en: "n8n workflows & human-approved AI agents" },
         { fr: "Bonnes pratiques de sécurité web (OWASP) et RGPD", en: "Web security basics (OWASP) & GDPR" },
         { fr: "Git et intégration continue GitHub", en: "Git & GitHub CI" },
@@ -463,14 +483,14 @@ window.PORTFOLIO_DATA = {
         },
         security: {
           fr: [
-            "Protection contre le détournement de DLL : l'application ne charge que les DLL du dossier système de Windows et lance chaque programme par son chemin complet.",
+            "Protection contre le détournement de DLL : l'application ne charge que les DLL du dossier système de Windows et lance chaque programme par son chemin complet. Avant toute opération administrateur, elle vérifie que le fichier de commandes n'a pas été modifié.",
             "Exemples de bugs trouvés en relecture : une structure mal alignée en 64 bits, un accès simultané à la bibliothèque NVIDIA, un caractère invisible qui désactivait en silence le nettoyage de Windows Update et un disque défaillant affiché « Sain ».",
             "Garde-fou avant suppression des doublons : écarte tout fichier modifié depuis l'analyse, devenu la dernière copie, ou utilisé par un raccourci, le démarrage ou un logiciel installé ; dossiers système bloqués.",
             "Services Windows : seuls 22 services connus peuvent être modifiés, plus de 80 services vitaux (mises à jour, sécurité, réseau, Bluetooth, son) sont protégés, jamais de mode « Désactivé », et l'état d'origine est sauvegardé avant tout changement.",
             "Écriture des fichiers sans risque de corruption (fichier temporaire puis remplacement) et 109 tests unitaires."
           ],
           en: [
-            "Protection against DLL hijacking: the app only loads DLLs from the Windows system folder and starts every program by its full path.",
+            "Protection against DLL hijacking: the app only loads DLLs from the Windows system folder and starts every program by its full path. Before any administrator operation, it checks that the command file has not been tampered with.",
             "Bugs caught in review: a misaligned 64-bit structure, concurrent access to the NVIDIA library, an invisible character that silently disabled the Windows Update cleanup and a failing disk shown as “Healthy”.",
             "Duplicate deletion safety guard: skips any file modified since the scan, left as the last copy, or used by a shortcut, startup entry or installed software; system folders are blocked.",
             "Windows services: only 22 known services can be changed, 80+ vital services (updates, security, network, Bluetooth, audio) are protected, never Disabled, and the original state is saved before any change.",
@@ -503,14 +523,14 @@ window.PORTFOLIO_DATA = {
       highlights: {
         fr: [
           "Mode veille discret : détecte le branchement du disque externe et lance la sauvegarde si la dernière date de plus de 3 jours (rappel à 7 jours)",
-          "Sauvegarde quotidienne vers Google Drive (20 h, rattrapée au démarrage si le PC était éteint), avec un plafond d'espace pour ne jamais bloquer Gmail",
+          "Sauvegarde quotidienne vers Google Drive (20 h, rattrapée au démarrage si le PC était éteint) : l'application contrôle que les fichiers sont bien partis chez Google, avec un plafond d'espace pour ne jamais bloquer Gmail",
           "Protection anti-rançongiciel : si beaucoup de fichiers sont renommés, chiffrés ou supprimés d'un coup, le nettoyage des anciennes sauvegardes est suspendu",
           "Restauration guidée vers un dossier neuf, archives du disque vérifiées et journaux intégrés",
           "Audit de sécurité : aucune faille critique, élevée ou moyenne ; 3 points faibles corrigés et testés ; 674 tests"
         ],
         en: [
           "Silent watch mode: detects when the external drive is plugged in and backs up if the last backup is over 3 days old (reminder at 7 days)",
-          "Daily Google Drive backup (8 PM, caught up at startup if the PC was off), with a space cap so Gmail is never blocked",
+          "Daily Google Drive backup (8 PM, caught up at startup if the PC was off): the app checks that files really reached Google, with a space cap so Gmail is never blocked",
           "Ransomware protection: if many files are renamed, encrypted or deleted at once, cleanup of old backups is paused",
           "Guided restore to a fresh folder, verified disk archives and built-in logs",
           "Security audit: no critical, high or medium issue; 3 low findings fixed and tested; 674 tests"
@@ -587,13 +607,13 @@ window.PORTFOLIO_DATA = {
           fr: [
             "Mot de passe de sauvegarde généré automatiquement, protégé par Windows (DPAPI) et jamais écrit dans les fichiers de configuration, les journaux ou les rapports.",
             "Audit de sécurité : aucune faille critique, élevée ou moyenne, 3 points faibles, tous corrigés et couverts par des tests (meilleure détection des rançongiciels, protection contre les raccourcis piégés lors de la restauration).",
-            "Règles anti-perte : l'application n'affiche « Protégé » qu'une fois la fiche de secours confirmée (KeePassXC ou papier), la dernière sauvegarde n'est jamais supprimée et la restauration se fait toujours dans un dossier neuf.",
+            "Règles anti-perte : l'application n'affiche « Protégé » qu'une fois la fiche de secours confirmée (KeePassXC ou papier), la dernière sauvegarde n'est jamais supprimée et la restauration se fait toujours dans un dossier neuf. Chaque copie est jugée séparément : une copie saine ne cache jamais une copie abîmée.",
             "674 tests verts couvrant la lecture des résultats de restic, l'intégration avec le vrai restic, le quota Google Drive, le branchement USB et les correctifs d'audit."
           ],
           en: [
             "Backup password generated automatically, protected by Windows (DPAPI) and never written to config files, logs or reports.",
             "Security audit: no critical, high or medium issue, 3 low findings, all fixed and covered by tests (better ransomware detection, protection against booby-trapped shortcuts during restore).",
-            "Anti-loss rules: the app only shows “Protected” once the recovery sheet is confirmed (KeePassXC or paper), the latest backup is never deleted and restores always go to a fresh folder.",
+            "Anti-loss rules: the app only shows “Protected” once the recovery sheet is confirmed (KeePassXC or paper), the latest backup is never deleted and restores always go to a fresh folder. Each copy is judged on its own: a healthy copy never hides a damaged one.",
             "674 passing tests covering restic output parsing, integration with the real restic, Google Drive quota, USB plug-in and audit fixes."
           ]
         }
@@ -609,7 +629,8 @@ window.PORTFOLIO_DATA = {
       version: { fr: "Bêta V1.5", en: "Beta V1.5" },
       year: "2026",
       repoUrl: "",
-      demoUrl: "",
+      demoUrl: "", // Adresse de la démo à mettre ici : le bouton « bientôt » devient alors un lien
+      demoSoon: true,
       name: {
         fr: "Patristats V1.5",
         en: "Patristats V1.5"
@@ -627,23 +648,25 @@ window.PORTFOLIO_DATA = {
           "Assurance-vie détaillée : part fonds euros / UC, supports avec plus-values et frais, arbitrages et rachats partiels en une opération",
           "SCPI et non coté : valorisation au prix de retrait, loyers perçus ou estimés, et mise à jour automatique chaque semaine de 17 actifs non cotés par un workflow n8n",
           "Crédits et SCPI au plus juste : capital restant dû recalculé chaque jour, délai de jouissance des parts et pénalité de sortie indicative",
+          "Impôt estimé d'un retrait, compte par compte : règles, taux, sources et limites expliqués sur une page publique, et rappel 90 jours avant les 5 ans d'un PEA ou les 8 ans d'une assurance-vie",
           "Partage du patrimoine en lecture seule (invitation nominative, accès révocable) et 3 designs dont « Aurore » (effet verre et halo animé)",
           "Performance, diagnostic, simulateurs fiscalité et retraite, profil de risque indicatif, répartition cœur / satellite et investissement programmé par compte ou famille d'actifs",
-          "Sécurité : double authentification, données de chaque utilisateur isolées en base, sauvegardes chiffrées, suivi des erreurs et 458 tests, dont 17 parcours complets",
+          "Sécurité : double authentification, données de chaque utilisateur isolées en base, sauvegardes chiffrées, suivi des erreurs et 474 tests, dont 19 parcours complets",
           "Mode Débutant pour qui n’a jamais investi : parcours en 5 étapes, chiffres expliqués en phrases, 8 fiches pédagogiques et simulateur d’épargne avec inflation, sans jamais donner de conseil financier ; ergonomie mobile repensée au doigt (bouton ＋, formulaires plein écran, pages repliables)"
         ],
         en: [
           "Detailed life insurance: euro fund vs unit-linked split, holdings with gains and fees, one-step switches and partial surrenders",
           "SCPI & unlisted assets: withdrawal-price valuation, received or estimated rental income, and a weekly n8n workflow updating 17 unlisted assets",
           "Accurate loans and SCPI: outstanding balance recalculated daily, waiting period before new shares earn income and indicative exit penalty",
+          "Estimated tax on a withdrawal, account by account: rules, rates, sources and limits explained on a public page, plus a reminder 90 days before a PEA turns 5 or a life insurance policy turns 8",
           "Read-only portfolio sharing (named invite, revocable access) and 3 designs including “Aurora” (glass effect and animated glow)",
           "Performance, diagnostics, French tax & retirement simulators, indicative risk profile, core / satellite split and scheduled investing by account or asset family",
-          "Security: two-factor authentication, per-user data isolation in the database, encrypted backups, error tracking and 458 tests, including 17 full user journeys",
+          "Security: two-factor authentication, per-user data isolation in the database, encrypted backups, error tracking and 474 tests, including 19 full user journeys",
           "Beginner mode for first-time investors: 5-step guided journey, figures explained in plain sentences, 8 learning sheets and a savings simulator with inflation, never giving financial advice; mobile UX redesigned for touch (＋ button, full-screen forms, collapsible pages)"
         ]
       },
       kpis: [
-        { value: "458", label: { fr: "Tests automatisés", en: "Automated tests" } },
+        { value: "474", label: { fr: "Tests automatisés", en: "Automated tests" } },
         { value: "9", label: { fr: "Enveloppes FR", en: "Tax wrappers" } },
         { value: "17", label: { fr: "Non cotés n8n", en: "n8n unlisted" } },
         { value: "10", label: { fr: "Tables + RLS", en: "Tables + RLS" } }
@@ -727,8 +750,8 @@ window.PORTFOLIO_DATA = {
           en: "Tracking a diversified French portfolio (savings, PEA, life insurance, PER, PEE, brokerage, REITs, crypto) usually means fragile spreadsheets or paid aggregators with flaky bank sync and oversimplified tax/fee modeling."
         },
         solution: {
-          fr: "Bêta privée en ligne depuis le 30/11/2026, hébergée en Europe, avec des testeurs invités. L'application (Next.js, Prisma, PostgreSQL) combine un mode Débutant pédagogique, un mode Expert (performance, diagnostic, import CSV, fiscalité et retraite, investissement programmé en 1 clic, rapport PDF, espace RGPD) et une mise à jour hebdomadaire des actifs non cotés par n8n.",
-          en: "Private beta live since 30 Nov 2026, hosted in Europe, with invited testers. The app (Next.js, Prisma, PostgreSQL) combines a guided Beginner mode, an Expert mode (performance, diagnostics, CSV import, tax & retirement, 1-click scheduled investing, PDF report, GDPR area) and a weekly n8n update of unlisted assets."
+          fr: "Bêta privée en ligne depuis le 30/11/2026, hébergée en Europe, avec des testeurs invités et une démo publique sans compte (données fictives). L'application (Next.js, Prisma, PostgreSQL) combine un mode Débutant pédagogique, un mode Expert (performance, diagnostic, import CSV, fiscalité et retraite, investissement programmé en 1 clic, rapport PDF, espace RGPD) et une mise à jour hebdomadaire des actifs non cotés par n8n.",
+          en: "Private beta live since 30 Nov 2026, hosted in Europe, with invited testers and a public demo that needs no account (fictional data). The app (Next.js, Prisma, PostgreSQL) combines a guided Beginner mode, an Expert mode (performance, diagnostics, CSV import, tax & retirement, 1-click scheduled investing, PDF report, GDPR area) and a weekly n8n update of unlisted assets."
         },
         architecture: {
           fr: [
@@ -749,13 +772,13 @@ window.PORTFOLIO_DATA = {
             "Connexion protégée : double authentification (code exigé dès qu'elle est activée), contrôle anti-robot à l'inscription, cookies de session sécurisés, blocage après trop de tentatives et en-têtes de sécurité du navigateur.",
             "Exemples de corrections après relecture : prix en pence de la Bourse de Londres bien convertis, lignes CSV en devise étrangère refusées, protection contre les formules piégées dans les exports CSV, effacement des données locales à la déconnexion.",
             "Exploitation et RGPD : sauvegardes chiffrées chaque semaine avec alerte en cas d'échec, restauration complète essayée (connexion et double authentification comprises), suivi des erreurs hébergé en Europe et espace /profil pour exporter ou supprimer ses données.",
-            "441 tests unitaires, 17 parcours complets automatisés (inscription, double authentification, opérations, import CSV, restauration) et tests d'isolation des données entre utilisateurs, plus une recherche automatique de secrets et de failles dans le code (Gitleaks, Semgrep). 6 audits : sécurité, calculs, ergonomie, accessibilité et ouverture au public."
+            "455 tests unitaires, 19 parcours complets automatisés (inscription, double authentification, opérations, import CSV, restauration) et tests d'isolation des données entre utilisateurs, plus une recherche automatique de secrets et de failles dans le code (Gitleaks, Semgrep). 6 audits : sécurité, calculs, ergonomie, accessibilité et ouverture au public."
           ],
           en: [
             "Protected sign-in: two-factor authentication (code required once enabled), anti-bot check at sign-up, secure session cookies, lockout after too many attempts and browser security headers.",
             "Fixes found in review: London Stock Exchange pence prices converted correctly, foreign-currency CSV rows rejected, protection against formula injection in CSV exports, local data wiped on sign-out.",
             "Operations & GDPR: weekly encrypted backups with failure alerts, full restore tested (sign-in and two-factor included), error tracking hosted in Europe and a /profil area to export or delete your data.",
-            "441 unit tests, 17 automated full journeys (sign-up, two-factor authentication, transactions, CSV import, restore) and data-isolation tests between users, plus automatic scans for secrets and vulnerabilities in the code (Gitleaks, Semgrep). 6 audits: security, calculations, UX, accessibility and public launch."
+            "455 unit tests, 19 automated full journeys (sign-up, two-factor authentication, transactions, CSV import, restore) and data-isolation tests between users, plus automatic scans for secrets and vulnerabilities in the code (Gitleaks, Semgrep). 6 audits: security, calculations, UX, accessibility and public launch."
           ]
         }
       }
@@ -767,7 +790,7 @@ window.PORTFOLIO_DATA = {
         en: "Between several inboxes, a calendar and parallel projects, I was losing time on repetitive tasks. I am building AI agents step by step to take that work over, while always keeping the final say: nothing is sent, forwarded or deleted without my approval."
       },
       status: "upcoming",
-      version: { fr: "Agent Mails actif · Orchestrateur en préparation", en: "Email Agent live · Orchestrator in progress" },
+      version: { fr: "Agent Mails actif · Hermes local en préparation", en: "Email Agent live · Local Hermes in progress" },
       year: "2026",
       repoUrl: "",
       demoUrl: "",
@@ -776,16 +799,16 @@ window.PORTFOLIO_DATA = {
         en: "AI Agents Suite (Human-in-the-Loop)"
       },
       summary: {
-        fr: "Aujourd'hui : un Agent Mails actif qui regroupe mes boîtes Gmail et Hotmail, trie par libellés, résume, prépare des brouillons de réponse et propose des créneaux dans l'agenda, toujours sous validation humaine et avec des garde-fous contre les instructions cachées dans les e-mails (prompt-injection). Prochaine étape : un agent principal Hermes, auto-hébergé sur un VPS, qui coordonne des sous-agents spécialisés (e-mails, prospection, réseaux sociaux et SEO), développe de nouvelles compétences au fil de l'usage et travaille avec mes outils : n8n pour les automatisations, Notion pour la mémoire et le suivi des tâches.",
-        en: "Today: a live Email Agent that consolidates my Gmail and Hotmail inboxes, sorts by labels, summarizes, drafts replies and suggests calendar slots, always under human approval and with safeguards against instructions hidden in emails (prompt injection). Next step: a main Hermes agent, self-hosted on a VPS, coordinating specialized sub-agents (email, prospecting, social media and SEO), learning new skills through use and working with my tools: n8n for automations, Notion for memory and task tracking."
+        fr: "Aujourd'hui : un Agent Mails actif qui regroupe mes boîtes Gmail et Hotmail, trie par libellés, résume, prépare des brouillons de réponse et propose des créneaux dans l'agenda, toujours sous validation humaine et avec des garde-fous contre les instructions cachées dans les e-mails (prompt-injection). Prochaine étape, en préparation : Hermes, un agent hébergé sur mon NAS, avec un modèle d'IA qui tournera sur mon PC. Il s'occupera de mes documents confidentiels, à commencer par leur classement, sans les envoyer à un service en ligne. Claude reste à part, pour les tâches plus complexes. Deux autres agents, prospection et réseaux sociaux / SEO, restent à cadrer.",
+        en: "Today: a live Email Agent that consolidates my Gmail and Hotmail inboxes, sorts by labels, summarizes, drafts replies and suggests calendar slots, always under human approval and with safeguards against instructions hidden in emails (prompt injection). Next step, in progress: Hermes, an agent hosted on my NAS, with an AI model that will run on my PC. It will handle my confidential documents, starting with filing them, without sending them to an online service. Claude stays separate, for more complex tasks. Two more agents, prospecting and social media / SEO, are still to be scoped."
       },
       stack: [
         "Claude",
         "Hermes Agent",
-        { fr: "VPS auto-hébergé", en: "Self-hosted VPS" },
-        "n8n",
-        "Notion",
-        "Gmail / Agenda / Drive",
+        { fr: "Modèle local (Ollama)", en: "Local model (Ollama)" },
+        { fr: "NAS auto-hébergé", en: "Self-hosted NAS" },
+        "Tailscale",
+        { fr: "Gmail / Agenda", en: "Gmail / Calendar" },
         { fr: "Validation humaine", en: "Human-in-the-Loop" },
         { fr: "Protection contre les instructions piégées", en: "Prompt-Injection Guard" }
       ]

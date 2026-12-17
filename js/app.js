@@ -221,12 +221,7 @@
       ? `${p.name} — Développeur junior .NET, web & automatisation`
       : `${p.name} — Junior .NET, Web & Automation Developer`;
 
-    // Construction DOM sûre sans innerHTML brut
-    const helloEl = document.getElementById("hero-hello");
-    helloEl.textContent = `${t(p.helloPrefix)} `;
-    const strongName = document.createElement("strong");
-    strongName.textContent = p.name;
-    helloEl.appendChild(strongName);
+    document.getElementById("hero-hello").textContent = t(p.helloPrefix);
 
     document.getElementById("hero-availability").textContent = t(p.availability);
 
@@ -364,7 +359,7 @@
           <div class="project-actions">
             ${proj.caseStudy ? `<button type="button" class="btn btn-primary js-open-case">${escapeHtml(ui("btn.caseStudy"))}</button>` : ""}
             ${shots.length ? `<button type="button" class="btn btn-secondary js-open-gallery">${escapeHtml(ui("btn.gallery"))} (${shots.length})</button>` : ""}
-            ${proj.demoUrl ? `<a class="btn btn-secondary" href="${escapeAttr(proj.demoUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ui("btn.demo"))}</a>` : ""}
+            ${proj.demoUrl ? `<a class="btn btn-secondary" href="${escapeAttr(proj.demoUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ui("btn.demo"))}</a>` : proj.demoSoon ? `<button type="button" class="btn btn-secondary is-pending" disabled>${escapeHtml(ui("btn.demoSoon"))}</button>` : ""}
             ${proj.repoUrl ? `<a class="btn btn-ghost" href="${escapeAttr(proj.repoUrl)}" target="_blank" rel="noopener noreferrer">${escapeHtml(ui("btn.source"))}</a>` : ""}
           </div>
         </div>
