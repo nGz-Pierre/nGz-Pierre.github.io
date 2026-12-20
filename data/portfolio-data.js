@@ -569,36 +569,36 @@ window.PORTFOLIO_DATA = {
         {
           src: "assets/sauvegardes/01-tableau-de-bord.png",
           caption: {
-            fr: "Écran principal (données de démonstration) — état de la protection en un coup d'œil et dernière sauvegarde de chaque destination",
-            en: "Main window (demo data) — protection status at a glance and latest backup for each destination"
+            fr: "Écran principal (données de démonstration) — cadran d'état, indice 3-2-1 en 24 segments et une carte par coffre : disque externe et Google Drive",
+            en: "Main window (demo data) — status dial, 24-segment 3-2-1 indicator and one card per vault: external drive and Google Drive"
           }
         },
         {
           src: "assets/sauvegardes/02-restauration.png",
           caption: {
-            fr: "Restauration guidée — choix de la destination, instantanés datés, arborescence sélective et cible toujours neuve",
-            en: "Guided restore — destination selector, dated snapshots, selective tree view and guaranteed fresh target folder"
+            fr: "Restauration guidée — choix du coffre et de la date, dossiers et fichiers à cocher, et toujours un nouveau dossier, jamais par-dessus vos fichiers",
+            en: "Guided restore — pick the vault and the date, tick folders and files, always into a new folder, never over your files"
           }
         },
         {
           src: "assets/sauvegardes/03-parametres.png",
           caption: {
-            fr: "Paramètres — gestion par onglets des dossiers par destination, horaires, exclusions, rétention, archives et fiche de secours",
-            en: "Settings — per-destination source folders, schedule, exclusions, retention, disk archives and recovery sheet"
+            fr: "Paramètres — dossiers, destinations, horaire, exclusions, conservation et fiche de secours ; chaque dossier choisit ses coffres",
+            en: "Settings — folders, destinations, schedule, exclusions, retention and recovery sheet; each folder picks its vaults"
           }
         },
         {
           src: "assets/sauvegardes/04-archives-coffre.png",
           caption: {
-            fr: "Archives du disque — mise en coffre chiffré (tag archive jamais purgé) et vérification intégrale sans jamais supprimer les originaux",
-            en: "Disk archives — encrypted vaulting (never-pruned archive tag) with full verification while never deleting originals"
+            fr: "Archives du disque — un ancien dossier mis en coffre chiffré puis vérifié : nombre, taille et date de chaque fichier, et 25 fichiers restaurés et comparés octet par octet. L'original n'est jamais supprimé par l'application",
+            en: "Disk archives — an old folder vaulted with encryption then verified: count, size and date of every file, and 25 files restored and compared byte by byte. The app never deletes the original"
           }
         },
         {
-          src: "assets/sauvegardes/05-assistant-demarrage.png",
+          src: "assets/sauvegardes/05-explications-survol.png",
           caption: {
-            fr: "Assistant de premier lancement — parcours en 5 étapes guidant dossiers, destinations, mot de passe DPAPI et fiche de secours",
-            en: "First-run setup wizard — 5-step flow guiding folders, destinations, DPAPI password setup and recovery sheet"
+            fr: "Explications au survol — chaque terme technique (règle du 3-2-1, AES-256, codes des coffres, état du disque) a sa bulle de quelques lignes",
+            en: "Hover explanations — every technical term (3-2-1 rule, AES-256, vault codes, drive status) has a short tooltip"
           }
         }
       ],
