@@ -40,8 +40,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — un utilitaire Windows, un logiciel de sauvegarde chiffrée, une application web de suivi de patrimoine et un tableau de bord pour NAS — avec une architecture claire, une attention constante à la sécurité et 1 581 tests automatisés.",
-      en: "I build practical end-to-end applications — a Windows utility, an encrypted backup tool, a wealth-tracking web app and a NAS dashboard — with a clear architecture, a constant focus on security and 1,581 automated tests."
+      fr: "Je crée les logiciels dont j'avais besoin : un outil d'entretien pour Windows, une sauvegarde chiffrée, une appli de suivi de patrimoine et un tableau de bord pour mon NAS. La sécurité passe en premier, et 1 581 tests automatisés vérifient que tout tient.",
+      en: "I build the software I needed myself: a Windows maintenance tool, an encrypted backup app, a wealth-tracking web app and a dashboard for my NAS. Security comes first, and 1,581 automated tests check that everything holds."
     }
   },
 
@@ -62,8 +62,8 @@ window.PORTFOLIO_DATA = {
         period: { fr: "Janv. – mars 2027", en: "Jan – Mar 2027" },
         title: { fr: "Formation Software et IA, niveau 6 — Le Wagon", en: "Software & AI training, level 6 — Le Wagon" },
         desc: {
-          fr: "Trois mois intensifs pour consolider les fondamentaux, avec l'automatisation en ligne de mire. Disponible dès avril 2027.",
-          en: "Three intensive months to strengthen the fundamentals, with a focus on automation. Available from April 2027."
+          fr: "Trois mois pour consolider les bases, surtout du côté de l'automatisation. Disponible dès avril 2027.",
+          en: "Three months to firm up the basics, mostly on the automation side. Available from April 2027."
         }
       },
       {
@@ -306,8 +306,8 @@ window.PORTFOLIO_DATA = {
       icon: "check",
       title: { fr: "1 581 tests automatisés et transparence", en: "1,581 Automated Tests & Transparency" },
       desc: {
-        fr: "1 581 tests relancés à chaque modification : 834 sur les logiciels Windows (xUnit), 474 sur Patristats (Vitest et Playwright, dont 19 parcours utilisateur complets) et 273 sur DashNAS (Python). En toute transparence : les audits de sécurité cités sur ce site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.",
-        en: "1,581 tests rerun on every change: 834 on the Windows apps (xUnit), 474 on Patristats (Vitest and Playwright, including 19 full user journeys) and 273 on DashNAS (Python). To be transparent: the security audits mentioned on this site were carried out with AI (Anthropic's Claude Security skill), with no external human audit yet."
+        fr: "1 581 tests relancés à chaque modification : 834 sur les logiciels Windows (xUnit), 474 sur Patristats (Vitest et Playwright, dont 19 parcours utilisateur complets) et 273 sur DashNAS (Python). Une précision : les audits de sécurité cités sur ce site ont été faits par une IA (skill Claude Security d'Anthropic), pas encore par un auditeur humain.",
+        en: "1,581 tests rerun on every change: 834 on the Windows apps (xUnit), 474 on Patristats (Vitest and Playwright, including 19 full user journeys) and 273 on DashNAS (Python). One caveat: the security audits mentioned on this site were done by AI (Anthropic's Claude Security skill), not yet by a human auditor."
       }
     },
     {
@@ -315,8 +315,8 @@ window.PORTFOLIO_DATA = {
       icon: "compass",
       title: { fr: "IA encadrée et cap sur l'automatisation", en: "Guided AI & Automation Focus" },
       desc: {
-        fr: "Je développe avec l'aide de l'IA, en toute transparence, mais chaque changement passe par une relecture, Git et des tests. Je l'applique déjà à des cas concrets (automatisations n8n, sauvegarde 3-2-1, agent e-mails) et je le complète par une formation intensive de 3 mois dès janvier 2027.",
-        en: "I build with the help of AI, openly, but every change goes through review, Git and tests. I already use it for real workflows (n8n automations, 3-2-1 backups, email agent) and I am adding a 3-month intensive training course from January 2027."
+        fr: "Je développe avec l'aide de l'IA et je ne m'en cache pas, mais chaque changement passe par une relecture, Git et des tests. Je m'en sers déjà pour des choses concrètes (automatisations n8n, sauvegarde 3-2-1, agent e-mails). En janvier 2027, j'ajoute 3 mois de formation intensive.",
+        en: "I build with AI and I don't hide it, but every change goes through review, Git and tests. I already use it for real things (n8n automations, 3-2-1 backups, an email agent). In January 2027, I'm adding a 3-month intensive course."
       }
     }
   ],
@@ -424,64 +424,64 @@ window.PORTFOLIO_DATA = {
         {
           src: "assets/opticlean/01-tableau-de-bord.jpg",
           caption: {
-            fr: "Tableau de bord (thème sombre) — processeur, mémoire et carte graphique en temps réel, bascule Disque | Réseau",
-            en: "Dashboard (dark theme) — real-time CPU, memory and graphics card, Disk | Network switcher"
+            fr: "Tableau de bord (thème sombre) : processeur, mémoire et carte graphique en temps réel, bascule Disque | Réseau",
+            en: "Dashboard (dark theme): real-time CPU, memory and graphics card, Disk | Network switcher"
           }
         },
         {
           src: "assets/opticlean/02-theme-clair.jpg",
           caption: {
-            fr: "Thème clair — même tableau de bord, boutons et contrastes ajustés pour rester lisibles",
-            en: "Light theme — same dashboard, buttons and contrast tuned to stay readable"
+            fr: "Thème clair : même tableau de bord, boutons et contrastes ajustés pour rester lisibles",
+            en: "Light theme: same dashboard, buttons and contrast tuned to stay readable"
           }
         },
         {
           src: "assets/opticlean/03-theme-matrix.jpg",
           caption: {
-            fr: "Thème Matrix — pluie de 0 et de 1 en fond, optimisée pour consommer 3 à 4 fois moins de processeur",
-            en: "Matrix theme — falling 0s and 1s in the background, optimised to use 3 to 4 times less CPU"
+            fr: "Thème Matrix : pluie de 0 et de 1 en fond, optimisée pour consommer 3 à 4 fois moins de processeur",
+            en: "Matrix theme: falling 0s and 1s in the background, optimised to use 3 to 4 times less CPU"
           }
         },
         {
           src: "assets/opticlean/04-services-alleges.jpg",
           caption: {
-            fr: "Services Windows allégés (thème clair) — liste fermée de services sûrs, passés en « Manuel » seulement, avec sauvegarde et restauration en un clic",
-            en: "Lighter Windows services (light theme) — closed list of safe services, switched to Manual only, with backup and one-click restore"
+            fr: "Services Windows allégés (thème clair) : liste fermée de services sûrs, passés en « Manuel » seulement, avec sauvegarde et restauration en un clic",
+            en: "Lighter Windows services (light theme): closed list of safe services, switched to Manual only, with backup and one-click restore"
           }
         },
         {
           src: "assets/opticlean/05-demarrage-taches.jpg",
           caption: {
-            fr: "Programmes au démarrage (thème sombre) — Registre, dossier Démarrage et tâches planifiées, activables et désactivables sans rien supprimer",
-            en: "Startup apps (dark theme) — Registry, Startup folder and scheduled tasks, switched on or off without deleting anything"
+            fr: "Programmes au démarrage (thème sombre) : Registre, dossier Démarrage et tâches planifiées, activables et désactivables sans rien supprimer",
+            en: "Startup apps (dark theme): Registry, Startup folder and scheduled tasks, switched on or off without deleting anything"
           }
         },
         {
           src: "assets/opticlean/06-bilan-de-sante.jpg",
           caption: {
-            fr: "Bilan de santé (thème Matrix) — note sur 100 à partir de 7 contrôles, et bouton « Résoudre » qui demande toujours confirmation",
-            en: "Health check (Matrix theme) — score out of 100 from 7 checks, with a “Fix” button that always asks for confirmation"
+            fr: "Bilan de santé (thème Matrix) : note sur 100 à partir de 7 contrôles, et bouton « Résoudre » qui demande toujours confirmation",
+            en: "Health check (Matrix theme): score out of 100 from 7 checks, with a “Fix” button that always asks for confirmation"
           }
         },
         {
           src: "assets/opticlean/07-outils-windows-smart.jpg",
           caption: {
-            fr: "Outils Windows (thème clair) — point de restauration, réparation du système (SFC/DISM) et santé des disques (SMART)",
-            en: "Windows Tools (light theme) — restore point, system repair (SFC/DISM) and disk health (SMART)"
+            fr: "Outils Windows (thème clair) : point de restauration, réparation du système (SFC/DISM) et santé des disques (SMART)",
+            en: "Windows Tools (light theme): restore point, system repair (SFC/DISM) and disk health (SMART)"
           }
         },
         {
           src: "assets/opticlean/08-vue-compacte-3-themes.jpg",
           caption: {
-            fr: "Vue compacte dans les 3 thèmes — 4 indicateurs clés et état du système",
-            en: "Compact view in all 3 themes — 4 key metrics and system status"
+            fr: "Vue compacte dans les 3 thèmes : 4 indicateurs clés et état du système",
+            en: "Compact view in all 3 themes: 4 key metrics and system status"
           }
         }
       ],
       caseStudy: {
         problem: {
-          fr: "Les nettoyeurs Windows grand public cumulent souvent publicités, collecte de données, nettoyages du Registre risqués ou pilotes vulnérables. L'objectif était de bâtir un outil rapide, lisible et strictement respectueux du système.",
-          en: "Consumer Windows cleaners often bundle ads, data collection, risky Registry tweaks or vulnerable drivers. The goal was to build a fast, readable and strictly safe Windows 11 utility."
+          fr: "Les nettoyeurs Windows grand public cumulent souvent publicités, collecte de données, nettoyages du Registre risqués ou pilotes vulnérables. Je voulais un outil rapide et clair, qui ne casse jamais rien dans Windows.",
+          en: "Consumer Windows cleaners often bundle ads, data collection, risky Registry tweaks or vulnerable drivers. I wanted a fast, clear tool that never breaks anything in Windows."
         },
         solution: {
           fr: "Application C# / .NET 10 (WPF) livrée en un seul fichier de 9 Mo. Chaque suppression demande confirmation, les navigateurs ouverts sont protégés, et les doublons ou raccourcis cassés partent uniquement à la Corbeille, avec un avertissement clair sur clé USB ou lecteur réseau, où il n'y a pas de Corbeille.",
@@ -569,36 +569,36 @@ window.PORTFOLIO_DATA = {
         {
           src: "assets/sauvegardes/01-tableau-de-bord.png",
           caption: {
-            fr: "Écran principal (données de démonstration) — cadran d'état, indice 3-2-1 en 24 segments et une carte par coffre : disque externe et Google Drive",
-            en: "Main window (demo data) — status dial, 24-segment 3-2-1 indicator and one card per vault: external drive and Google Drive"
+            fr: "Écran principal (données de démonstration). Cadran d'état, indice 3-2-1 en 24 segments et une carte par coffre : disque externe et Google Drive",
+            en: "Main window (demo data). Status dial, 24-segment 3-2-1 indicator and one card per vault: external drive and Google Drive"
           }
         },
         {
           src: "assets/sauvegardes/02-restauration.png",
           caption: {
-            fr: "Restauration guidée — choix du coffre et de la date, dossiers et fichiers à cocher, et toujours un nouveau dossier, jamais par-dessus vos fichiers",
-            en: "Guided restore — pick the vault and the date, tick folders and files, always into a new folder, never over your files"
+            fr: "Restauration guidée : choix du coffre et de la date, dossiers et fichiers à cocher, et toujours un nouveau dossier, jamais par-dessus vos fichiers",
+            en: "Guided restore: pick the vault and the date, tick folders and files, always into a new folder, never over your files"
           }
         },
         {
           src: "assets/sauvegardes/03-parametres.png",
           caption: {
-            fr: "Paramètres — dossiers, destinations, horaire, exclusions, conservation et fiche de secours ; chaque dossier choisit ses coffres",
-            en: "Settings — folders, destinations, schedule, exclusions, retention and recovery sheet; each folder picks its vaults"
+            fr: "Paramètres : dossiers, destinations, horaire, exclusions, conservation et fiche de secours ; chaque dossier choisit ses coffres",
+            en: "Settings: folders, destinations, schedule, exclusions, retention and recovery sheet; each folder picks its vaults"
           }
         },
         {
           src: "assets/sauvegardes/04-archives-coffre.png",
           caption: {
-            fr: "Archives du disque — un ancien dossier mis en coffre chiffré puis vérifié : nombre, taille et date de chaque fichier, et 25 fichiers restaurés et comparés octet par octet. L'original n'est jamais supprimé par l'application",
-            en: "Disk archives — an old folder vaulted with encryption then verified: count, size and date of every file, and 25 files restored and compared byte by byte. The app never deletes the original"
+            fr: "Archives du disque. Un ancien dossier mis en coffre chiffré puis vérifié : nombre, taille et date de chaque fichier, et 25 fichiers restaurés et comparés octet par octet. L'original n'est jamais supprimé par l'application",
+            en: "Disk archives. An old folder vaulted with encryption then verified: count, size and date of every file, and 25 files restored and compared byte by byte. The app never deletes the original"
           }
         },
         {
           src: "assets/sauvegardes/05-explications-survol.png",
           caption: {
-            fr: "Explications au survol — chaque terme technique (règle du 3-2-1, AES-256, codes des coffres, état du disque) a sa bulle de quelques lignes",
-            en: "Hover explanations — every technical term (3-2-1 rule, AES-256, vault codes, drive status) has a short tooltip"
+            fr: "Explications au survol : chaque terme technique (règle du 3-2-1, AES-256, codes des coffres, état du disque) a sa bulle de quelques lignes",
+            en: "Hover explanations: every technical term (3-2-1 rule, AES-256, vault codes, drive status) has a short tooltip"
           }
         }
       ],
@@ -608,8 +608,8 @@ window.PORTFOLIO_DATA = {
           en: "Manual backups get forgotten, naive cloud sync spreads ransomware, and a first home-made copy-engine prototype proved too risky after two architecture reviews."
         },
         solution: {
-          fr: "Changement de cap assumé : confier le chiffrement, la déduplication, les sauvegardes datées et la reprise après coupure à restic, un outil de sauvegarde éprouvé (version figée et vérifiée), et développer en C# tout le reste : orchestration, surveillance USB, planification Windows, alertes et restauration guidée. Installé et utilisé tous les jours, renommé RestSave en version 1.3.",
-          en: "A deliberate change of course: hand encryption, deduplication, dated snapshots and crash recovery to restic, a proven backup tool (pinned and verified version), and build everything else in C#: orchestration, USB watch, Windows scheduling, alerts and guided restore. Installed and used every day, renamed RestSave in version 1.3."
+          fr: "J'ai donc changé d'approche : un outil de sauvegarde éprouvé, restic (version figée et vérifiée), s'occupe du chiffrement, de la déduplication, des sauvegardes datées et de la reprise après coupure. Tout le reste est écrit en C# : la surveillance du disque USB, la planification Windows, les alertes, la restauration guidée et le pilotage de l'ensemble. Je m'en sers tous les jours ; l'appli s'appelle RestSave depuis la version 1.3.",
+          en: "So I changed approach: a proven backup tool, restic (pinned and verified version), handles encryption, deduplication, dated snapshots and resuming after a crash. Everything else is written in C#: watching the USB drive, Windows scheduling, alerts, guided restore and running the whole thing. I use it every day; it has been called RestSave since version 1.3."
         },
         architecture: {
           fr: [
@@ -662,8 +662,8 @@ window.PORTFOLIO_DATA = {
         en: "Mobile-friendly wealth-tracking web app (PEA, life insurance, PER, REITs, brokerage, crypto)"
       },
       summary: {
-        fr: "Application web complète (Next.js, TypeScript, Supabase) en bêta privée : bourse, assurance-vie, SCPI et 9 enveloppes françaises réunies, sans connexion bancaire, avec un mode Débutant pédagogique.",
-        en: "Full-stack web app (Next.js, TypeScript, Supabase) in private beta: stocks, life insurance, SCPI and 9 French tax wrappers in one place, no bank connection, with an educational Beginner mode."
+        fr: "Application web complète (Next.js, TypeScript, Supabase) en bêta privée : bourse, assurance-vie, SCPI et 9 enveloppes françaises réunies, sans connexion bancaire, avec un mode Débutant qui explique les chiffres en phrases.",
+        en: "Full-stack web app (Next.js, TypeScript, Supabase) in private beta: stocks, life insurance, SCPI and 9 French tax wrappers in one place, no bank connection, with a Beginner mode that explains the figures in plain words."
       },
       highlights: {
         fr: [
@@ -698,15 +698,15 @@ window.PORTFOLIO_DATA = {
         {
           src: "assets/patristats/01-situation-aurore-sombre.jpg",
           caption: {
-            fr: "Tableau de bord Situation (design Aurore, sombre) — barre unique, recherche Ctrl K, patrimoine total, gain, patrimoine net, TRI, loyers SCPI et répartitions",
-            en: "Overview dashboard (Aurora design, dark) — single-bar header, Ctrl K search, total wealth, gain, net worth, IRR, REIT income and allocations"
+            fr: "Tableau de bord Situation (design Aurore, sombre) : barre unique, recherche Ctrl K, patrimoine total, gain, patrimoine net, TRI, loyers SCPI et répartitions",
+            en: "Overview dashboard (Aurora design, dark): single-bar header, Ctrl K search, total wealth, gain, net worth, IRR, REIT income and allocations"
           }
         },
         {
           src: "assets/patristats/11-demo-retrait.jpg",
           caption: {
-            fr: "Démo publique sans compte (données fictives) — « Et si je retire 1 000 € ? » : impôt estimé et somme reçue, compte par compte",
-            en: "Public demo, no account needed (fictional data) — “What if I withdraw €1,000?”: estimated tax and amount received, account by account"
+            fr: "Démo publique sans compte (données fictives). « Et si je retire 1 000 € ? » : impôt estimé et somme reçue, compte par compte",
+            en: "Public demo, no account needed (fictional data). “What if I withdraw €1,000?”: estimated tax and amount received, account by account"
           }
         },
         {
@@ -719,57 +719,57 @@ window.PORTFOLIO_DATA = {
         {
           src: "assets/patristats/03-debutant-emeraude-clair.jpg",
           caption: {
-            fr: "Accueil du mode Débutant (design Émeraude, clair) — menu réduit à 5 entrées, 4 chiffres clés avec bulles d’aide, courbe et « Vos chiffres expliqués »",
-            en: "Beginner mode home (Emerald design, light) — 5-item navigation, 4 key metrics with help tooltips, chart and plain-language explanations"
+            fr: "Accueil du mode Débutant (design Émeraude, clair) : menu réduit à 5 entrées, 4 chiffres clés avec bulles d’aide, courbe et « Vos chiffres expliqués »",
+            en: "Beginner mode home (Emerald design, light): 5-item navigation, 4 key metrics with help tooltips, chart and plain-language explanations"
           }
         },
         {
           src: "assets/patristats/04-mobile-accueil.jpg",
           caption: {
-            fr: "Expérience mobile — accueil immersif Aurore (gros chiffre, actions rapides, pilule), mode Débutant Or · Mauve (3 tuiles compactes) et style sobre Émeraude (barre fixe)",
-            en: "Mobile experience — immersive Aurora home (hero figure, quick actions, floating pill), Gold · Purple Beginner mode (3 compact tiles) and clean Emerald fixed top bar"
+            fr: "Expérience mobile : accueil Aurore (gros chiffre, actions rapides, pilule), mode Débutant Or · Mauve (3 tuiles compactes) et style sobre Émeraude (barre fixe)",
+            en: "Mobile experience: Aurora home (hero figure, quick actions, floating pill), Gold · Purple Beginner mode (3 compact tiles) and clean Emerald fixed top bar"
           }
         },
         {
           src: "assets/patristats/05-mobile-parcours.jpg",
           caption: {
-            fr: "Parcours tactile mobile — recherche globale instantanée, opérations groupées par mois (duplication et filtres) et fiche d’assurance-vie",
-            en: "Mobile touch workflows — instant global search, monthly grouped transactions (duplicate and filters) and life insurance detail view"
+            fr: "Parcours tactile mobile : recherche globale instantanée, opérations groupées par mois (duplication et filtres) et fiche d’assurance-vie",
+            en: "Mobile touch workflows: instant global search, monthly grouped transactions (duplicate and filters) and life insurance detail view"
           }
         },
         {
           src: "assets/patristats/06-assurance-vie-detaillee.jpg",
           caption: {
-            fr: "Fiche d’une assurance-vie — part fonds euros / UC, supports détenus (dont SCPI en AV), frais annuels estimés et ajout d’opération direct",
-            en: "Life insurance account page — euro fund vs unit-linked split, holdings (including SCPI), estimated annual fees and direct add-operation button"
+            fr: "Fiche d’une assurance-vie : part fonds euros / UC, supports détenus (dont SCPI en AV), frais annuels estimés et ajout d’opération direct",
+            en: "Life insurance account page: euro fund vs unit-linked split, holdings (including SCPI), estimated annual fees and direct add-operation button"
           }
         },
         {
           src: "assets/patristats/07-titres-catalogue-filtre.jpg",
           caption: {
-            fr: "Titres & suivi SCPI — filtre instantané, actualisation auto (Yahoo/CoinMarketCap) ou manuelle rapide, distinction SCPI en direct / assurance-vie",
-            en: "Securities & SCPI tracking — instant filter, automatic (Yahoo/CoinMarketCap) or quick manual price updates, direct vs life-insurance SCPI breakdown"
+            fr: "Titres & suivi SCPI : filtre instantané, actualisation auto (Yahoo/CoinMarketCap) ou manuelle rapide, distinction SCPI en direct / assurance-vie",
+            en: "Securities & SCPI tracking: instant filter, automatic (Yahoo/CoinMarketCap) or quick manual price updates, direct vs life-insurance SCPI breakdown"
           }
         },
         {
           src: "assets/patristats/08-dca-panier-personnalise.jpg",
           caption: {
-            fr: "Calculateur d’achats mensuels (DCA) — panier personnalisé multi-comptes à montants fixes et calcul automatique des parts à acheter",
-            en: "Monthly investing calculator (DCA) — custom multi-account fixed-amount basket with automatic share calculation"
+            fr: "Calculateur d’achats mensuels (DCA) : panier personnalisé multi-comptes à montants fixes et calcul automatique des parts à acheter",
+            en: "Monthly investing calculator (DCA): custom multi-account fixed-amount basket with automatic share calculation"
           }
         },
         {
           src: "assets/patristats/09-credits-patrimoine-net.jpg",
           caption: {
-            fr: "Patrimoine net global & crédits — capital restant dû recalculé automatiquement à la date du jour, mensualités payées et frais courants",
-            en: "Global net worth & loans — outstanding loan balance recalculated daily, installments paid and ongoing portfolio fees"
+            fr: "Patrimoine net global & crédits : capital restant dû recalculé automatiquement à la date du jour, mensualités payées et frais courants",
+            en: "Global net worth & loans: outstanding loan balance recalculated daily, installments paid and ongoing portfolio fees"
           }
         },
         {
           src: "assets/patristats/10-debutant-comprendre.jpg",
           caption: {
-            fr: "Page Comprendre (mode Débutant) — 8 fiches pédagogiques sans jargon et simulateur d’épargne mensuelle corrigé de l’inflation",
-            en: "Learn page (Beginner mode) — 8 jargon-free educational guides and an inflation-adjusted monthly savings simulator"
+            fr: "Page Comprendre (mode Débutant) : 8 fiches sans jargon et simulateur d’épargne mensuelle corrigé de l’inflation",
+            en: "Learn page (Beginner mode): 8 jargon-free guides and an inflation-adjusted monthly savings simulator"
           }
         }
       ],
@@ -779,7 +779,7 @@ window.PORTFOLIO_DATA = {
           en: "Tracking a diversified French portfolio (savings, PEA, life insurance, PER, PEE, brokerage, REITs, crypto) usually means fragile spreadsheets or paid aggregators with flaky bank sync and oversimplified tax/fee modeling."
         },
         solution: {
-          fr: "Bêta privée en ligne depuis le 30/11/2026, hébergée en Europe, avec des testeurs invités et une démo publique sans compte (données fictives). L'application (Next.js, Prisma, PostgreSQL) combine un mode Débutant pédagogique, un mode Expert (performance, diagnostic, import CSV, fiscalité et retraite, investissement programmé en 1 clic, rapport PDF, espace RGPD) et une mise à jour hebdomadaire des actifs non cotés par n8n.",
+          fr: "Bêta privée en ligne depuis le 30/11/2026, hébergée en Europe, avec des testeurs invités et une démo publique sans compte (données fictives). L'application (Next.js, Prisma, PostgreSQL) réunit un mode Débutant pour apprendre, un mode Expert (performance, diagnostic, import CSV, fiscalité et retraite, investissement programmé en 1 clic, rapport PDF, espace RGPD) et une mise à jour hebdomadaire des actifs non cotés par n8n.",
           en: "Private beta live since 30 Nov 2026, hosted in Europe, with invited testers and a public demo that needs no account (fictional data). The app (Next.js, Prisma, PostgreSQL) combines a guided Beginner mode, an Expert mode (performance, diagnostics, CSV import, tax & retirement, 1-click scheduled investing, PDF report, GDPR area) and a weekly n8n update of unlisted assets."
         },
         architecture: {
@@ -860,22 +860,22 @@ window.PORTFOLIO_DATA = {
         {
           src: "assets/dashnas/01-accueil.jpg",
           caption: {
-            fr: "Accueil (données de démonstration) — état des applications, mises à jour prêtes et historique sur 24 heures",
-            en: "Home (demo data) — app status, available updates and 24-hour history"
+            fr: "Accueil (données de démonstration) : état des applications, mises à jour prêtes et historique sur 24 heures",
+            en: "Home (demo data): app status, available updates and 24-hour history"
           }
         },
         {
           src: "assets/dashnas/02-panne.jpg",
           caption: {
-            fr: "Panne simulée — l'application en cause et le bouton pour la relancer passent en premier",
-            en: "Simulated outage — the failing app and the button to restart it come first"
+            fr: "Panne simulée : l'application en cause et le bouton pour la relancer passent en premier",
+            en: "Simulated outage: the failing app and the button to restart it come first"
           }
         },
         {
           src: "assets/dashnas/03-theme-matrix.jpg",
           caption: {
-            fr: "Thème Matrix — les applications deviennent les baies d'un centre de données",
-            en: "Matrix theme — apps become the racks of a data center"
+            fr: "Thème Matrix : les applications deviennent les baies d'un centre de données",
+            en: "Matrix theme: apps become the racks of a data center"
           }
         }
       ],
