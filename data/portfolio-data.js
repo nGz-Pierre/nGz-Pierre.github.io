@@ -40,8 +40,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je conçois des applications utiles de bout en bout — un utilitaire Windows, un logiciel de sauvegarde chiffrée et une application web de suivi de patrimoine — avec une architecture claire, une attention constante à la sécurité et 1 257 tests automatisés.",
-      en: "I build practical end-to-end applications — a Windows utility, an encrypted backup tool and a wealth-tracking web app — with a clear architecture, a constant focus on security and 1,257 automated tests."
+      fr: "Je conçois des applications utiles de bout en bout — un utilitaire Windows, un logiciel de sauvegarde chiffrée, une application web de suivi de patrimoine et un tableau de bord pour NAS — avec une architecture claire, une attention constante à la sécurité et 1 529 tests automatisés.",
+      en: "I build practical end-to-end applications — a Windows utility, an encrypted backup tool, a wealth-tracking web app and a NAS dashboard — with a clear architecture, a constant focus on security and 1,529 automated tests."
     }
   },
 
@@ -54,7 +54,7 @@ window.PORTFOLIO_DATA = {
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "20 ans automobile, dont plus de 5 ans responsable d'atelier carrosserie", en: "20 years in automotive, including 5+ years as bodyshop manager" } },
       { label: { fr: "Langues", en: "Languages" }, value: { fr: "Français : langue maternelle · Anglais : B2", en: "French: native · English: B2" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 1 257 tests automatisés", en: "Guided AI · 1,257 automated tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 1 529 tests automatisés", en: "Guided AI · 1,529 automated tests" } },
       { label: { fr: "Recherche", en: "Looking for" }, value: { fr: "Poste junior dès avril 2027 · Nantes 40 km · Télétravail 1 jour/semaine", en: "Junior role from April 2027 · Nantes area · Remote 1 day/week" } }
     ],
     diplomas: [
@@ -133,11 +133,19 @@ window.PORTFOLIO_DATA = {
         }
       },
       {
-        period: { fr: "2027 — Prochaine étape", en: "2027 — Next step" },
+        period: { fr: "Déc. 2026 — En service", en: "Dec 2026 — Live" },
+        title: { fr: "DashNAS — tableau de bord pour NAS", en: "DashNAS — NAS dashboard" },
+        desc: {
+          fr: "Surveille les applications de mon NAS, m'alerte en cas de panne, met à jour et sauvegarde en un clic. 272 tests.",
+          en: "Watches the apps on my NAS, alerts me when one goes down, updates and backs up in one click. 272 tests."
+        }
+      },
+      {
+        period: { fr: "Déc. 2026 — En service", en: "Dec 2026 — Live" },
         title: { fr: "Hermes, agent IA local sur mon NAS", en: "Hermes, a local AI agent on my NAS" },
         desc: {
-          fr: "Un agent 100 % local pour mes documents confidentiels, à commencer par leur classement, toujours sous ma validation.",
-          en: "A fully local agent for my confidential documents, starting with filing them, always under my approval."
+          fr: "Installé sur mon NAS, il répond avec un modèle d'IA qui tourne sur mon PC. Prochaine étape : classer mes documents confidentiels, toujours sous ma validation.",
+          en: "Installed on my NAS, it answers with an AI model running on my PC. Next step: filing my confidential documents, always under my approval."
         }
       }
     ]
@@ -156,7 +164,7 @@ window.PORTFOLIO_DATA = {
       "hero.ctaContact": "Me contacter",
       "projects.eyebrow": "RÉALISATIONS",
       "projects.title": "Projets mis en avant",
-      "projects.desc": "Conception d'applications de bout en bout : logiciels Windows 11, application web adaptée au mobile, automatisation, sécurité et tests automatisés.",
+      "projects.desc": "Conception d'applications de bout en bout : logiciels Windows 11, applications web adaptées au mobile, automatisation, sécurité et tests automatisés.",
       "approach.eyebrow": "INGÉNIERIE & QUALITÉ",
       "approach.title": "Ma démarche technique",
       "approach.desc": "Quatre principes concrets appliqués aussi bien côté système Windows que sur mes architectures web et automatisations.",
@@ -296,10 +304,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "1 257 tests automatisés et transparence", en: "1,257 Automated Tests & Transparency" },
+      title: { fr: "1 529 tests automatisés et transparence", en: "1,529 Automated Tests & Transparency" },
       desc: {
-        fr: "1 257 tests relancés à chaque modification : 783 sur les logiciels Windows (xUnit) et 474 sur Patristats (Vitest et Playwright, dont 19 parcours utilisateur complets). En toute transparence : les audits de sécurité cités sur ce site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.",
-        en: "1,257 tests rerun on every change: 783 on the Windows apps (xUnit) and 474 on Patristats (Vitest and Playwright, including 19 full user journeys). To be transparent: the security audits mentioned on this site were carried out with AI (Anthropic's Claude Security skill), with no external human audit yet."
+        fr: "1 529 tests relancés à chaque modification : 783 sur les logiciels Windows (xUnit), 474 sur Patristats (Vitest et Playwright, dont 19 parcours utilisateur complets) et 272 sur DashNAS (Python). En toute transparence : les audits de sécurité cités sur ce site ont été réalisés par IA (skill Claude Security d'Anthropic), sans audit humain externe à ce stade.",
+        en: "1,529 tests rerun on every change: 783 on the Windows apps (xUnit), 474 on Patristats (Vitest and Playwright, including 19 full user journeys) and 272 on DashNAS (Python). To be transparent: the security audits mentioned on this site were carried out with AI (Anthropic's Claude Security skill), with no external human audit yet."
       }
     },
     {
@@ -352,7 +360,8 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Automatisation, qualité et sécurité", en: "Automation, Quality & Security" },
       items: [
-        { fr: "Tests automatisés : xUnit, Vitest, Playwright (1 257 tests)", en: "Automated tests: xUnit, Vitest, Playwright (1,257 tests)" },
+        { fr: "Tests automatisés : xUnit, Vitest, Playwright (1 529 tests)", en: "Automated tests: xUnit, Vitest, Playwright (1,529 tests)" },
+        { fr: "Python et Docker (tableau de bord DashNAS)", en: "Python & Docker (DashNAS dashboard)" },
         { fr: "Automatisations n8n et agents IA sous validation humaine", en: "n8n workflows & human-approved AI agents" },
         { fr: "Bonnes pratiques de sécurité web (OWASP) et RGPD", en: "Web security basics (OWASP) & GDPR" },
         { fr: "Git et intégration continue GitHub", en: "Git & GitHub CI" },
@@ -371,7 +380,7 @@ window.PORTFOLIO_DATA = {
       },
       status: "shipped",
       featured: true,
-      version: "v3.2.0",
+      version: "v3.2.1",
       year: "2026",
       repoUrl: "", // Ajoute le lien vers le dépôt GitHub dès que tu le publies
       demoUrl: "",
@@ -802,13 +811,117 @@ window.PORTFOLIO_DATA = {
       }
     },
     {
+      id: "dashnas",
+      why: {
+        fr: "Mon NAS fait tourner plusieurs applications. Quand l'une d'elles tombait, je ne le découvrais qu'en voulant m'en servir. Je voulais le savoir tout de suite, sur mon téléphone, et pouvoir mettre à jour ou sauvegarder en un clic, sans ligne de commande.",
+        en: "My NAS runs several apps. When one of them went down, I only found out when I needed it. I wanted to know right away, on my phone, and to update or back up in one click, without a command line."
+      },
+      status: "shipped",
+      featured: true,
+      version: "v2.2.3",
+      year: "2026",
+      repoUrl: "",
+      demoUrl: "",
+      name: { fr: "DashNAS", en: "DashNAS" },
+      tagline: {
+        fr: "Tableau de bord pour NAS : pannes, mises à jour et sauvegardes des applications Docker",
+        en: "NAS dashboard: outages, updates and backups for Docker apps"
+      },
+      summary: {
+        fr: "Tableau de bord web pour NAS QNAP, en Python et JavaScript sans aucune dépendance : il surveille les applications Docker, alerte le téléphone en cas de panne, et met à jour ou sauvegarde en un clic.",
+        en: "Web dashboard for QNAP NAS devices, in Python and JavaScript with zero dependencies: it watches Docker apps, alerts my phone when one goes down, and updates or backs up in one click."
+      },
+      highlights: {
+        fr: [
+          "État de chaque application en un coup d'œil, avec son historique sur 24 heures et un petit personnage qui change d'humeur",
+          "Alerte sur le téléphone quand une application tombe, puis quand elle revient ; un bouton simule une panne pour tester toute la chaîne",
+          "Mise à jour en un clic : sauvegarde avant, vérification que l'application répond après",
+          "Sauvegarde automatique chaque dimanche, et restauration depuis l'interface",
+          "Une application en cours d'utilisation (film en lecture, agent IA au travail) n'est pas coupée par une mise à jour"
+        ],
+        en: [
+          "Status of every app at a glance, with its 24-hour history and a small mascot whose mood changes",
+          "Phone alert when an app goes down, then when it is back; a button simulates an outage to test the whole chain",
+          "One-click updates: backup first, then a check that the app responds",
+          "Automatic backup every Sunday, and restore from the interface",
+          "An app in use (film playing, AI agent at work) is not interrupted by an update"
+        ]
+      },
+      kpis: [
+        { value: "272/272", label: { fr: "Tests unittest", en: "unittest tests" } },
+        { value: "0", label: { fr: "Dépendance", en: "Dependencies" } },
+        { value: "Python 3.15", label: { fr: "Bibliothèque standard", en: "Standard library" } },
+        { value: "24 h/24", label: { fr: "En service", en: "In service" } }
+      ],
+      stack: ["Python 3.15", "JavaScript", "HTML / CSS", "Docker", "Portainer API", "ntfy", "QNAP", "unittest"],
+      screenshots: [
+        {
+          src: "assets/dashnas/01-accueil.jpg",
+          caption: {
+            fr: "Accueil (données de démonstration) — état des applications, mises à jour prêtes et historique sur 24 heures",
+            en: "Home (demo data) — app status, available updates and 24-hour history"
+          }
+        },
+        {
+          src: "assets/dashnas/02-panne.jpg",
+          caption: {
+            fr: "Panne simulée — l'application en cause et le bouton pour la relancer passent en premier",
+            en: "Simulated outage — the failing app and the button to restart it come first"
+          }
+        },
+        {
+          src: "assets/dashnas/03-theme-matrix.jpg",
+          caption: {
+            fr: "Thème Matrix — les applications deviennent les baies d'un centre de données",
+            en: "Matrix theme — apps become the racks of a data center"
+          }
+        }
+      ],
+      caseStudy: {
+        problem: {
+          fr: "Les outils existants s'adressent à des administrateurs : beaucoup d'options, peu de réponses simples à « est-ce que tout tourne ? ». Et une mise à jour ratée pouvait faire perdre les réglages d'une application.",
+          en: "Existing tools are built for administrators: many options, few simple answers to “is everything running?”. And a failed update could lose an app's settings."
+        },
+        solution: {
+          fr: "Une page qui répond d'abord à cette question, puis propose l'action utile. Chaque mise à jour lancée depuis DashNAS commence par une sauvegarde. Le programme tourne en continu sur mon NAS.",
+          en: "A page that answers that question first, then offers the useful action. Every update started from DashNAS begins with a backup. The program runs around the clock on my NAS."
+        },
+        architecture: {
+          fr: [
+            "Un serveur Python découpé en modules (Docker, alertes, sauvegardes, mises à jour, fichiers), avec la seule bibliothèque standard : rien à installer, moins de failles venues d'ailleurs.",
+            "Une interface en JavaScript sans framework, adaptée au téléphone, avec trois thèmes.",
+            "Les tests remplacent Docker et le NAS par de faux services : toute la suite passe en quelques secondes, sans rien toucher de réel.",
+            "Installation par un script qui vérifie chaque fichier copié et garde la version précédente."
+          ],
+          en: [
+            "A Python server split into modules (Docker, alerts, backups, updates, files), using only the standard library: nothing to install, fewer third-party vulnerabilities.",
+            "A framework-free JavaScript interface that works on phones, with three themes.",
+            "Tests replace Docker and the NAS with fake services: the whole suite runs in seconds without touching anything real.",
+            "Deployed by a script that checks every copied file and keeps the previous version."
+          ]
+        },
+        security: {
+          fr: [
+            "Accès par mot de passe, session limitée dans le temps et politique de sécurité du contenu (CSP).",
+            "Une fenêtre de confirmation explique les conséquences avant chaque action importante.",
+            "Limite assumée : piloter Docker donne de grands pouvoirs sur le NAS. DashNAS est donc réservé au réseau local et n'est pas exposé sur Internet."
+          ],
+          en: [
+            "Password access, time-limited session and a Content Security Policy (CSP).",
+            "A confirmation window explains the consequences before every important action.",
+            "Known limit: controlling Docker gives broad power over the NAS. DashNAS is therefore kept on the local network and is not exposed to the Internet."
+          ]
+        }
+      }
+    },
+    {
       id: "agent-mails",
       why: {
         fr: "Entre plusieurs boîtes mail, un agenda et des projets en parallèle, je perdais du temps sur des tâches répétitives. Je construis pas à pas des agents IA qui reprennent ce travail, en gardant toujours la décision finale : aucun envoi, transfert ou suppression sans mon accord.",
         en: "Between several inboxes, a calendar and parallel projects, I was losing time on repetitive tasks. I am building AI agents step by step to take that work over, while always keeping the final say: nothing is sent, forwarded or deleted without my approval."
       },
       status: "upcoming",
-      version: { fr: "Agent Mails actif · Hermes local en préparation", en: "Email Agent live · Local Hermes in progress" },
+      version: { fr: "Agent Mails actif · Hermes local en service", en: "Email Agent live · Local Hermes live" },
       year: "2026",
       repoUrl: "",
       demoUrl: "",
@@ -817,8 +930,8 @@ window.PORTFOLIO_DATA = {
         en: "AI Agents Suite (Human-in-the-Loop)"
       },
       summary: {
-        fr: "Aujourd'hui : un Agent Mails actif qui regroupe mes boîtes Gmail et Hotmail, trie par libellés, résume, prépare des brouillons de réponse et propose des créneaux dans l'agenda, toujours sous validation humaine et avec des garde-fous contre les instructions cachées dans les e-mails (prompt-injection). Prochaine étape, en préparation : Hermes, un agent hébergé sur mon NAS, avec un modèle d'IA qui tournera sur mon PC. Il s'occupera de mes documents confidentiels, à commencer par leur classement, sans les envoyer à un service en ligne. Claude reste à part, pour les tâches plus complexes. Deux autres agents, prospection et réseaux sociaux / SEO, restent à cadrer.",
-        en: "Today: a live Email Agent that consolidates my Gmail and Hotmail inboxes, sorts by labels, summarizes, drafts replies and suggests calendar slots, always under human approval and with safeguards against instructions hidden in emails (prompt injection). Next step, in progress: Hermes, an agent hosted on my NAS, with an AI model that will run on my PC. It will handle my confidential documents, starting with filing them, without sending them to an online service. Claude stays separate, for more complex tasks. Two more agents, prospecting and social media / SEO, are still to be scoped."
+        fr: "Aujourd'hui : un Agent Mails actif qui regroupe mes boîtes Gmail et Hotmail, trie par libellés, résume, prépare des brouillons de réponse et propose des créneaux dans l'agenda, toujours sous validation humaine et avec des garde-fous contre les instructions cachées dans les e-mails (prompt-injection). Également en service : Hermes, un agent hébergé sur mon NAS, avec un modèle d'IA qui tourne sur mon PC. Prochaine étape : lui confier le classement de mes documents confidentiels, sans les envoyer à un service en ligne. Claude reste à part, pour les tâches plus complexes. Deux autres agents, prospection et réseaux sociaux / SEO, restent à cadrer.",
+        en: "Today: a live Email Agent that consolidates my Gmail and Hotmail inboxes, sorts by labels, summarizes, drafts replies and suggests calendar slots, always under human approval and with safeguards against instructions hidden in emails (prompt injection). Also live: Hermes, an agent hosted on my NAS, with an AI model running on my PC. Next step: having it file my confidential documents, without sending them to an online service. Claude stays separate, for more complex tasks. Two more agents, prospecting and social media / SEO, are still to be scoped."
       },
       stack: [
         "Claude",
