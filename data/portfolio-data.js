@@ -40,8 +40,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je crée les logiciels dont j'avais besoin : un outil d'entretien pour Windows, une sauvegarde chiffrée, une appli de suivi de patrimoine et un tableau de bord pour mon NAS. La sécurité passe en premier, et 1 581 tests automatisés vérifient que tout tient.",
-      en: "I build the software I needed myself: a Windows maintenance tool, an encrypted backup app, a wealth-tracking web app and a dashboard for my NAS. Security comes first, and 1,581 automated tests check that everything holds."
+      fr: "Je crée les logiciels dont j'avais besoin : un outil d'entretien pour Windows, une sauvegarde chiffrée, une appli de suivi de patrimoine et un tableau de bord pour mon NAS. La sécurité passe en premier, et 1 583 tests automatisés vérifient que tout tient.",
+      en: "I build the software I needed myself: a Windows maintenance tool, an encrypted backup app, a wealth-tracking web app and a dashboard for my NAS. Security comes first, and 1,583 automated tests check that everything holds."
     }
   },
 
@@ -54,7 +54,7 @@ window.PORTFOLIO_DATA = {
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "20 ans automobile, dont plus de 5 ans responsable d'atelier carrosserie", en: "20 years in automotive, including 5+ years as bodyshop manager" } },
       { label: { fr: "Langues", en: "Languages" }, value: { fr: "Français : langue maternelle · Anglais : B2", en: "French: native · English: B2" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 1 581 tests automatisés", en: "Guided AI · 1,581 automated tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 1 583 tests automatisés", en: "Guided AI · 1,583 automated tests" } },
       { label: { fr: "Recherche", en: "Looking for" }, value: { fr: "Poste junior dès avril 2027 · Nantes 40 km · Télétravail 1 jour/semaine", en: "Junior role from April 2027 · Nantes area · Remote 1 day/week" } }
     ],
     diplomas: [
@@ -120,8 +120,8 @@ window.PORTFOLIO_DATA = {
         period: { fr: "Déc. 2026 — Livré", en: "Dec 2026 — Shipped" },
         title: { fr: "RestSave — sauvegarde chiffrée pour Windows 11", en: "RestSave — encrypted backup for Windows 11" },
         desc: {
-          fr: "Sauvegarde automatique vers disque externe et Google Drive, protégée contre les rançongiciels. 725 tests.",
-          en: "Automatic backups to an external drive and Google Drive, protected against ransomware. 725 tests."
+          fr: "Sauvegarde automatique vers disque externe et Google Drive, protégée contre les rançongiciels. 727 tests.",
+          en: "Automatic backups to an external drive and Google Drive, protected against ransomware. 727 tests."
         }
       },
       {
@@ -304,10 +304,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "1 581 tests automatisés et transparence", en: "1,581 Automated Tests & Transparency" },
+      title: { fr: "1 583 tests automatisés et transparence", en: "1,583 Automated Tests & Transparency" },
       desc: {
-        fr: "1 581 tests relancés à chaque modification : 834 sur les logiciels Windows (xUnit), 474 sur Patristats (Vitest et Playwright, dont 19 parcours utilisateur complets) et 273 sur DashNAS (Python). Une précision : les audits de sécurité cités sur ce site ont été faits par une IA (skill Claude Security d'Anthropic), pas encore par un auditeur humain.",
-        en: "1,581 tests rerun on every change: 834 on the Windows apps (xUnit), 474 on Patristats (Vitest and Playwright, including 19 full user journeys) and 273 on DashNAS (Python). One caveat: the security audits mentioned on this site were done by AI (Anthropic's Claude Security skill), not yet by a human auditor."
+        fr: "1 583 tests relancés à chaque modification : 836 sur les logiciels Windows (xUnit), 474 sur Patristats (Vitest et Playwright, dont 19 parcours utilisateur complets) et 273 sur DashNAS (Python). Une précision : les audits de sécurité cités sur ce site ont été faits par une IA (skill Claude Security d'Anthropic), pas encore par un auditeur humain.",
+        en: "1,583 tests rerun on every change: 836 on the Windows apps (xUnit), 474 on Patristats (Vitest and Playwright, including 19 full user journeys) and 273 on DashNAS (Python). One caveat: the security audits mentioned on this site were done by AI (Anthropic's Claude Security skill), not yet by a human auditor."
       }
     },
     {
@@ -360,7 +360,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Automatisation, qualité et sécurité", en: "Automation, Quality & Security" },
       items: [
-        { fr: "Tests automatisés : xUnit, Vitest, Playwright (1 581 tests)", en: "Automated tests: xUnit, Vitest, Playwright (1,581 tests)" },
+        { fr: "Tests automatisés : xUnit, Vitest, Playwright (1 583 tests)", en: "Automated tests: xUnit, Vitest, Playwright (1,583 tests)" },
         { fr: "Python et Docker (tableau de bord DashNAS)", en: "Python & Docker (DashNAS dashboard)" },
         { fr: "Automatisations n8n et agents IA sous validation humaine", en: "n8n workflows & human-approved AI agents" },
         { fr: "Bonnes pratiques de sécurité web (OWASP) et RGPD", en: "Web security basics (OWASP) & GDPR" },
@@ -547,7 +547,7 @@ window.PORTFOLIO_DATA = {
           "Protection anti-rançongiciel : si beaucoup de fichiers sont renommés, chiffrés ou supprimés d'un coup, le nettoyage des anciennes sauvegardes est suspendu",
           "Une seule fenêtre façon console : cadran d'état, indice 3-2-1 en 24 segments, barre de navigation en bas, explications au survol des termes techniques et badge qui dit si le disque est branché",
           "Mise en coffre d'anciens dossiers sur le disque : copie chiffrée avec avancement en pourcentage, puis vérification complète (lecture intégrale du coffre, nombre, taille et date de chaque fichier, 50 fichiers comparés octet par octet) avant de proposer de supprimer l'original",
-          "Audits par plusieurs relecteurs IA spécialisés (réactivité, sûreté des données, sécurité, tests et interface), corrections testées ; 725 tests"
+          "Audits par plusieurs relecteurs IA spécialisés (réactivité, sûreté des données, sécurité, tests et interface), corrections testées ; 727 tests"
         ],
         en: [
           "Silent watch mode: detects when the external drive is plugged in and backs up if the last backup is over 3 days old (reminder at 7 days)",
@@ -555,11 +555,11 @@ window.PORTFOLIO_DATA = {
           "Ransomware protection: if many files are renamed, encrypted or deleted at once, cleanup of old backups is paused",
           "A single console-style window: status dial, 24-segment 3-2-1 indicator, bottom navigation bar, hover explanations for technical terms and a badge showing whether the drive is plugged in",
           "Vaulting old folders onto the drive: encrypted copy with a progress percentage, then full verification (complete vault read, count, size and date of every file, 50 files compared byte by byte) before suggesting deleting the original",
-          "Reviews by several specialized AI reviewers (responsiveness, data safety, security, tests and UI), fixes covered by tests; 725 tests"
+          "Reviews by several specialized AI reviewers (responsiveness, data safety, security, tests and UI), fixes covered by tests; 727 tests"
         ]
       },
       kpis: [
-        { value: "725/725", label: { fr: "Tests xUnit", en: "xUnit tests" } },
+        { value: "727/727", label: { fr: "Tests xUnit", en: "xUnit tests" } },
         { value: ".NET 10", label: { fr: "LTS · WPF-UI", en: "LTS · WPF-UI" } },
         { value: "3-2-1", label: { fr: "Chiffré restic", en: "Encrypted restic" } },
         { value: "0", label: { fr: "Faille grave", en: "Crit/High/Med" } }
@@ -630,13 +630,13 @@ window.PORTFOLIO_DATA = {
             "Mot de passe de sauvegarde généré automatiquement, protégé par Windows (DPAPI) et jamais écrit dans les fichiers de configuration, les journaux ou les rapports.",
             "Audit de sécurité : aucune faille critique, élevée ou moyenne, 3 points faibles, tous corrigés et couverts par des tests (meilleure détection des rançongiciels, protection contre les raccourcis piégés lors de la restauration).",
             "Règles anti-perte : l'application n'affiche « Protégé » qu'une fois la fiche de secours confirmée (KeePassXC ou papier), la dernière sauvegarde n'est jamais supprimée et la restauration se fait toujours dans un dossier neuf. Chaque copie est jugée séparément : une copie saine ne cache jamais une copie abîmée.",
-            "725 tests verts couvrant la lecture des résultats de restic, l'intégration avec le vrai restic, le quota Google Drive, le branchement USB, la mise en coffre et les correctifs d'audit."
+            "727 tests verts couvrant la lecture des résultats de restic, l'intégration avec le vrai restic, le quota Google Drive, le branchement USB, la mise en coffre et les correctifs d'audit."
           ],
           en: [
             "Backup password generated automatically, protected by Windows (DPAPI) and never written to config files, logs or reports.",
             "Security audit: no critical, high or medium issue, 3 low findings, all fixed and covered by tests (better ransomware detection, protection against booby-trapped shortcuts during restore).",
             "Anti-loss rules: the app only shows “Protected” once the recovery sheet is confirmed (KeePassXC or paper), the latest backup is never deleted and restores always go to a fresh folder. Each copy is judged on its own: a healthy copy never hides a damaged one.",
-            "725 passing tests covering restic output parsing, integration with the real restic, Google Drive quota, USB plug-in, vaulting and audit fixes."
+            "727 passing tests covering restic output parsing, integration with the real restic, Google Drive quota, USB plug-in, vaulting and audit fixes."
           ]
         }
       }
