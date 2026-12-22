@@ -40,8 +40,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je crée les logiciels dont j'avais besoin : un outil d'entretien pour Windows, une sauvegarde chiffrée, une appli de suivi de patrimoine et un tableau de bord pour mon NAS. La sécurité passe en premier, et 1 583 tests automatisés vérifient que tout tient.",
-      en: "I build the software I needed myself: a Windows maintenance tool, an encrypted backup app, a wealth-tracking web app and a dashboard for my NAS. Security comes first, and 1,583 automated tests check that everything holds."
+      fr: "Je crée les logiciels dont j'avais besoin : un outil d'entretien pour Windows, une sauvegarde chiffrée, une appli de suivi de patrimoine et un tableau de bord pour mon NAS. La sécurité passe en premier, et 1 693 tests automatisés vérifient que tout tient.",
+      en: "I build the software I needed myself: a Windows maintenance tool, an encrypted backup app, a wealth-tracking web app and a dashboard for my NAS. Security comes first, and 1,693 automated tests check that everything holds."
     }
   },
 
@@ -54,7 +54,7 @@ window.PORTFOLIO_DATA = {
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "20 ans automobile, dont plus de 5 ans responsable d'atelier carrosserie", en: "20 years in automotive, including 5+ years as bodyshop manager" } },
       { label: { fr: "Langues", en: "Languages" }, value: { fr: "Français : langue maternelle · Anglais : B2", en: "French: native · English: B2" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 1 583 tests automatisés", en: "Guided AI · 1,583 automated tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 1 693 tests automatisés", en: "Guided AI · 1,693 automated tests" } },
       { label: { fr: "Recherche", en: "Looking for" }, value: { fr: "Poste junior dès avril 2027 · Nantes 40 km · Télétravail 1 jour/semaine", en: "Junior role from April 2027 · Nantes area · Remote 1 day/week" } }
     ],
     diplomas: [
@@ -136,8 +136,8 @@ window.PORTFOLIO_DATA = {
         period: { fr: "Déc. 2026 — En service", en: "Dec 2026 — Live" },
         title: { fr: "DashNAS — tableau de bord pour NAS", en: "DashNAS — NAS dashboard" },
         desc: {
-          fr: "Surveille les applications de mon NAS, m'alerte en cas de panne, met à jour et sauvegarde en un clic. 273 tests.",
-          en: "Watches the apps on my NAS, alerts me when one goes down, updates and backs up in one click. 273 tests."
+          fr: "Remplace Portainer au quotidien sur mon NAS : alertes de panne, mises à jour, sauvegardes et stacks Docker en un clic. 383 tests.",
+          en: "Replaces Portainer day to day on my NAS: outage alerts, updates, backups and Docker stacks in one click. 383 tests."
         }
       },
       {
@@ -304,10 +304,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "1 583 tests automatisés et transparence", en: "1,583 Automated Tests & Transparency" },
+      title: { fr: "1 693 tests automatisés et transparence", en: "1,693 Automated Tests & Transparency" },
       desc: {
-        fr: "1 583 tests relancés à chaque modification : 836 sur les logiciels Windows (xUnit), 474 sur Patristats (Vitest et Playwright, dont 19 parcours utilisateur complets) et 273 sur DashNAS (Python). Une précision : les audits de sécurité cités sur ce site ont été faits par une IA (skill Claude Security d'Anthropic), pas encore par un auditeur humain.",
-        en: "1,583 tests rerun on every change: 836 on the Windows apps (xUnit), 474 on Patristats (Vitest and Playwright, including 19 full user journeys) and 273 on DashNAS (Python). One caveat: the security audits mentioned on this site were done by AI (Anthropic's Claude Security skill), not yet by a human auditor."
+        fr: "1 693 tests relancés à chaque modification : 836 sur les logiciels Windows (xUnit), 474 sur Patristats (Vitest et Playwright, dont 19 parcours utilisateur complets) et 383 sur DashNAS (Python). Une précision : les audits de sécurité cités sur ce site ont été faits par une IA (skill Claude Security d'Anthropic), pas encore par un auditeur humain.",
+        en: "1,693 tests rerun on every change: 836 on the Windows apps (xUnit), 474 on Patristats (Vitest and Playwright, including 19 full user journeys) and 383 on DashNAS (Python). One caveat: the security audits mentioned on this site were done by AI (Anthropic's Claude Security skill), not yet by a human auditor."
       }
     },
     {
@@ -360,7 +360,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Automatisation, qualité et sécurité", en: "Automation, Quality & Security" },
       items: [
-        { fr: "Tests automatisés : xUnit, Vitest, Playwright (1 583 tests)", en: "Automated tests: xUnit, Vitest, Playwright (1,583 tests)" },
+        { fr: "Tests automatisés : xUnit, Vitest, Playwright (1 693 tests)", en: "Automated tests: xUnit, Vitest, Playwright (1,693 tests)" },
         { fr: "Python et Docker (tableau de bord DashNAS)", en: "Python & Docker (DashNAS dashboard)" },
         { fr: "Automatisations n8n et agents IA sous validation humaine", en: "n8n workflows & human-approved AI agents" },
         { fr: "Bonnes pratiques de sécurité web (OWASP) et RGPD", en: "Web security basics (OWASP) & GDPR" },
@@ -820,18 +820,18 @@ window.PORTFOLIO_DATA = {
       },
       status: "shipped",
       featured: true,
-      version: "v2.2.5",
+      version: "v3.3.1",
       year: "2026",
       repoUrl: "",
       demoUrl: "",
       name: { fr: "DashNAS", en: "DashNAS" },
       tagline: {
-        fr: "Tableau de bord pour NAS : pannes, mises à jour et sauvegardes des applications Docker",
-        en: "NAS dashboard: outages, updates and backups for Docker apps"
+        fr: "Tableau de bord pour NAS : pannes, mises à jour, sauvegardes et stacks Docker, sans ouvrir Portainer",
+        en: "NAS dashboard: outages, updates, backups and Docker stacks, without opening Portainer"
       },
       summary: {
-        fr: "Tableau de bord web pour NAS QNAP, en Python et JavaScript sans aucune dépendance : il surveille les applications Docker, alerte le téléphone en cas de panne, et met à jour ou sauvegarde en un clic.",
-        en: "Web dashboard for QNAP NAS devices, in Python and JavaScript with zero dependencies: it watches Docker apps, alerts my phone when one goes down, and updates or backs up in one click."
+        fr: "Tableau de bord web pour NAS QNAP, en Python et JavaScript sans aucune dépendance : il surveille les applications Docker, alerte le téléphone en cas de panne, met à jour ou sauvegarde en un clic, et gère les stacks Docker à la place de Portainer.",
+        en: "Web dashboard for QNAP NAS devices, in Python and JavaScript with zero dependencies: it watches Docker apps, alerts my phone when one goes down, updates or backs up in one click, and manages Docker stacks instead of Portainer."
       },
       highlights: {
         fr: [
@@ -839,18 +839,20 @@ window.PORTFOLIO_DATA = {
           "Alerte sur le téléphone quand une application tombe, puis quand elle revient ; un bouton simule une panne pour tester toute la chaîne",
           "Mise à jour en un clic : sauvegarde avant, vérification que l'application répond après",
           "Sauvegarde automatique chaque dimanche, et restauration depuis l'interface",
-          "Une application en cours d'utilisation (film en lecture, agent IA au travail) n'est pas coupée par une mise à jour"
+          "Une application en cours d'utilisation (film en lecture, agent IA au travail) n'est pas coupée par une mise à jour",
+          "Les stacks Docker se gèrent sans ouvrir Portainer : modifier le texte (mots de passe masqués, retour tout seul à l'ancien texte si l'appli ne démarre pas), créer une stack, la supprimer en gardant les données"
         ],
         en: [
           "Status of every app at a glance, with its 24-hour history and a small mascot whose mood changes",
           "Phone alert when an app goes down, then when it is back; a button simulates an outage to test the whole chain",
           "One-click updates: backup first, then a check that the app responds",
           "Automatic backup every Sunday, and restore from the interface",
-          "An app in use (film playing, AI agent at work) is not interrupted by an update"
+          "An app in use (film playing, AI agent at work) is not interrupted by an update",
+          "Docker stacks are managed without opening Portainer: edit the text (passwords masked, automatic rollback to the old text if the app does not start), create a stack, delete it while keeping the data"
         ]
       },
       kpis: [
-        { value: "273/273", label: { fr: "Tests unittest", en: "unittest tests" } },
+        { value: "383/383", label: { fr: "Tests unittest", en: "unittest tests" } },
         { value: "0", label: { fr: "Dépendance", en: "Dependencies" } },
         { value: "Python 3.15", label: { fr: "Bibliothèque standard", en: "Standard library" } },
         { value: "24 h/24", label: { fr: "En service", en: "In service" } }
@@ -860,22 +862,29 @@ window.PORTFOLIO_DATA = {
         {
           src: "assets/dashnas/01-accueil.jpg",
           caption: {
-            fr: "Accueil (données de démonstration) : état des applications, mises à jour prêtes et historique sur 24 heures",
-            en: "Home (demo data): app status, available updates and 24-hour history"
+            fr: "Accueil (données de démonstration) : le personnage dit si tout va bien, la santé du NAS en couleurs, les applications et les dernières actions",
+            en: "Home (demo data): the mascot says whether all is well, NAS health in colour, the apps and the latest actions"
           }
         },
         {
           src: "assets/dashnas/02-panne.jpg",
           caption: {
-            fr: "Panne simulée : l'application en cause et le bouton pour la relancer passent en premier",
-            en: "Simulated outage: the failing app and the button to restart it come first"
+            fr: "Panne simulée : le personnage s'inquiète, l'application en cause et le bouton pour la relancer passent en premier",
+            en: "Simulated outage: the mascot gets worried, the failing app and the button to restart it come first"
           }
         },
         {
           src: "assets/dashnas/03-theme-matrix.jpg",
           caption: {
-            fr: "Thème Matrix : les applications deviennent les baies d'un centre de données",
-            en: "Matrix theme: apps become the racks of a data center"
+            fr: "Thème Matrix : la même page en vert sur noir, avec une pluie de caractères",
+            en: "Matrix theme: the same page in green on black, with falling characters"
+          }
+        },
+        {
+          src: "assets/dashnas/04-stack.jpg",
+          caption: {
+            fr: "Onglet Stack d'une application : le texte de Portainer, modifiable, avec les mots de passe masqués",
+            en: "An app's Stack tab: the Portainer text, editable, with passwords masked"
           }
         }
       ],
@@ -893,12 +902,14 @@ window.PORTFOLIO_DATA = {
             "Un serveur Python découpé en modules (Docker, alertes, sauvegardes, mises à jour, fichiers), avec la seule bibliothèque standard : rien à installer, moins de failles venues d'ailleurs.",
             "Une interface en JavaScript sans framework, adaptée au téléphone, avec trois thèmes.",
             "Les tests remplacent Docker et le NAS par de faux services : toute la suite passe en quelques secondes, sans rien toucher de réel.",
+            "Portainer reste derrière, piloté par son API : DashNAS lui envoie les changements de stack, garde une copie de l'ancien texte et vérifie ensuite que les applications tournent.",
             "Installation par un script qui vérifie chaque fichier copié et garde la version précédente."
           ],
           en: [
             "A Python server split into modules (Docker, alerts, backups, updates, files), using only the standard library: nothing to install, fewer third-party vulnerabilities.",
             "A framework-free JavaScript interface that works on phones, with three themes.",
             "Tests replace Docker and the NAS with fake services: the whole suite runs in seconds without touching anything real.",
+            "Portainer stays behind, driven through its API: DashNAS sends it stack changes, keeps a copy of the old text, then checks that the apps are running.",
             "Deployed by a script that checks every copied file and keeps the previous version."
           ]
         },
