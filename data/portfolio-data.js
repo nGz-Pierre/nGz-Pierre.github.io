@@ -315,8 +315,8 @@ window.PORTFOLIO_DATA = {
       icon: "compass",
       title: { fr: "IA encadrée et cap sur l'automatisation", en: "Guided AI & Automation Focus" },
       desc: {
-        fr: "Je développe avec l'aide de l'IA et je ne m'en cache pas, mais chaque changement passe par une relecture, Git et des tests. Je m'en sers déjà pour des choses concrètes (automatisations n8n, sauvegarde 3-2-1, agent e-mails). En janvier 2027, j'ajoute 3 mois de formation intensive.",
-        en: "I build with AI and I don't hide it, but every change goes through review, Git and tests. I already use it for real things (n8n automations, 3-2-1 backups, an email agent). In January 2027, I'm adding a 3-month intensive course."
+        fr: "Je développe avec l'aide de l'IA et je ne m'en cache pas, mais chaque changement passe par une relecture, Git et des tests. Je m'en sers déjà pour des choses concrètes (automatisations n8n, sauvegarde 3-2-1, agent e-mails). En janvier 2027, j'entre au Wagon pour trois mois : consolider les bases et maîtriser mon sujet avec l'aide de l'IA. L'automatisation viendra ensuite, après la formation.",
+        en: "I build with AI and I don't hide it, but every change goes through review, Git and tests. I already use it for real things (n8n automations, 3-2-1 backups, an email agent). In January 2027, I start three months at Le Wagon to firm up the basics and master my field with the help of AI. Automation comes next, after the course."
       }
     }
   ],
