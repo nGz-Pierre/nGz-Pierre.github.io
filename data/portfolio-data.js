@@ -40,8 +40,8 @@ window.PORTFOLIO_DATA = {
       ]
     },
     heroSubtitle: {
-      fr: "Je crée les logiciels dont j'avais besoin : un outil d'entretien pour Windows, une sauvegarde chiffrée, une appli de suivi de patrimoine et un tableau de bord pour mon NAS. La sécurité passe en premier, et 1 693 tests automatisés vérifient que tout tient.",
-      en: "I build the software I needed myself: a Windows maintenance tool, an encrypted backup app, a wealth-tracking web app and a dashboard for my NAS. Security comes first, and 1,693 automated tests check that everything holds."
+      fr: "Je crée les logiciels dont j'avais besoin : un outil d'entretien pour Windows, une sauvegarde chiffrée, une appli de suivi de patrimoine et un tableau de bord pour mon NAS. La sécurité passe en premier, et 1 697 tests automatisés vérifient que tout tient.",
+      en: "I build the software I needed myself: a Windows maintenance tool, an encrypted backup app, a wealth-tracking web app and a dashboard for my NAS. Security comes first, and 1,697 automated tests check that everything holds."
     }
   },
 
@@ -54,7 +54,7 @@ window.PORTFOLIO_DATA = {
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
       { label: { fr: "Parcours", en: "Background" }, value: { fr: "20 ans automobile, dont plus de 5 ans responsable d'atelier carrosserie", en: "20 years in automotive, including 5+ years as bodyshop manager" } },
       { label: { fr: "Langues", en: "Languages" }, value: { fr: "Français : langue maternelle · Anglais : B2", en: "French: native · English: B2" } },
-      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 1 693 tests automatisés", en: "Guided AI · 1,693 automated tests" } },
+      { label: { fr: "Méthode", en: "Workflow" }, value: { fr: "IA encadrée · 1 697 tests automatisés", en: "Guided AI · 1,697 automated tests" } },
       { label: { fr: "Recherche", en: "Looking for" }, value: { fr: "Poste junior dès avril 2027 · Nantes 40 km · Télétravail 1 jour/semaine", en: "Junior role from April 2027 · Nantes area · Remote 1 day/week" } }
     ],
     diplomas: [
@@ -136,8 +136,8 @@ window.PORTFOLIO_DATA = {
         period: { fr: "Déc. 2026 — En service", en: "Dec 2026 — Live" },
         title: { fr: "DashNAS — tableau de bord pour NAS", en: "DashNAS — NAS dashboard" },
         desc: {
-          fr: "Remplace Portainer au quotidien sur mon NAS : alertes de panne, mises à jour, sauvegardes et stacks Docker en un clic. 383 tests.",
-          en: "Replaces Portainer day to day on my NAS: outage alerts, updates, backups and Docker stacks in one click. 383 tests."
+          fr: "Remplace Portainer au quotidien sur mon NAS : alertes de panne, mises à jour, sauvegardes et stacks Docker en un clic. 387 tests.",
+          en: "Replaces Portainer day to day on my NAS: outage alerts, updates, backups and Docker stacks in one click. 387 tests."
         }
       },
       {
@@ -304,10 +304,10 @@ window.PORTFOLIO_DATA = {
     {
       num: "03",
       icon: "check",
-      title: { fr: "1 693 tests automatisés et transparence", en: "1,693 Automated Tests & Transparency" },
+      title: { fr: "1 697 tests automatisés et transparence", en: "1,697 Automated Tests & Transparency" },
       desc: {
-        fr: "1 693 tests relancés à chaque modification : 836 sur les logiciels Windows (xUnit), 474 sur Patristats (Vitest et Playwright, dont 19 parcours utilisateur complets) et 383 sur DashNAS (Python). Une précision : les audits de sécurité cités sur ce site ont été faits par une IA (skill Claude Security d'Anthropic), pas encore par un auditeur humain.",
-        en: "1,693 tests rerun on every change: 836 on the Windows apps (xUnit), 474 on Patristats (Vitest and Playwright, including 19 full user journeys) and 383 on DashNAS (Python). One caveat: the security audits mentioned on this site were done by AI (Anthropic's Claude Security skill), not yet by a human auditor."
+        fr: "1 697 tests relancés à chaque modification : 836 sur les logiciels Windows (xUnit), 474 sur Patristats (Vitest et Playwright, dont 19 parcours utilisateur complets) et 387 sur DashNAS (Python). Une précision : les audits de sécurité cités sur ce site ont été faits par une IA (skill Claude Security d'Anthropic), pas encore par un auditeur humain.",
+        en: "1,697 tests rerun on every change: 836 on the Windows apps (xUnit), 474 on Patristats (Vitest and Playwright, including 19 full user journeys) and 387 on DashNAS (Python). One caveat: the security audits mentioned on this site were done by AI (Anthropic's Claude Security skill), not yet by a human auditor."
       }
     },
     {
@@ -360,7 +360,7 @@ window.PORTFOLIO_DATA = {
     {
       category: { fr: "Automatisation, qualité et sécurité", en: "Automation, Quality & Security" },
       items: [
-        { fr: "Tests automatisés : xUnit, Vitest, Playwright (1 693 tests)", en: "Automated tests: xUnit, Vitest, Playwright (1,693 tests)" },
+        { fr: "Tests automatisés : xUnit, Vitest, Playwright (1 697 tests)", en: "Automated tests: xUnit, Vitest, Playwright (1,697 tests)" },
         { fr: "Python et Docker (tableau de bord DashNAS)", en: "Python & Docker (DashNAS dashboard)" },
         { fr: "Automatisations n8n et agents IA sous validation humaine", en: "n8n workflows & human-approved AI agents" },
         { fr: "Bonnes pratiques de sécurité web (OWASP) et RGPD", en: "Web security basics (OWASP) & GDPR" },
@@ -820,7 +820,7 @@ window.PORTFOLIO_DATA = {
       },
       status: "shipped",
       featured: true,
-      version: "v3.3.1",
+      version: "v3.4.0",
       year: "2026",
       repoUrl: "",
       demoUrl: "",
@@ -852,7 +852,7 @@ window.PORTFOLIO_DATA = {
         ]
       },
       kpis: [
-        { value: "383/383", label: { fr: "Tests unittest", en: "unittest tests" } },
+        { value: "387/387", label: { fr: "Tests unittest", en: "unittest tests" } },
         { value: "0", label: { fr: "Dépendance", en: "Dependencies" } },
         { value: "Python 3.15", label: { fr: "Bibliothèque standard", en: "Standard library" } },
         { value: "24 h/24", label: { fr: "En service", en: "In service" } }
@@ -874,10 +874,10 @@ window.PORTFOLIO_DATA = {
           }
         },
         {
-          src: "assets/dashnas/03-theme-matrix.jpg",
+          src: "assets/dashnas/03-theme-homelab.jpg",
           caption: {
-            fr: "Thème Matrix : la même page en vert sur noir, avec une pluie de caractères",
-            en: "Matrix theme: the same page in green on black, with falling characters"
+            fr: "Ambiance Homelab : les applis deviennent les ports d'un switch, reliés par des câbles quand elles dépendent l'une de l'autre ; chaque voyant a une forme et un symbole, pas seulement une couleur",
+            en: "Homelab look: the apps become the ports of a network switch, joined by cables when one depends on another; every status light has a shape and a symbol, not just a colour"
           }
         },
         {
