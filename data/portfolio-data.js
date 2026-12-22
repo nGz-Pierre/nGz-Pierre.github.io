@@ -47,8 +47,8 @@ window.PORTFOLIO_DATA = {
 
   about: {
     bio: {
-      fr: "J'ai passé 20 ans dans l'automobile, dont plus de 5 comme responsable d'atelier carrosserie. J'y ai appris à gérer une équipe et à comprendre ce que veut vraiment un client. Et à garder mon calme quand il faut finir à temps.\n\nAujourd'hui, je me reconvertis dans le développement, parce que j'adore créer des choses utiles et aller jusqu'au bout. J'ai déjà livré deux logiciels Windows, et mon application web est en bêta privée. Je travaille avec l'aide de l'IA, et je teste tout. En janvier 2027, j'entre au Wagon pour trois mois de formation intensive.",
-      en: "I spent 20 years in the automotive industry, more than 5 of them as a bodyshop manager. I learned how to run a team and how to work out what a customer really wants. And how to stay calm when a job has to be finished on time.\n\nNow I'm moving into software development, because I love making useful things and seeing them through. I've already shipped two Windows apps, and my web app is in private beta. I work with the help of AI, and I test everything. In January 2027, I start a three-month intensive course at Le Wagon."
+      fr: "J'ai passé 20 ans dans l'automobile, dont plus de 5 comme responsable d'atelier carrosserie. J'y ai appris à gérer une équipe et à comprendre ce que veut vraiment un client. Et à garder mon calme quand il faut finir à temps.\n\nAujourd'hui, je me reconvertis dans le développement, parce que j'adore créer des choses utiles et aller jusqu'au bout. J'ai déjà livré deux logiciels Windows, et mon application web est en bêta privée. Je travaille avec l'aide de l'IA, et je teste tout. En janvier 2027, j'entre au Wagon pour trois mois : consolider les bases et maîtriser mon sujet avec l'aide de l'IA.",
+      en: "I spent 20 years in the automotive industry, more than 5 of them as a bodyshop manager. I learned how to run a team and how to work out what a customer really wants. And how to stay calm when a job has to be finished on time.\n\nNow I'm moving into software development, because I love making useful things and seeing them through. I've already shipped two Windows apps, and my web app is in private beta. I work with the help of AI, and I test everything. In January 2027, I start three months at Le Wagon to firm up the basics and master my field with the help of AI."
     },
     meta: [
       { label: { fr: "Nom", en: "Name" }, value: { fr: "Pierre Esnée", en: "Pierre Esnée" } },
@@ -62,8 +62,8 @@ window.PORTFOLIO_DATA = {
         period: { fr: "Janv. – mars 2027", en: "Jan – Mar 2027" },
         title: { fr: "Formation Software et IA, niveau 6 — Le Wagon", en: "Software & AI training, level 6 — Le Wagon" },
         desc: {
-          fr: "Trois mois pour consolider les bases, surtout du côté de l'automatisation. Disponible dès avril 2027.",
-          en: "Three months to firm up the basics, mostly on the automation side. Available from April 2027."
+          fr: "Trois mois pour consolider les bases et maîtriser mon sujet avec l'aide de l'IA. Disponible dès avril 2027.",
+          en: "Three months to firm up the basics and master my field with the help of AI. Available from April 2027."
         }
       },
       {
